@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:40:37.480835+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Adobe MAX で発表された MCP のうち、とりあえずIllustrator を測ってみた — 今はまだ JSX に届かない",
+    "url": "https://zenn.dev/pepe_3_go/articles/illustrator-three-routes-cost-measured",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Illustrator 2027のローカルMCP機能を従来のJSXと比較検証し、現時点ではコストや機能面でJSXに軍配が上がるものの、解析精度には利点があることを解説しています。",
+    "summaryBody": "Adobe MAX 2026で発表されたAdobe製品のMCP（Model Context Protocol）対応について、Illustrator 2027（v31.0.0）に試験実装されているローカルMCP機能を実測検証したレポートです。従来のJSX（ExtendScript）、ローカルMCP、クラウドMCPの3手法を比較した結果、ローカルMCPは「APIコストが1.4〜1.9倍高い」「保存機能が未実装で書き出しのみ」「一度に処理できる範囲が狭く往復回数が増える」といった課題が確認されました。一方で、MCPはツール側に安全装置が組み込まれている点や、フォントのフォールバック情報などを詳細に取得できる解析能力の高さに強みがあります。著者は、現時点ではJSXが効率的としつつも、今後のアップデートによるツール拡充と弱点の解消に期待を寄せています。",
+    "topics": [
+      "Adobe Illustrator",
+      "Model Context Protocol (MCP)",
+      "ExtendScript",
+      "Claude Code",
+      "自動化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 10,
+      "overall": 95
+    }
+  }
+}

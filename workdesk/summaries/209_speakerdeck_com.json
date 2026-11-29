@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:37:32.441577+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+    "url": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "約960万行の巨大なレガシーシステムをAIで刷新する「DODAIプロジェクト」の半年間の実践を通じ、最新AIモデルに最適化した「薄いハーネス」の有効性や自律エージェントによる品質向上の知見を詳説した資料です。",
+    "summaryBody": "株式会社カカクコムが推進する、価格.comの全面刷新プロジェクト「DODAI」の2026年11月時点の進捗報告です。30年分の負債（C#、Classic ASP）をPython/FastAPIへ移行する過程で、AIモデルの進化（Opus 5.5等）に伴い、当初の緻密なワークフロー（厚いハーネス）が過剰検証によるコスト増を招くという課題に直面しました。検証の結果、工程を人が定義する「ワークフロー型」よりも、目標を渡し外部から評価する「自律エージェント型」の方が、最新モデルにおいては低コスト・短時間で高い品質を実現できることが判明しました。また、AIがコードを書く前提では、技術選定の基準が「人間の読みやすさ」から「AIのサイクル速度や非機能要件」へとシフトすることを指摘し、技術と人のメンタルモデルの相互作用を考慮したアーキテクチャ設計の重要性を強調しています。",
+    "topics": [
+      "AI駆動開発",
+      "システム刷新",
+      "AIエージェント",
+      "技術的負債",
+      "カカクコム"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 98,
+      "annexPotential": 25,
+      "overall": 96
+    }
+  }
+}

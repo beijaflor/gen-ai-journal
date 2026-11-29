@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:44:20.290542+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Aikido vs ARTEX：AIペネトレーションテストツールの性能比較ベンチマーク",
+    "url": "https://www.aikido.dev/blog/aikido-vs-artex",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "FBIが警告するオープンソース攻撃ツール「ARTEX」と商用AIペネトレーションテストツール「Aikido」の性能を比較し、検出精度と安全性の違いを明らかにしています。",
+    "summaryBody": "AIセキュリティ企業のAikidoが、オープンソースのマルチエージェント型ペネトレーションテストフレームワーク「ARTEX」と自社ツールの比較検証結果を公開しました。検証の結果、ARTEXが13件の脆弱性を検出したのに対し、Aikidoは31件を検出し、特に重要度の高い脆弱性の発見数で大きな差がつきました。ARTEXはDeepSeek V4.1 Flashを使用してテストされ、API露出や認証不備などの深刻な問題を特定できましたが、AikidoはクラウドIAMの露出、S3バックアップからの認証情報取得、React Server Componentsの脆弱性（CVE-2025-55182）など、より広範囲な攻撃パスを特定しました。記事では、ARTEXのようなツールを自力で運用する場合のリスク（バックドアの懸念や安全制御の欠如）を指摘し、本番環境での安全性を確保するためには商用のマネージドツールの利用が推奨されています。",
+    "topics": [
+      "AI Pentesting",
+      "Vulnerability Management",
+      "ARTEX",
+      "Offensive AI",
+      "Application Security"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 90
+    },
+    "originalTitle": "Aikido vs ARTEX external network pentest comparison"
+  }
+}

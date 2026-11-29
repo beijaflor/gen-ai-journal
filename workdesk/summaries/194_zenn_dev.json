@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:41:04.530046+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "分離推論の KV 転送を push と pull で整理する",
+    "url": "https://zenn.dev/tosshi/articles/4e75a768f14852",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LLMの分離推論におけるKVキャッシュ転送について、転送主体、タイミング、通信経路の3つの軸でvLLMやSGLangの実装と性能特性を比較解説した技術記事。",
+    "summaryBody": "LLMのPrefillとDecodeを別インスタンスで実行する「分離推論」において、ボトルネックとなるKVキャッシュ転送の仕組みを詳細に分析しています。議論の柱は以下の3点です。第一に、転送の主導権を誰が持つか（Decodeが取りに行くPull型か、Prefillが書き込むPush型か）。vLLMのNIXLコネクタによるPush型は、転送準備をPrefill計算と並行して進めることでTTFTを大幅に短縮します。第二に、転送のタイミングです。全計算終了後だけでなく、チャンク単位やレイヤー単位で逐次送ることで転送時間を計算の裏に隠蔽する手法を紹介しています。第三に、NIXLやlibfabricにおけるRDMA(READ/WRITE)の挙動と、EFA環境でのハードウェア制約による模倣（Emulation）の影響を技術的に深掘りしています。最新のvLLM/SGLangのリポジトリ状況やllm-dでの扱いまで網羅されており、推論インフラの最適化における重要なトレードオフが整理されています。",
+    "topics": [
+      "LLM",
+      "vLLM",
+      "SGLang",
+      "分離推論",
+      "RDMA"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 94
+    }
+  }
+}

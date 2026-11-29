@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:39:19.774368+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Devin Botに毎朝のパフォーマンス改善を任せた事例：クエリ数94%削減などの成果",
+    "url": "https://tech.kickflow.co.jp/entry/2026/11/27/154920",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "株式会社kickflowがCognitionの「Devin Bots」を活用し、毎朝の定期巡回による自動パフォーマンス改善とPR作成を自律的に行う体制を構築した事例を紹介しています。",
+    "summaryBody": "Cognitionが発表した新機能「Devin Bots」を活用し、プロダクトのパフォーマンス改善を自律的に行うBotを運用した実践レポートです。\n\n### 運用の詳細\n- **Devin Botの役割**: 従来のタスク単位の依頼ではなく、特定のリポジトリの「パフォーマンス改善担当」という役割を継続的に担わせています。\n- **構築と設定**: Software Factoryテンプレートを使用し、チャットでの指示（目標、監視対象、稼働時間など）のみで45分ほどでセットアップが完了。コードや設定ファイルの記述は不要でした。\n- **自動化サイクル**: 毎朝6時にDatadogやSentryのデータとコードを調査し、改善候補をIssueおよびPR化します。確度が高いものは直接PRにし、判断が必要なものは人間に相談する仕組みです。\n\n### 成果と評価\n実際の成果として、特定の画面でクエリ数を約94%、応答時間を約64%削減するPRが生成されました。AIエージェントを「自律的なチームメンバー」として運用し、人間はレビューと意思決定に専念できる環境を実現しています。",
+    "topics": [
+      "Devin",
+      "AI Agent",
+      "パフォーマンス改善",
+      "自動化",
+      "Software Factory"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 60,
+      "overall": 92
+    }
+  }
+}

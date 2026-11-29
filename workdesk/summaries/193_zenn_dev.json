@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:41:14.506427+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた",
+    "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Claude Codeが会話の途中で英語に戻ってしまう問題を、返答を自動検査して日本語への書き直しを強制する「Stopフック」機能で解決する手法の紹介。",
+    "summaryBody": "Claude Codeを長時間使用していると、指示ファイル（CLAUDE.md）の設定を無視して回答が英語化する現象が発生する。本記事では、この課題に対し「Stopフック」を活用して回答内容を機械的に検査する仕組みを提案している。具体的には、Pythonスクリプトを用いて返答内の日本語と英語の比率を判定し、英語が支配的な場合にのみブロックをかけてAIに再試行を促す実装を紹介。コードブロックやURL、ファイルパスなどを除外して判定するロジックにより、技術的な文脈を維持しつつ、実用的な日本語強制環境を構築する方法を解説している。",
+    "topics": [
+      "Claude Code",
+      "AIエージェント",
+      "Python",
+      "LLM",
+      "オートメーション"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    }
+  }
+}

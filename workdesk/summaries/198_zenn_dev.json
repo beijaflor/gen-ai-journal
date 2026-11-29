@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:40:09.598846+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Hikvisionのレコーダーの録画を論文を手がかりにSSDから直接取り出す",
+    "url": "https://zenn.dev/nauh_blog/articles/f5d9201a04db47",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Hikvision製レコーダーの独自ファイルシステムを解析し、ネットワーク経由より高速に録画データを抽出するためのSSD直接アクセス手法と、Rustによる安全なツール実装について解説しています。",
+    "summaryBody": "Hikvision製レコーダーから大量の録画データを抽出する際、ネットワーク経由では帯域制限や機器の障害点が多いという課題があります。本記事では、SSDを物理的に取り出し、独自ファイルシステムを直接解析してデータを抽出する手法を詳説しています。2015年のフォレンジック論文を基に、マスターセクタ（LBA1）、HIKBTREE（ブロック管理B-tree）、1GiB単位のデータブロック、およびIフレームのインデックス（OFNI）といったデータ構造をバイト単位で検証しています。実装にRustを採用した理由として、ディスクから読み取った不正な値によるバッファオーバーフローをメモリ安全機能で防止することや、外部ライブラリ（SQLiteやFFmpeg）に依存しない単一バイナリによる配布の容易さを挙げています。また、Windows接続時にGPT初期化を行うとマスターセクタが破壊されるといった、実務上の重要な注意点についても触れています。",
+    "topics": [
+      "デジタルフォレンジック",
+      "Hikvision",
+      "Rust",
+      "ファイルシステム解析",
+      "MPEG-PS"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    }
+  }
+}
