@@ -7,9 +7,9 @@
 
 - [ ] 041. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 - [ ] 040. https://note.com/katobungen/n/n9c2bb939b9c7
-- [ ] 207. https://scottaaronson.blog/?p=10379
 - [ ] 081. https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026
 - [ ] 208. https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound
+- [ ] 207. https://scottaaronson.blog/?p=10379
 - [ ] 091. https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/
 
 ## Theme 2: Cairn・DeepSite・カナリートークンが示すAI駆動攻撃の自律化とエージェント防御
