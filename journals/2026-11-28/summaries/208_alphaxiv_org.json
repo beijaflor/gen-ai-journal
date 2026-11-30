@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:47:28.314087+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "行列積の計算量指数は9/4（2.25）である",
+    "url": "https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "OpenAIの研究チームは、あらゆる体上における正方行列積の計算量指数（ω）が正確に9/4（2.25）であることを証明したと発表した。",
+    "summaryBody": "OpenAIによる本研究は、計算量理論およびアルゴリズム理論における最重要指標の一つである行列積指数（ω）が、全ての体において9/4（2.25）であることを証明したとしている。これまでアルゴリズムの改良により正方行列積の計算量はO(n^3)から段階的に引き下げられてきたが、本論文は既知の上限値9/4に一致する下限値を新たに示すことで、その値を確定させたと主張する。証明は「形式的算術回路」モデルを対象とし、出力がn^2個であることによる自明な下限2を4分の1だけ上回る値として9/4を導く。核心は、リストの重複判定（list distinctness）を行う『3価テンソルネットワーク』の圧縮限界を利用した背理法にある。もし指数が9/4を下回るなら、重複判定ネットワークを情報理論的な下限を突破して圧縮できてしまい矛盾が生じる、という論法である。ただし本成果は回路規模（ゲート数）に関する理論的証明であり、実時間の計算速度や実用的な実装を直接改善するものではない。著者らはリポジトリ上で、原稿は未精査の生の研究成果であり誤りを含む可能性があること、またLeanによる形式化は（原稿が許容する除算を含むモデルより狭い）除算を含まない回路のみを対象としていることを明記している。",
+    "topics": [
+      "行列積",
+      "計算量理論",
+      "計算量指数",
+      "OpenAI",
+      "算術回路"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 1,
+      "antiHype": 4,
+      "mainJournal": 98,
+      "annexPotential": 2,
+      "overall": 95
+    },
+    "originalTitle": "The Matrix Multiplication Exponent Is Nine Fourths"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:44:33.020852+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIによる将来的な暗号解読への備え：RSAの脆弱化懸念と対応策",
+    "url": "https://www.aikido.dev/blog/prepare-for-ai-cryptography-break-rsa",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIによる数学的証明の進展が現代の暗号アルゴリズムを脅かす可能性に備え、暗号部品表（CBOM）の作成や量子耐性暗号への移行準備といった具体的な対策を解説する。",
+    "summaryBody": "AIが長年の数学的難問（リーマン予想など）を解き始めたことを背景に、RSAや楕円曲線暗号といった現代の暗号基盤がAIによって解読される懸念が高まっています。現時点で実用的な鍵サイズが破られた事実は確認されていませんが、AIラボによる暗号解析の高速化は現実的なリスクです。本記事では、組織が取るべき対策として、まず「暗号部品表（CBOM）」を構築して使用中のアルゴリズムを特定すること、システム構成を変えずにアルゴリズムを置換できる「暗号アジリティ」を確保すること、そして量子耐性暗号（PQC）への移行を計画することを推奨しています。特に、既存の暗号とPQCを組み合わせるハイブリッドスキームの導入は、将来の解読リスクに対する有効な防御策となります。Aikidoなどのツールを用いた自動的な暗号資産管理の重要性も強調されています。",
+    "topics": [
+      "暗号学",
+      "AIセキュリティ",
+      "量子耐性暗号",
+      "CBOM",
+      "RSA"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 88
+    },
+    "originalTitle": "Preparing for the future AI cryptography break"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:40:51.935338+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
+    "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Claudeが指示にないコードを勝手に追加してしまう問題を、肯定的な代替案提示ではなく「xfail（失敗予定のテスト）」として吐き出させることで解決するユニークな検証記事。",
+    "summaryBody": "ClaudeなどのLLMにコーディングを依頼すると、指示していない例外処理やBOM対応、利便性の向上などを勝手に実装してしまう「欲」が課題となります。本記事では、この挙動を抑えるために「禁止」「ドキュメント化」「Issue化」「xfailテスト化」の4つのアプローチを実験・比較しています。結論として、「ドキュメントに提案を書け」といった指示では、LLMの『コードを正しく動かしたい』という欲求を満たせず本体コードに漏れ出してしまいますが、「実装せずにxfail（失敗するテスト）として書け」と指示することで、本体のコードを汚さずにLLMの満足度と実装の正確性を両立できることが示されています。プロンプトエンジニアリングにおける『否定形より肯定形』という定説の一歩先を行く、LLMの内面的な動機に即した制御手法の提案です。",
+    "topics": [
+      "Claude",
+      "プロンプトエンジニアリング",
+      "pytest",
+      "AIエージェント",
+      "LLM"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

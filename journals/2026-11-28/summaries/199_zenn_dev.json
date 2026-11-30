@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:39:58.134508+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
+    "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントがWeb上のファイルを取得する機能に伴う5つのセキュリティリスク（間接プロンプトインジェクションやSSRFなど）と、その具体的な緩和策をLayerXのエンジニアが解説した記事。",
+    "summaryBody": "AIエージェントが「外部コンテンツを読み、非公開データにアクセスし、外部と通信する」という3条件が揃うことで生じるセキュリティ上の脅威について詳述されています。具体的には、PDF等に隠された指示に従ってしまう「間接プロンプトインジェクション」、URLのクエリパラメータを用いた「情報持ち出し」、内部ネットワークを狙う「SSRF」、ファイル解析ライブラリの脆弱性を突く攻撃など、5つのリスクを挙げています。これらに対し、Azure Blob Storageを活用した通信の中継、検索結果に現れたURLのみを取得許可する制限、使い捨ての隔離環境（サンドボックス）でのPDF解析といった、実務的な多層防御のアプローチが提案されています。",
+    "topics": [
+      "AIエージェント",
+      "LLMセキュリティ",
+      "プロンプトインジェクション",
+      "SSRF",
+      "LayerX"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

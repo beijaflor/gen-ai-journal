@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:38:37.042395+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "日本語 ASR を音声対話向けに追加学習して公開：相づちの取りこぼしと雑音での幻聴を減らす",
+    "url": "https://engineering.dena.com/blog/2026/11/asr-finetuning-voice-dialogue/",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "DeNAが日本語音声認識モデル（Nemotron, Parakeet-ja, Haas）を音声対話向けに最適化し、相づちの認識精度向上とノイズによる幻聴の抑制を実現して公開した。",
+    "summaryBody": "DeNAは、音声対話システムにおいて課題となる「相づちの取りこぼし」と「環境雑音による幻聴（ハルシネーション）」を解決するため、公開されている3つの日本語音声認識（ASR）モデルを追加学習した成果を報告している。\n\n### 主な内容と成果\n- **対象モデル**: 低遅延な Nemotron-3.5、高精度な Parakeet-ja、および最新の Haas-ja-v1.0 を選定。\n- **学習の工夫**: \n  - **Nemotron**: 発話終了から0.5秒で損失計算を打ち切る手法を採用し、ストリーミング環境での相づち認識率を大幅に改善（CER 54.8% → 17.3%）。また、数値を漢数字で学習させることで、ストリーミング時の桁認識精度を安定させた。\n  - **Parakeet-ja / Haas**: 学習データに「正解が空文字列の雑音音声」を1割混ぜることで、ノイズから存在しない言葉を生成する幻聴問題をほぼ解消（40本中38本の幻聴が0本に）。\n- **モデル公開**: 追加学習済みの重みは Hugging Face の `dena-ai` 組織で公開されており、商用利用を含めた活用が可能となっている。\n\n### 評価と展望\n比較の結果、Nemotronはストリーミング性に優れ、Haasは一般的な文章の精度が高いなど、用途に応じた選択肢が提示された。今後はNemotronの精度をさらに引き上げつつ、プロダクトへの導入を進めるとしている。",
+    "topics": [
+      "ASR",
+      "音声認識",
+      "音声対話システム",
+      "Fine-tuning",
+      "DeNA"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 94
+    }
+  }
+}

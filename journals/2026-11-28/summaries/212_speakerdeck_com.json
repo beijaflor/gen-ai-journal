@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:36:50.148065+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AWSのAI-DLC v2に学ぶ AIにドメイン境界を守らせる設計",
+    "url": "https://speakerdeck.com/j5ik2o/archcon2026",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AWSのAI-DLC v2において、AIにドメインモデルの不変条件や境界を遵守させるため、型システムと機械検査（センサー）を組み合わせた設計手法を詳説している。",
+    "summaryBody": "AWSが提唱するAI開発ライフサイクル「AI-DLC v2」を活用し、AIエージェントによるコード品質の「モグラ叩き」状態を解消するための設計戦略を解説した資料です。AIに「正しさの基準」を与えるために、DDDの原則に基づいた自作プラグインを導入し、型による状態遷移の保護、レイヤードアーキテクチャの依存方向の強制、静的解析センサーによる自動検証を実装。標準のAI-DLCのみを用いた場合と比較し、プラグインの導入がコードの堅牢性と保守性をいかに向上させるかを、タスク管理APIの実装例を通して実証しています。人間が業務語彙や境界の判断に専念し、AIには定義されたルールを機械的に守らせる協調のあり方を提示しています。",
+    "topics": [
+      "AI-DLC",
+      "DDD",
+      "ソフトウェアアーキテクチャ",
+      "AI駆動開発",
+      "AWS"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

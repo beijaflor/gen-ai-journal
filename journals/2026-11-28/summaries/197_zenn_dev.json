@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-11-29T07:40:24.696295+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "日本語のFull-duplex音声対話モデルを実際に動かしてみた話",
+    "url": "https://zenn.dev/knowledgework/articles/12a80d8cd4b21f",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "日本語Full-duplex音声対話モデル「J-Moshi-ext」をApple Silicon搭載Macでローカル実行し、対話時の相槌や割り込みの挙動、および約4分経過後の品質低下現象を技術的に検証したレポート。",
+    "summaryBody": "本記事は、名古屋大学が公開した日本語Full-duplex（全二重）音声対話モデル「J-Moshi-ext」を、MLXフレームワークを用いてApple Silicon搭載Macでローカル実行した検証記録です。Full-duplex方式は、従来の交互に話す形式とは異なり、相手の話を聞きながら同時に応答を生成できるため、自然な相槌や割り込みが可能です。検証では、M4 Pro Mac環境でBF16精度での動作を確認し、対話におけるターンの切り替わりや自発的な発話を評価しました。一方で、相槌の過剰な反復や文脈の一貫性の欠如といった課題も浮き彫りになりました。特に、対話開始から約4分（約3,000ステップ）付近で発話内容が顕著に崩れる現象を観測し、これがモデルのTemporal Transformerのコンテキスト長制限に起因する可能性を技術的に考察しています。ローカル環境での次世代音声対話インターフェースの実用性と限界を詳細に分析した内容です。",
+    "topics": [
+      "J-Moshi-ext",
+      "Full-duplex",
+      "MLX",
+      "Speech-to-Speech",
+      "Apple Silicon"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 30,
+      "overall": 88
+    }
+  }
+}
