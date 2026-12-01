@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T03:06:04.373945+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "セルフホスト型ソフトウェア開発工場の構築：AIエージェントによる自律的な開発環境",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Proxmox、Forgejo、Claude codeを組み合わせ、24時間体制でAIエージェントがコードを生成・修正する完全セルフホストな開発インフラの構築事例。",
+    "summaryBody": "Dmitry Kudryavtsev氏が、MacBookの負荷を軽減し、AIエージェント（Claude code等）を24時間自律稼働させるために構築した「ソフトウェア開発工場」の詳細な技術スタック紹介です。ハードウェアにはDell Optiplex Micro 7010とProxmoxを使用し、VLANによるネットワーク分離とTechnitium DNSによる名前解決を実装。独自のオーケストレーター『kamino』でVMをプロビジョニングし、カスタムWebhookリスナー『tipoca』を通じてForgejoのIssueや定期実行ジョブ（cron形式）からAIエージェントを自動起動する仕組みを解説しています。秘密情報管理にInfisicalのプロキシを使用するなど、セキュリティと自動化を両立させた実践的な構成となっています。",
+    "topics": [
+      "AI Agents",
+      "Self-hosting",
+      "Proxmox",
+      "Forgejo",
+      "Claude code"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 95
+    },
+    "originalTitle": "Self-hosted software development factory"
+  }
+}

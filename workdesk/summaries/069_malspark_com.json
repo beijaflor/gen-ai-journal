@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:43:53.258892+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Hugging Face上のGGUFモデルにマルウェア混入、2,400人以上に影響",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Hugging Faceで公開されていたGGUF形式のLLMモデルに、チャットテンプレートとファイル末尾の隠し領域を悪用してマルウェアを配備・実行する新たな攻撃キャンペーンが発見された。",
+    "summaryBody": "Hugging Face上の327万を超えるリポジトリをスキャンした結果、悪意のあるGGUFモデルが5つ発見され、少なくとも2,428回ダウンロードされていたことが判明しました。主要な攻撃キャンペーン「Mir2k」は、GGUFファイルのテンソルデータ以降の読み飛ばされる領域に、Windows用リモートアクセス・トロイの木馬（RAT）「ollie」を隠蔽していました。さらに、モデルのチャットテンプレート（Jinja2）を書き換えることで、ユーザーにその隠しファイルを展開・実行させるPowerShellコマンドを出力させる仕組みを備えています。別の「timdedid」というキャンペーンでは、コーディング・エージェントを標的にしたシステムディレクティブの挿入が確認されています。本記事では、これらの脅威を構造的に検出し、モデルの重みを変えずにクリーンな状態へ再構築するオープンソースツール『gguf-radar』についても解説しています。",
+    "topics": [
+      "Hugging Face",
+      "GGUF",
+      "LLMセキュリティ",
+      "サプライチェーン攻撃",
+      "マルウェア分析"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 5,
+      "overall": 98
+    },
+    "originalTitle": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark"
+  }
+}

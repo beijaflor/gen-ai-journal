@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:48:29.457498+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェント・ハーネスの視覚的ガイド：Pi、OpenCode、Hermes、OpenClawの比較",
+    "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LLMを実用的なエージェントへと変貌させる「ハーネス（足場）」の重要性を、TinyAgentからOpenClawまで5つのフレームワークの内部構造の視覚化を通じて詳細に比較・解説する。",
+    "summaryBody": "本記事は、ステートレスなLLMを自律的なエージェントへと機能させる「エージェント・ハーネス」の重要性を説いています。著者は、教育用のTinyAgent、ミニマルなPi、サーバー構成のOpenCode、パーソナライズに長けたHermes、そして最も多機能なOpenClawという5つのオープンソースプロジェクトを比較しています。\n\n1. **TinyAgent**: 600行のPythonコードで記述された教育用ベースライン。ReActループの基本を示します。\n2. **Pi**: コンパクション（履歴要約）によるコンテキスト管理と、実行中の動的介入（ステアリング）機能を備えます。\n3. **OpenCode**: HTTPサーバーにより状態を共有し、CodeActパターンで複雑なツール実行をスクリプト化します。\n4. **Hermes**: ユーザー設定と環境情報を分離管理し、実行ログから新たなスキルを自己学習する仕組みを持ちます。\n5. **OpenClaw**: 30分毎の「ハートビート」による能動的動作や、夜間の「夢」処理による長期記憶の整理など、生物を模した高度なアーキテクチャが特徴です。\n\n結論として、エージェントの性能や個性は、モデルの重みそのものと同等か、それ以上に周囲を固めるハーネスの設計によって決定されることが示されています。",
+    "topics": [
+      "AI Agents",
+      "Large Language Models",
+      "Agent Frameworks",
+      "Software Architecture",
+      "ReAct Loop"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 85,
+      "overall": 95
+    },
+    "originalTitle": "A Visual Guide to Agent Harnesses"
+  }
+}

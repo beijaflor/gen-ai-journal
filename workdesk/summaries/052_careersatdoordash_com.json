@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:48:09.005421+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "DoorDashがLLM検索コストを98%削減した手法：Decoupled Search Grounding (DSG) の導入",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "DoorDashは、LLMの推論と検索機能を分離する「Decoupled Search Grounding (DSG)」を開発し、精度を維持したまま検索コストを98%削減、制御性を大幅に向上させた。",
+    "summaryBody": "DoorDashは、LLMによる検索グラウンディング（外部検索による根拠付け）のコストと制御性の課題を解決するため、推論モデルと検索エンジンを分離する新アーキテクチャ「Decoupled Search Grounding (DSG)」を導入しました。従来のネイティブ検索（モデル提供者のAPIによる検索）はブラックボックスで高コストであり、かつ「JSONのみ出力せよ」といった指示を無視する「検索誘発性冗長（Search-induced verbosity）」の問題がありました。\n\nDSGは、Model Context Protocol (MCP) 互換のゲートウェイとして機能し、SerperやBrightDataといった複数の検索プロバイダーを抽象化して統合します。主な特徴として、完全一致およびセマンティックキャッシュの導入、検索結果の正規化、リトリーバル深度（取得件数）の動的調整が挙げられます。実運用のクエリ意図理解（QIU）タスクにおいて、ネイティブ検索と同等の精度を保ちつつ、コストを98%以上削減し、キャッシュ利用時にはレイテンシを68%改善することに成功しました。この分離により、鮮度を重視するネイティブ検索と、コスト効率を重視するDSGをワークロードごとに選択可能になります。",
+    "topics": [
+      "LLM",
+      "Search Grounding",
+      "RAG",
+      "Cost Optimization",
+      "Model Context Protocol"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 92
+    },
+    "originalTitle": "How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy"
+  }
+}

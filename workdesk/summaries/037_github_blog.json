@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:51:43.533947+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "複数のAIエージェントで死角をなくす：GitHub Copilot コードレビューの仕組み",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "GitHub Copilotのコードレビュー機能が、複数の独立したAIエージェントと高度な集約アルゴリズムを組み合わせるマルチエージェント構成へと進化し、バグ検出精度と再現率が大幅に向上した。",
+    "summaryBody": "GitHubは、AIコードレビューの信頼性を高めるため、複数の独立したエージェントが協力して動作する新アーキテクチャを導入しました。単一の強力なモデルを使用するよりも、異なる特性やバイアスを持つ複数のモデル（GPT-6.1 Sol、Claude Opus 5.5等）を並列に実行させ、その結果を統合する方が、コスト効率良く「死角」を排除できることが示されています。指摘の統合には、コスト効率の高い「投票（Voting）」と、高精度な「エージェント型集約（Agentic Aggregation）」の2つの手法を使い分け、ノイズ（誤検知）を最小化しています。これにより、頻繁なチェック用の『Lite』、精度と速度のバランスをとった『Balanced』、そして複雑な不具合を徹底的に探す『Max』の3つのティアが提供されます。Maxティアでは最大8つのエージェントを稼働させ、人間が見逃しやすい深刻なバグを高い精度で特定可能です。",
+    "topics": [
+      "GitHub Copilot",
+      "AIエージェント",
+      "コードレビュー",
+      "LLM",
+      "ソフトウェア品質"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+  }
+}

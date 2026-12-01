@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:42:48.142903+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+    "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントの過剰な確認を減らすため、確認時に必ず「推奨案」を提示させ、事後にその妥当性を検証・学習させることで判断基準を洗練させる実践的な手法の紹介。",
+    "summaryBody": "AIエージェント（Claude Code等）がタスクを実行する際、頻雑な確認が発生してユーザーが「承認疲れ」に陥る問題を解決するためのアプローチが解説されています。著者は、確認プロセスに「AI自身の推奨案」を必須とし、タスク完了後に「もし推奨通りに進めていたらどうなっていたか」を別のAIエージェントに評価（答え合わせ）させる仕組みを構築しました。約600件の確認を分析した結果、確認の約半分が不要であったことや、AIには「不必要に重い操作（送信や催促）を急いで提案する」という癖があることが数値で示されました。この知見を元に、「迷ったら軽い操作を推す」「証拠がない限り急がない」といったルールをプロンプト（CLAUDE.md等）にフィードバックすることで、エージェントの自律的な判断精度を向上させる具体的な方法を提案しています。",
+    "topics": [
+      "Claude Code",
+      "AIエージェント",
+      "Human-in-the-loop",
+      "LLM",
+      "生産性向上"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

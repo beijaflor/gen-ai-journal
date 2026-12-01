@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:56:42.505791+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "NVIDIAが「Nemotron-Labs-Image-30B-A3B」を公開：Pixel as Codeによるエージェント的視覚生成フレームワーク",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "NVIDIAが発表した、画像を「コード」として扱うことで高品質なラスタ画像だけでなく、Webページやグラフなどの編集可能な構造的成果物も生成可能な30Bパラメータの自己回帰型視覚生成モデル。",
+    "summaryBody": "NVIDIAが公開した「Nemotron-Labs-Image-30B-A3B」は、新しい視覚生成フレームワーク『Nemotron-Labs-VisualCreation』のラスタ画像生成コンポーネントです。本モデルは従来の拡散モデルとは異なり、自己回帰型（Autoregressive）のアーキテクチャを採用しており、画像を「Pixel as Code」として扱うのが最大の特徴です。\n\n### 主な技術的特徴\n- **ハイブリッドな成果物生成**: 離散的な視覚トークンを用いたラスタ画像だけでなく、SVG、HTML/CSS、プロットプログラムといった「明示的なコード」を同時に扱うことで、編集可能なWebページやプレゼンテーション資料の生成が可能です。\n- **エージェント的ワークフロー**: 生成、レンダリング、視覚的監査、および修正（リペア）を行うエージェント的なループを組み込んでおり、出力の精度を高めています。\n- **効率的なトークナイザ**: 独自のL24SQ画像トークナイザを採用し、Emu3.5 IBQと比較してエンコード/デコード速度が7〜10倍向上しています。\n- **高いベンチマーク性能**: GenEvalやWISE Verifiedにおいて、GPT Image 2やFLUX.2 Devといった既存の強力なモデルに匹敵、あるいは上回るスコアを記録しています。\n\nモデルは30Bの総パラメータ（うち3Bがアクティブ）を持ち、vLLM等のライブラリを通じて推論が可能です。非商用研究・評価目的のNVIDIAライセンスの下で提供されています。",
+    "topics": [
+      "NVIDIA",
+      "Text-to-Image",
+      "Nemotron",
+      "Autoregressive Model",
+      "Multimodal AI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 25,
+      "overall": 92
+    },
+    "originalTitle": "nvidia/Nemotron-Labs-Image-30B-A3B · Hugging Face"
+  }
+}

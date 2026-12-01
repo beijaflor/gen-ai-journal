@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:52:28.040218+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントによる分析の検証：O'Reilly「The Monday Morning Agent」による監査手法の導入",
+    "url": "https://www.oreilly.com/radar/the-monday-morning-agent-the-pundit-audit/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントが行うデータ分析の誤りや論理の飛躍を防ぐため、別のエージェントに「監査（監査役）」を担わせる相互検証のアプローチとその有効性を解説する。",
+    "summaryBody": "O'Reillyの「The Monday Morning Agent」シリーズは、アメリカンフットボールの統計分析を題材にAIエージェントの活用を探求しています。本記事では、分析を担当するエージェントとは別に、その結論が証拠データと一致しているかを検証する「チェッカーエージェント」を導入する手法（Pundit Audit）を紹介しています。具体的には、ターンオーバー数と勝率の相関関係の分析において、AIが「より高い」「より低い」といった比較表現を数値を逆に解釈して出力するミスを、チェッカーエージェントが100%検知できた事例を示しています。AIによるデータ分析では、計算結果だけでなく、その解釈を述べる「言葉」が数値を正しく反映しているかを厳密にチェックする必要があり、役割を分離したマルチエージェント構成が信頼性向上に寄与することを強調しています。",
+    "topics": [
+      "AIエージェント",
+      "データ分析の信頼性",
+      "マルチエージェントシステム",
+      "品質管理",
+      "LLM監査"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 40,
+      "overall": 82
+    },
+    "originalTitle": "The Monday Morning Agent: The Pundit Audit – O’Reilly"
+  }
+}

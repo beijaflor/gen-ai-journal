@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:44:18.805693+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "No Review で実現する高速開発 ― レビューをする領域・しない領域",
+    "url": "https://speakerdeck.com/toshimaru/no-review-development",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIによるPR増加が招くレビューのボトルネックを解消するため、人間がレビューすべき高リスク領域と、AIや自動承認に任せる領域を峻別する「No Review」運用の実践と成果を解説しています。",
+    "summaryBody": "AIコーディングの普及に伴い、Pull Request（PR）数が爆増しコードレビューが開発のボトルネック化しています。本資料では、人間によるレビューを必須としない「No Review」運用の基準と実践方法を提案しています。\n\n### レビューの選別基準\n- **人間がレビューすべき領域**: 業務ロジックの核心、決済やセキュリティ等の高影響箇所、DB設計やAPI等の不可逆な変更。\n- **No Reviewで良い領域**: 自動生成コード、定型コード（ボイラープレート）、機能フラグ裏のコード、ドキュメント修正など。\n\n### 運用の成立条件\n心理的安全性の高いチーム（High-Trust Team）であること、AIレビューの活用、および「問題があってもすぐ戻せる」仕組み（フィーチャーフラグ、即時リバート環境）の整備が前提となります。実際の導入結果として、PR数は2倍に増加し、重大なバグを発生させることなくリリースを前倒しできた実績が示されています。\n\n### 未来展望\n開発は「人間がループの中にいる」状態から、AIがマージ判断まで行う「ソフトウェアファクトリー」へと進化し、エンジニアの役割はAI開発ループを設計する側へ移行すると述べています。",
+    "topics": [
+      "コードレビュー",
+      "生産性向上",
+      "AIエージェント",
+      "GitHub",
+      "エンジニアリングマネジメント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 5,
+      "overall": 94
+    }
+  }
+}

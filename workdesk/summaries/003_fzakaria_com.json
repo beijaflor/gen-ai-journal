@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T03:00:16.262714+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "プログラミング言語は人間のためのもの：LLVM IR用借用チェッカー「borrIR」の登場",
+    "url": "https://fzakaria.com/2026/11/27/programming-languages-are-for-humans",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "AIエージェントが開発の主体となる時代を見据え、人間向けの高級言語を介さずLLVM IRに直接メモリ安全性を付与する借用チェッカー「borrIR」が発表されました。",
+    "summaryBody": "AI（エージェント）が自律的にコードを生成・修正する「エージェント・エンジニアリング」の時代において、人間が理解しやすいRustなどの高級言語を使用する意義を問い直し、LLVM IRという低レイヤーで直接メモリ安全性を検証するアプローチを提案しています。borrIRは、LLVM IRに対してRustの借用チェッカー（Borrow Checker）と同様の静的解析（所有権の追跡、NLL、データフロー解析など）を実行するツールです。これにより、AIは高レベルな抽象化に縛られることなく、型情報を保持したアセンブリレベルでの安全なコーディングが可能になります。また、libcに依存しない標準ライブラリ「libir」やパッケージマネージャーも同梱されており、極小かつ自己完結したELFバイナリを生成するパイプラインを提供します。プログラミング言語はあくまで人間のためのインターフェースであり、AI駆動の開発においては検証器付きの中間表現こそが最適であるという哲学に基づいています。",
+    "topics": [
+      "LLVM IR",
+      "借用チェッカー",
+      "メモリ安全性",
+      "AIエージェント",
+      "コンパイラ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Programming languages are for humans"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:55:29.830255+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで",
+    "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Google Antigravity SDK を活用し、検証ゲートや再試行ループを組み込むことで、複雑なタスクを高い信頼性で遂行する自律型エージェントシステムを構築する手法を解説。",
+    "summaryBody": "ソフトウェア開発が単一のプロンプトからシステム設計へと移行する中、エージェントの信頼性を高める「ループ」の構築が重要になっています。本記事では、タスクの複雑さに応じた5つの階層を定義し、マルチステップなタスクで成功率が指数関数的に低下する数学的背景を説明した上で、検証ゲート（テストやコンパイラ）と1回以上の的を絞った再試行を組み合わせることで成功率を劇的に向上させる方法を提案しています。具体的な設計指針として、Gitによる永続的な状態管理、AGENTS.md/SKILL.mdによる指示の標準化、リソース予算（トークン数・呼び出し回数）の設定を挙げています。また、Google Antigravity SDKを用いたPython実装例を通じて、監督（Supervisor）と実行（Implementer）のエージェントを分担させ、自律的にデバッグ・実行を繰り返す耐久性の高いワークフローの構築手順を詳説しています。",
+    "topics": [
+      "AIエージェント",
+      "Google Antigravity",
+      "システムアーキテクチャ",
+      "ソフトウェアエンジニアリング",
+      "LLM開発"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:43:26.757808+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIに実装を任せるなら、人間は何を書くのか？ ― SoutherによるExample駆動開発",
+    "url": "https://speakerdeck.com/gishi_yama/jjugccc26f",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "ドメイン特化型言語「Souther」を用い、人間が検証済みの仕様（Example）を定義しAIが実装を担う、次世代の「Example駆動開発」の手法を解説する。",
+    "summaryBody": "本資料は、JVM上で動作するドメインロジック記述特化型言語「Souther」を用いた「Example駆動開発（EDD）」の重要性を提唱しています。生成AIの台頭により実装が自動化される中で、人間が担うべき役割は「検証済みのSource of Truth（真実の源泉）」としての仕様を定義することであると説明。Southerは、言語機能として具体的な入出力の組（Example）を組み込んでおり、コンパイル時に仕様の妥当性を検証可能です。また、テスト技法に基づいた網羅性の自動測定や、不足している入力例をAIのように提案する機能を備えています。これにより、人間は「業務上の正しい判断」に集中し、複雑な網羅確認や実装の細部をツールやAIと協調して進める新しい開発プロセスの実践が可能になります。出力はJavaクラスとして既存プロジェクトに統合可能です。",
+    "topics": [
+      "Souther",
+      "Example駆動開発",
+      "ドメインモデリング",
+      "生成AI",
+      "JVM"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 65,
+      "overall": 92
+    }
+  }
+}

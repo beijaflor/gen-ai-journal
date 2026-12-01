@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:43:39.906253+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントでCIのテストを速くし続ける - Nature Engineering Blog",
+    "url": "https://engineering.nature.global/entry/2026/11/30/162328",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントにCI高速化の目標を与え、自律的な試行錯誤を通じてテスト時間を60%以上、コストを80%以上削減したNature社の事例紹介。",
+    "summaryBody": "Nature社では、AIエージェントによるPR生成の増加に伴い、CIテストの遅延が深刻な課題となっていました。そこで「CIを50%高速化する」という目標をAIエージェントに設定し、自律的な改善を試みました。エージェントは、ASTを活用したテスト収集によるコンパイルのスキップ、DB並列接続の許可による実行効率の向上、有効期限を考慮した高度なビルドキャッシュ管理、そして複数ジョブを強力なCPUを搭載した単一ジョブへ集約することによるビルド重複の排除など、多岐にわたる最適化を提案・実施しました。一部のコード改修（グローバル変数依存の解消）に失敗するなどの限界も見られましたが、最終的にテスト時間を12分から4分未満へと短縮することに成功しました。AIが「テストが通る」という明確な制約下で人間以上に粘り強く試行錯誤を行う、エージェント活用の好例です。",
+    "topics": [
+      "AIエージェント",
+      "CI/CD",
+      "Go",
+      "GitHub Actions",
+      "パフォーマンス最適化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

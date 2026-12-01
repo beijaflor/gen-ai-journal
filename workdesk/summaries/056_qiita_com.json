@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:46:57.725595+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える",
+    "url": "https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AI開発において仕様の明文化が品質に与える影響を、GoogleやGitHubなどの最新研究データから分析し、実装速度の向上と検証コスト増大のトレードオフを論じている。",
+    "summaryBody": "AIによるコード生成が普及する中で注目される「仕様駆動開発（SDD）」の効果と課題を考察した記事です。Googleの研究では、事前・事後条件の整理によりバグ検出率が最大約10ポイント向上する一方で、トークン消費量も38%増加することが示されています。また、AI導入によりコミット数は激増するもののリリース数の増加は限定的であるというGitHubの分析や、AIコード比率が高いほど人間によるレビュー開始までの時間が延びる（レビュー負荷が増大する）統計を紹介しています。結論として、単に仕様書の量を増やすのではなく、検証や保守まで含めた開発全体のライフサイクルコストを評価し、期待する振る舞いを明確にする設計判断の重要性が高まっていると説いています。",
+    "topics": [
+      "AI開発",
+      "仕様駆動開発 (SDD)",
+      "ソフトウェア工学",
+      "生産性分析",
+      "開発プロセス"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

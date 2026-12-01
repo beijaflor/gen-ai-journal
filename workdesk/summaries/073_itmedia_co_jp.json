@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:43:00.740629+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+    "url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+    "language": "ja",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "キオクシアとNVIDIAが提携し、高価で容量に限界があるHBMの補完として、SSDをAIシステムの「メモリ拡張」領域として活用する概念実証を開始した。",
+    "summaryBody": "キオクシアは、AI処理の性能を左右する「メモリ不足」を解消するため、米NVIDIAと共同でSSDをメモリの拡張領域として活用するPoC（概念実証）を開始しました。現在、GPUと直結するHBMやDRAMは高速ですが、容量当たりのコストが高く、大規模なAIモデルやRAG、KVキャッシュの増大に対応しきれないという課題があります。今回の提携では、CPUを介さずにGPUが直接SSDからデータを読み取る「NVIDIA SCADA」ソフトウェア技術を活用します。144台の高性能SSDを搭載したシステムで、従来のHBM単体では扱えなかった「2兆個のベクトルデータ」を処理できるか検証し、SSDをストレージから「メモリ層の拡張」へと進化させることで、AIシステムの性能向上と低コスト化の両立を目指します。",
+    "topics": [
+      "キオクシア",
+      "NVIDIA",
+      "SSD",
+      "AI半導体",
+      "メモリ拡張"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 3,
+      "mainJournal": 88,
+      "annexPotential": 12,
+      "overall": 90
+    }
+  }
+}

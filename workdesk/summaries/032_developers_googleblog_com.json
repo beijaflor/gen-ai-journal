@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:53:19.187419+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Ironwood（TPU7x）におけるMoEトレーニングのベンチマーク、パート1：8,192チップへのスケーリング",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Google Cloudの第7世代TPU「Ironwood」を用い、DeepSeek-V3 671Bモデルのトレーニングを8,192チップまでスケールさせるための最適化手法とベンチマーク結果を詳細に解説する。",
+    "summaryBody": "Google Cloudの第7世代TPU「Ironwood (TPU7x)」を使用し、大規模混合エキスパート（MoE）モデルであるDeepSeek-V3 671Bのトレーニング性能を検証したレポートです。8,192チップという大規模環境において、計算、メモリ、相互接続のボトルネックをいかに解消したかに焦点を当てています。\n\n主な最適化技術は以下の通りです：\n- **FP8量子化**: 行列演算だけでなく、collective通信（all-gather等）を量子化することで、ステップ時間を最大31%短縮。\n- **カスタムカーネル**: JAX/Pallasを用いたGMM v2（grouped matmuls）、Splash Attention、Ragged Sortの実装により、疎なエキスパート計算を効率化。\n- **シャッディング戦略**: FSDPとEP（Expert Parallelism）を組み合わせ、ICI（Inter-Chip Interconnect）ドメイン内での通信を最適化。\n- **メモリ管理**: トークンチャンキングによるメモリ節約と計算・通信のオーバーラップ、および動的なDroplessルーティングの導入。\n\nベンチマーク結果では、2,048チップで56%のEMFU（Effective Model FLOPs Utilization）を達成し、8,192チップにおいても高いスケーリング効率を維持しています。次回のPart 2では、通信をさらに隠蔽する「batch-split schedule」について詳述される予定です。",
+    "topics": [
+      "TPU7x",
+      "DeepSeek-V3",
+      "Mixture of Experts",
+      "FP8 Quantization",
+      "Distributed Training"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 95
+    },
+    "originalTitle": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips"
+  }
+}

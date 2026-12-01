@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:45:30.894566+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェントと画面の間に AG-UI を推す理由",
+    "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントとUI間の通信仕様に共通規格「AG-UI」を採用することで、複数ランタイムの統合やフロントエンド実装の簡素化を実現するメリットを解説した技術記事。",
+    "summaryBody": "AIエージェントの実行基盤とフロントエンドを接続する際、通信形式の不一致が開発のオーバーヘッドになります。本記事では、特定のライブラリに依存しないオープンな仕様「AG-UI (Agent-User Interaction Protocol)」の採用を推奨しています。Vercel AI SDKなどの特定ライブラリの独自形式に依存する場合、ライブラリの更新がバックエンドに波及するリスクがありますが、AG-UIは共通規格としてこれを防ぎます。記事ではTanStack AI v1をクライアントに用いた実装例を元に、ツール実行や承認待ち（Interrupt）、生成ジョブの共通受信処理、さらには再接続や終了イベントの厳格な扱いといった実戦的な知見が網羅されています。MCPやA2Aと並び、UI層の標準化を担うAG-UIの重要性を説く内容です。",
+    "topics": [
+      "AG-UI",
+      "AIエージェント",
+      "TanStack AI",
+      "フロントエンド",
+      "LLM"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

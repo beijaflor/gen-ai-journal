@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:49:21.986444+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "LLMがコードとして重みを書き出す言語モデルアーキテクチャ：勾配降下なしで重みの97%を構築",
+    "url": "https://weights-as-code.pages.dev/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LLMが生成したコンパイラによってコーパス統計をスパーステーブル化し、重みの97%を勾配学習なしで構成する新しい言語モデルアーキテクチャの提案。",
+    "summaryBody": "本研究は、フロンティアLLMがニューラルネットワークの重みを直接書き出す「Weight-space programming (WSP)」の概念を拡張したものです。具体的には、LLMが作成したコンパイラを用いて31.8Bトークンの統計情報を7.96GiBの凍結されたスパーステーブルに変換し、これをモデルの総容量の97%以上に割り当てます。勾配降下法で学習するのはその上に乗る103Mパラメータのネットワークのみでありながら、FineWeb-Eduでの評価ではベースラインより11%低いパープレキシティを達成。これはKaplanらのスケーリング則においてパラメータを1.5倍にしたのと同等の効果です。さらに、外部エディットレイヤーにより、学習なしで1事実あたり12msという高速な知識更新が可能であり、10,000件の連続編集後も高い精度とモデルの安定性を維持します。",
+    "topics": [
+      "Weight-space programming",
+      "LLM Architecture",
+      "Knowledge Editing",
+      "Parameter Efficiency",
+      "Sparse Tables"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 65,
+      "overall": 92
+    },
+    "originalTitle": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code"
+  }
+}

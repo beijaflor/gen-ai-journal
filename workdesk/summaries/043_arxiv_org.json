@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:50:18.442056+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ループ型モデルによる高速マルチトークン予測法「Floodgates」",
+    "url": "https://arxiv.org/abs/2611.33896",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "ループ型言語モデルの浅い層をドラフト、深い層を検証に使用する自己投機的デコード手法「Floodgates」により、最大7.5倍の推論加速を実現。",
+    "summaryBody": "本研究は、パラメータを再利用して計算ステップを調整できる「ループ型言語モデル」の特性を活かし、推論速度を劇的に向上させる手法「Floodgates」を提案しています。既存の自己投機的デコード（Self-Speculative Decoding）では、浅いループをドラフト、深いループを検証に用いていましたが、Floodgatesはこれにマルチトークン予測の概念を導入しました。具体的には、末尾にマスク用トークンのブロックを追加し、LoRA（低ランク適応）を用いて複数の未来トークンを並列にドラフト（下書き）させます。この手法の強みは、浅いドラフトが検証フェーズで生成された「深い計算に基づくKVキャッシュ」を条件として利用できる点にあります。7つのモデルと5つのベンチマークを用いた検証では、多くのケースで最速のロスレス・デコード手法となり、最大7.5倍の高速化を達成しました。",
+    "topics": [
+      "Looped Language Models",
+      "Speculative Decoding",
+      "Inference Acceleration",
+      "Multi-token Prediction",
+      "LoRA"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 12,
+      "overall": 92
+    },
+    "originalTitle": "Looped Models are Fast Multi-Token Predictors"
+  }
+}
