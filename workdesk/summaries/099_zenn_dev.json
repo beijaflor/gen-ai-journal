@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:52:54.443475+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
+    "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "SSH経由のリモートサーバーで動作するClaude Codeに対し、必要な時だけ手元のマイクを有効化して音声を転送する軽量な仕組みの構築事例。",
+    "summaryBody": "リモート開発サーバー上のClaude Codeをターミナル経由で利用する際、ローカル端末のマイクを使って音声入力を行うための技術的な取り組みを紹介しています。OS標準の音声入力ではなく、コーディング向けに調整されたClaude Code自体の音声認識能力を活かすため、仮想マイクとSSHトンネルを組み合わせた「micmux bridge」を構築しています。この仕組みは、リモート側での録音要求を検知したタイミングのみローカルマイクを起動する設計になっており、プライバシーとリソース負荷に配慮されています。また、tmux環境や各種ターミナルエミュレーターへの対応、先行する類似事例との比較、セキュリティ上の注意点についても解説されています。",
+    "topics": [
+      "Claude Code",
+      "SSH",
+      "音声認識",
+      "リモート開発",
+      "Rust"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 40,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:45:58.293384+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+    "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントにRISC-Vバイナリを直接最適化させ、その機能等価性をLean 4で形式検証することで、コンパイラの-O3を超える性能向上と正当性の保証を両立した手法の解説。",
+    "summaryBody": "ツール「NoCompiler」に機能等価性（Functional Equivalence）を検証する機能を導入し、AIエージェントにコンパイラ（-O3）以上の最適化を機械語レベルで行わせる試みを紹介しています。記号実行、算術式の正規化、および関係不変条件（Relational Invariant）を用いることで、最適化前後の命令列が観測可能な範囲で同一の挙動をすることをLean 4で形式証明しています。実験では、TensorFlow Lite Microなどの組み込みライブラリを対象に、最大で約66%のCPUサイクル数削減を達成。AIによる最適化のバグを形式検証によって排除しつつ、特定のハードウェアや制約に特化した、汎用コンパイラを超える最適化の可能性を示しています。",
+    "topics": [
+      "Lean 4",
+      "形式検証",
+      "RISC-V",
+      "コンパイラ最適化",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 98,
+      "annexPotential": 15,
+      "overall": 96
+    }
+  }
+}

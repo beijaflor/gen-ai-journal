@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:50:57.513491+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "SKILL.md の肥大化に効く Knowledge Studio 紹介 / 社内ナレッジとデータ基盤をスマートに接続するには",
+    "url": "https://zenn.dev/google_cloud_jp/articles/knowledge-studio-skills-consolidation",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Google Cloud の Knowledge Studio を活用し、AI エージェント向けの膨大な SKILL.md を Context Set に統合・整理することで、分析精度を維持しつつトークン消費量を約 27% 削減する手法の紹介。",
+    "summaryBody": "AI エージェントに BigQuery などのデータ分析をさせる際、テーブル定義や KPI ルールを記述した `SKILL.md` が肥大化し、定義の衝突やトークン消費の増大を招く問題があります。本記事では、Google Cloud の Knowledge Catalog 内の新機能「Knowledge Studio」を用いて、これらのナレッジを構造化された「Context Set」へ移行・整理する方法を解説しています。Enrichment Task を利用して既存の仕様書やスキル群から知識を自動抽出し、人間が承認（Approve）することで、信頼性の高い共通知識基盤を構築できます。検証の結果、整理後の環境では Gemini 4 Neon を用いた分析タスクにおいて、正答率を維持したままトークン消費量を 27.3% 削減、回答時間を 7.6% 短縮することに成功しました。組織共通のルールは Context Set に、個人の手順や規約は `SKILL.md` に残すという役割分担が推奨されています。",
+    "topics": [
+      "Google Cloud",
+      "Knowledge Studio",
+      "AIエージェント",
+      "BigQuery",
+      "Model Context Protocol"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 95
+    }
+  }
+}

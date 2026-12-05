@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:48:35.048478+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Code のセッションを横で要約し続ける Mods を作った",
+    "url": "https://blog.nishimu.land/entry/2026/11/30/200331",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Claude Codeのターミナル出力の横に、セッションの目的やAIの判断、ファイル変更フローなどをリアルタイムで要約表示するプラグイン「explain-live」の開発。",
+    "summaryBody": "AnthropicのCLIツール「Claude Code」向けのプラグインシステム（Mods）を利用し、会話の進行に合わせてセッション情報を要約し続ける「explain-live」を開発。エージェントによる膨大な出力をすべて読む負担を軽減するため、サイドペインに『目的・方針』『AI独自の判断』『現在のステータス』『ユーザーへの選択肢』『ファイル間の関係図』などを動的に表示します。返答ごとにコンテキストをフォークして別モデルに要約させる仕組みで、開発者は常に全体像を把握しながらAIとの共同作業が可能になります。",
+    "topics": [
+      "Claude Code",
+      "Anthropic",
+      "AIエージェント",
+      "開発ツール",
+      "LLM"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

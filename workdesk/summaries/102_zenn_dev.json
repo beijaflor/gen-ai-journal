@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:52:12.411979+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Orca Botsが便利すぎたので色々作ってみた",
+    "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIコーディングエージェント管理IDE「Orca」の新機能である常駐型Botを活用し、日々のスケジュール作成やPRレビュー、AIの自己改善ループを自動化した実践的な活用事例を紹介しています。",
+    "summaryBody": "この記事では、2024年11月にベータ版がリリースされた「Orca Bots」の活用事例を解説しています。Orca Botsは「SOUL.md（役割）」と「MEMORY.md（記憶）」を持つ常駐型AIエージェントで、ローカル環境での自律的な動作が特徴です。\n\n著者は以下の3つの主要なBotを作成・運用しています。\n1. **スケジュール作成Bot**: Slack、GitHub、カレンダー、タスク管理ツールから情報を集約し、毎朝9時にその日の行動予定をHTMLダッシュボードとして出力します。\n2. **PR一次レビューBot**: 2時間おきにGitHubを監視。過去のレビュー修正履歴を学習しながら、GACKT風の口調でレビューの下書きを自動作成します。\n3. **改善サイクルBot**: Claude Codeの対話履歴を分析し、ユーザーからの指摘を抽出して自動で`CLAUDE.md`等のルールファイルを更新。AIの回答品質を自律的に向上させます。\n\nこれらの事例を通じて、Botごとに独立した環境と記憶を持たせることで、自己改善評価サイクルを容易に構築できるOrca Botsの強力な自動化ポテンシャルを示しています。",
+    "topics": [
+      "Orca",
+      "AIエージェント",
+      "自動化",
+      "生産性向上",
+      "GitHub"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

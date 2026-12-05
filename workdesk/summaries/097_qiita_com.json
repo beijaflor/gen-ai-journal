@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:53:21.256997+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "個人的な課題を解決するアプリをたくさん作ってくれてありがとうAI大好き！",
+    "url": "https://qiita.com/okayus/items/abb0ecfb6ca82e5e5237",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AI（Claude Code）とCloudflareを活用し、日常の小さな課題を解決する5つのWebアプリを高速に開発・運用している実践例の紹介。",
+    "summaryBody": "Claude Codeを活用して個人の日常的な課題を解決するための複数のWebアプリケーションを開発した実践記録です。紹介されているアプリは、技術ニュースの階層別解説サイト「透き通る」、学習用クイズアプリ「まず覚える」、日々の活動を記録する「苔むす」、猫の健康管理「nyalog」など多岐にわたります。\n\n技術スタックは Cloudflare Workers を中心に、React 19、Hono、D1 (DB)、Drizzle ORM、R2 (ストレージ) を採用し、すべて無料枠内で運用されています。開発プロセスでは Claude Code を Docker サンドボックス内で動作させ、Cloudflare のセットアップを自動化する 15 種類の自作「skill」を用いることで、高速なアプリ量産を実現しています。AI による開発の加速だけでなく、パスキー認証の実装や GitHub Actions によるデプロイフローなど、実用的な個人開発のテンプレートとしても非常に参考になる内容です。",
+    "topics": [
+      "Cloudflare Workers",
+      "Claude Code",
+      "個人開発",
+      "Hono",
+      "React"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 3,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 88
+    }
+  }
+}

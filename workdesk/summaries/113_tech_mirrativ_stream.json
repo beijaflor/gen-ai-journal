@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:49:31.404016+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』",
+    "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "ミラティブがClaude Artifactsを活用して構築した、テスト分析から設計・実装までをAIと共創するQA基盤「MirraQ」の導入事例と設計思想。",
+    "summaryBody": "株式会社ミラティブの品質保証部が、Claude Artifactsを活用した新たなQA基盤「MirraQ（ミラキュー）」を開発しました。従来、テスト設計プロセスでは情報の分散や属人化、手作業の多さが課題となっていましたが、MirraQはClaudeの「スキル（マニュアル/知識データ/スクリプト）」とArtifactsの可視化機能を組み合わせることで、これらの課題を解決しています。特筆すべき点は「AIに任せすぎない」設計で、仕様の不備を質問表として出力させたり、優先度の判定をAIの分析結果にリスクベースドテストのロジック（プログラム）を掛け合わせて機械的に算出したりする仕組みを導入しています。これにより、要件定義とテスト設計の並行進捗が可能になり、テスト項目書作成のリードタイムが劇的に短縮されました。Webアプリ自作ではなくArtifactsを選んだ背景には、セキュリティ（Claude Teamの保証）、開発スピード、保守コストの観点があったとしています。",
+    "topics": [
+      "Claude Artifacts",
+      "QAエンジニアリング",
+      "テスト設計自動化",
+      "Mirrativ",
+      "生成AI活用"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 90
+    }
+  }
+}

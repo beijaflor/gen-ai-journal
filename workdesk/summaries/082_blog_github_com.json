@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:57:22.156000+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "メンテナが必要なのはAIによるバグ報告ではなく「修正案」である：GitHubとMicrosoftによるパイロットプロジェクトの成果",
+    "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "GitHubとMicrosoftは、AIを用いて脆弱性の発見から修正案の提示までを行うパイロット運用を行い、オープンソースメンテナの負担を大幅に軽減しながら迅速なセキュリティ修正を実現した。",
+    "summaryBody": "GitHubとMicrosoftは、AIエージェントを活用した脆弱性スキャン・修正支援システム「Codename MDASH」のパイロット運用結果を公開しました。現在、AIによる脆弱性スキャンが普及したことで、メンテナには大量の（時に誤検知を含む）報告が押し寄せ、大きな負担となっています。このプロジェクトでは「発見・フィルタリング・人間による検証・プライベート報告・修正」という一連のプロセスを構築。ExpressやImageMagickなど6つの主要OSSプロジェクトに適用した結果、提示された99件の報告のうち、既に55件がメンテナによって修正されました。特に、AIが生成した修正案を人間（リサーチャー）が検証してから報告する仕組みにより、メンテナは「ノイズ」に悩まされることなく、数分から数日でパッチを適用できています。AIを単なる「発見器」としてではなく、メンテナのワークフローを支援する「解決ツール」として活用する重要性を強調しています。",
+    "topics": [
+      "OSSセキュリティ",
+      "AIエージェント",
+      "脆弱性管理",
+      "Codename MDASH",
+      "GitHub Security Lab"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 70,
+      "overall": 92
+    },
+    "originalTitle": "Maintainers don’t need more AI bug reports. They need fixes. - The GitHub Blog"
+  }
+}

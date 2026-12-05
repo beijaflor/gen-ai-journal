@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:50:44.876958+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "pstackのアーキテクチャ解説と日本語リファレンス",
+    "url": "https://llyql57e4w.artifactshare.link/",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントフレームワーク「pstack」の4層構造による設計思想を解剖し、コンテキスト削減手法や法務ドメインへの応用、全playbookの日本語リファレンスを網羅的に解説した記事。",
+    "summaryBody": "この記事は、AIエージェントフレームワーク「pstack（v0.15.50）」の高度な設計パターンを詳解しています。主な特徴は、依頼を振り分けるルーター（mode）、手順書（playbook）、行動原則（principle）、ツールスキルの4層に機能を分離するアーキテクチャです。特に、24個の原則を索引化して必要な時だけ読み込む「二段階読み込み」により、コンテキスト消費を約90%削減しつつ、ハルシネーションを防ぐ手法が画期的です。また、親エージェントから子・孫エージェントへ共通ルールを伝播させる仕組みや、「作成者と検証者を分ける」という厳格な品質管理プロセスも紹介されています。後半では、この設計思想を法務ドメインへ移植する具体的なマップや、22種類のplaybookの日本語リファレンスが提供されており、実用的なエージェント構築の指針となります。",
+    "topics": [
+      "pstack",
+      "AIエージェント設計",
+      "プロンプトエンジニアリング",
+      "コンテキスト最適化",
+      "LLMオーケストレーション"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 98,
+      "annexPotential": 30,
+      "overall": 97
+    }
+  }
+}

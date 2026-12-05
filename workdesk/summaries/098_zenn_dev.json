@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:53:08.302761+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Kiro のクラウドセッションからVPC の開発用 DB に接続してみた",
+    "url": "https://zenn.dev/aws_japan/articles/6c55ba24245d75",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "KiroのクラウドセッションとVPC接続機能を活用し、ローカル環境を介さずセキュアにAWS VPC内の開発用データベースへ接続・操作するための具体的な構築手順を解説しています。",
+    "summaryBody": "AIエージェントKiroをクラウド上のサンドボックスで実行する「クラウドセッション」と、それを任意のVPCに接続する「VPC接続」機能を組み合わせる方法を詳説したガイドです。従来の手法（VPNやEC2上での実行）と比較して、ローカルPCのセキュリティリスク低減や管理負荷の軽減といったメリットを挙げています。具体的な構成として、CloudFormationを用いたVPCおよびRDS (SQL Server) のプロビジョニング、Kiro管理画面でのVPC接続設定、環境変数を用いたセキュアなパスワード管理の手順が含まれています。最終的にKiro IDEからエージェントが自動的にライブラリをインストールし、VPC内のDBに対してSQLクエリを実行して結果を取得できることを実証しています。企業環境でAIエージェントにセキュアなデータアクセス権限を与えるための実践的なリファレンスとなっています。",
+    "topics": [
+      "Kiro",
+      "AWS",
+      "VPC",
+      "RDS",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

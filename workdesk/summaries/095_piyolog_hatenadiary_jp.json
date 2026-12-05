@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:53:47.613500+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "RSA-2048がAIで破られたとする噂についてまとめてみた",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/01/141605",
+    "language": "ja",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "2026年11月下旬にSNSで拡散した「フロンティアAIがRSA-2048を破った」という噂について、Anthropicの格子暗号研究や独BSIの対応、実際の事実関係を時系列で解説しています。",
+    "summaryBody": "本記事は、2026年11月末にX（旧Twitter）を中心に広がった「AI研究所が2048ビットのRSA暗号を破った」という噂の経緯と実態を整理したものです。事象の発端は、研究者によるSNS上の発言やAnthropicのエンジニアによる投稿が伝言ゲームのように歪んで拡散されたことにあり、ビットコインの安全性が危ういといった憶測まで飛び交いました。しかし、実際にはAnthropicが公開したのは「格子暗号」に関する理論的な解析論文であり、RSA暗号（素因数分解）を対象としたものではありません。ドイツ連邦情報セキュリティ庁（BSI）も精査を表明しましたが、現時点でRSA-2048が破られたという証拠は存在しません。Anthropicの成果も、NISTが標準化した耐量子暗号（ML-KEM/ML-DSA）の基盤理論に漸近的な改善を示すものではあるものの、実用的なパラメータにおいて即座に脅威となるものではないことが解説されています。",
+    "topics": [
+      "RSA-2048",
+      "Anthropic",
+      "暗号解読",
+      "格子暗号",
+      "情報セキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 25,
+      "overall": 90
+    }
+  }
+}

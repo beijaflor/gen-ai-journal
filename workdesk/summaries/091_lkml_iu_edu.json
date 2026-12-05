@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:54:44.538505+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "「AIの指摘は文脈を欠く」：SquashfsメンテナがAI主導のカーネルパッチレビューに猛反発",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "language": "en",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "SquashfsメンテナのPhillip Lougher氏が、AIを用いたパッチレビューを行うAndrew Morton氏に対し、AIの文脈欠如とメンテナへの過度な負担を理由に激しい抗議を行った。",
+    "summaryBody": "SquashfsのメンテナであるPhillip Lougher氏は、Andrew Morton氏によるAI（Claude Fable）を活用したコードレビューに対し、強い不快感と抗議を表明した。Morton氏はAIの指摘に基づき、パッチセット内のバグや仕様の不整合を指摘したが、Lougher氏は、AIは文脈や洞察を欠いており、分析の深さによって回答が矛盾する「無限のサイクル」を生むと反論した。具体的には、Squashfsの歴史的な設計思想であるメタデータ間のパディング禁止などの仕様がAIに正しく理解されていない点を挙げた。さらにLougher氏は、このようなAI主導のレビューがメンテナに対する「いじめ」になっており、開発の現場を疲弊させていると述べ、カーネル開発におけるAIの盲目的信奉に警鐘を鳴らしている。",
+    "topics": [
+      "Linux Kernel",
+      "Squashfs",
+      "AI Code Review",
+      "Maintainer Conflict",
+      "Open Source Development"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 2,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues"
+  }
+}

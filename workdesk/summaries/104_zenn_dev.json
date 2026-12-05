@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:51:43.153101+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェントサンドボックスに弾力性を与える：AIエージェント実行基盤におけるスケーラビリティとコストの最適化",
+    "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントの予測困難なワークロードに対し、KEDAやバルーンPodを活用してKubernetes上で迅速かつ経済的なサンドボックス環境を構築する手法と知見を解説しています。",
+    "summaryBody": "AIエージェント構築プラットフォーム「AI Worker Platform」における、実行環境（サンドボックス）の再設計に関する技術解説です。エージェント特有の断続的かつ負荷予測が困難な「エージェンティックワークロード」に対応するため、従来の固定レプリカ方式から、KEDA（ScaledJob）を用いたアクション駆動のプロビジョニングへと移行した経緯が語られています。具体的には、Kubernetesのスケジューリング遅延を回避するための「バルーンPod」によるノードの事前確保とイメージキャッシュ、GKE Autopilot等のPod単位課金モデルを組み合わせたコスト最適化、さらにCilium CNI環境下での高いPodチャーンに伴うBPFマップ溢れといった、実運用で直面したネットワーク層の課題と対策についても詳述されています。最終的に、現在のPodベースの限界と、Agent Substrate等の「脱コンテナ化」に向けたアーキテクチャの潮流についても考察しています。",
+    "topics": [
+      "AIエージェント",
+      "Kubernetes",
+      "サンドボックス",
+      "プラットフォームエンジニアリング",
+      "KEDA"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 90,
+      "overall": 92
+    }
+  }
+}

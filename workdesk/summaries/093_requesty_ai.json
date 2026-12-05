@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:54:12.876056+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude 5分間キャッシュ vs GPT 30分間キャッシュ：AIコーディングにおける「休憩」のコスト",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Claudeのプロンプトキャッシュ有効期限（5分）がGPT（30分）より短いため、開発者のわずかな休憩がAIコーディング料金を最大23%押し上げている実態を解説。",
+    "summaryBody": "プロンプトキャッシュのTTL（有効期間）の差が、AIコーディングエージェントの運用コストに多大な影響を与えています。AnthropicのClaudeはデフォルトで5分、OpenAIのGPT-6.1等は30分のTTLを設定しており、この25分間の差がコストの「崖」を生んでいます。分析によると、Claude利用料の約15.2%が「5分〜30分の休憩」によるキャッシュ失効と再書き込み（リビルド）に費やされており、これはGPTの0.8%と比較して顕著に高い数値です。\n\n記事では具体的な対策として、4.5分おきに `max_tokens: 0` でリクエストを送る「Keep-alive ping」手法を紹介しており、これによりClaudeのコストを8〜9%削減できるとしています。また、1時間延長オプションの利用は、最初から設定すると逆に8割以上のセッションでコスト増になる罠があることも指摘。開発者は表面上のトークン単価だけでなく、キャッシュの維持時間を考慮した設計が必要であると強調しています。",
+    "topics": [
+      "Prompt Caching",
+      "LLM Cost Optimization",
+      "Claude 3.5 Sonnet",
+      "GPT-6.1",
+      "AI Coding Agents"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    },
+    "originalTitle": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+  }
+}

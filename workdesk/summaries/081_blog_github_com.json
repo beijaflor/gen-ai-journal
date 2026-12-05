@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:57:34.479516+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Agent Host Protocol (AHP) の構築：デバイスを跨いで継続するエージェント・セッションの実現",
+    "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "GitHubが開発したAgent Host Protocol (AHP)は、VS Code、モバイル、クラウド等の異なるデバイス間でAIエージェントのセッションを同期・継続するためのオープンな通信規格です。",
+    "summaryBody": "GitHubは、AIエージェントが特定のアプリのライフサイクルに縛られず、複数のクライアント間でシームレスに動作できるようにする「Agent Host Protocol (AHP)」を公開しました。従来のVS Code拡張機能ベースの実装では、エディタの再起動やウィンドウの閉鎖によってエージェントのセッションが失われるという課題がありましたが、AHPはURIで識別される「チャネル」とリデューサーベースの状態管理を採用することで、高い耐障害性と複数デバイスからの同時操作を可能にしています。現在、VS Code (TypeScript実装) と GitHub (Rust実装) の2つの独立したホストが存在し、異なる言語や環境間での相互運用性が実証されています。開発者は公開されているライブラリ（Rust, TS, Kotlin等）を使用して、独自のツールやエディタにAHPを統合し、Copilotなどのエージェント機能を組み込むことができます。",
+    "topics": [
+      "Agent Host Protocol (AHP)",
+      "AI Agents",
+      "GitHub Copilot",
+      "VS Code",
+      "Interoperability"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Building the Agent Host Protocol for sessions that continue across devices - The GitHub Blog"
+  }
+}
