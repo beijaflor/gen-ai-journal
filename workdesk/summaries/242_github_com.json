@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:05:33.358333+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ソフトウェアファクトリーオンラインハッカソン 開催レポート",
+    "url": "https://github.com/mizchi/playground/blob/main/2026-12-01-software-factory-hackathon-recap/article.md",
+    "language": "ja",
+    "contentType": "🌐 Community & Events (コミュニティ・イベント)",
+    "oneSentenceSummary": "AIに仕様を渡し、実装・検査・修正を自律的に繰り返す「ソフトウェアファクトリー」の構築を競ったハッカソンの知見共有レポート。",
+    "summaryBody": "2026年11月に開催された、AIによる自律的な開発ループ（ファクトリー）の構築をテーマにしたオンラインハッカソンのレポートです。参加者は4時間という短時間で「仕様を入力するとAIが実装し、自動テストや形式検証で検査し、必要なら自律的に修正する」仕組みを構築しました。成果物には、Lean 4による証明を含むシナリオ生成、GoのCLIを量産するTUI、TLA+検証を取り入れたエージェント基盤などが並びました。共通の知見として、合否判定をLLMに任せずコードや決定的なゲートに寄せる重要性、判定器そのものがAIの試行錯誤を支える道具になること、そして「面白さ」のような定性的評価の自動化の難しさが浮き彫りになっています。",
+    "topics": [
+      "AIエージェント",
+      "ソフトウェアファクトリー",
+      "自動テスト",
+      "形式手法",
+      "LLM"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 30,
+      "overall": 95
+    }
+  }
+}

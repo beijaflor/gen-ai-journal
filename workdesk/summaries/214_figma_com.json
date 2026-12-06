@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:11:57.747418+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "FigmaのマルチプレイヤーAIエージェントプラットフォームを保護する方法",
+    "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Figmaは、サンドボックス化、動的スコープ付きトークン（FigJWT）、およびネットワーク制限を組み合わせ、マルチプレイヤー環境でのAIエージェントの安全な権限管理を実現しています。",
+    "summaryBody": "Figmaは、AIエージェントがユーザーに代わって共同編集を行う際のセキュリティ基盤を解説しています。主な対策は3点です。第一に、最小権限を適用した「FigJWT」を導入し、推論やツール実行の権限をワークロード単位で制限。第二に、ファイルアクセス権限を一元化されたDSL（独自ドメイン言語）で管理し、エージェントが指定されたファイル以外に触れられないよう強制します。第三に、アウトバウンド通信をプロキシ経由で制御し、トークンを特定のサンドボックスに暗号化してバインドすることで、トークンのコピーによる不正利用（LLMjacking）を防止しています。今後は「脳（推論）」と「手（実行）」を分離する構成への進化を目指しています。",
+    "topics": [
+      "AI Security",
+      "Sandboxing",
+      "LLMjacking",
+      "Cloud Architecture",
+      "Figma Engineering"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 96
+    },
+    "originalTitle": "How We Secure Figma’s Multiplayer Agent Platform | Figma Blog"
+  }
+}

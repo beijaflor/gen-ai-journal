@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:07:09.733188+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Lean4で『Vibe証明』駆動開発：AIに実装と証明を任せ、人間は保証内容を定義・検証する",
+    "url": "https://qiita.com/dsol_takatsuru/items/4d3412f4d2b35635af03",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "人間が定理証明言語Lean4で保証すべき仕様を定義し、AIに実装と証明を生成させることで、AIの出力を論理的に検証し開発効率と信頼性を両立させる手法の提案。",
+    "summaryBody": "本記事では、定理証明アシスタント「Lean4」とAIを組み合わせた「Vibe証明」駆動開発というアプローチが紹介されています。従来のAI駆動開発では生成されたコードのレビュー負荷が課題でしたが、この手法では人間が「プログラムが満たすべき性質（仕様）」をLeanの命題として定義し、実装と証明コードの作成をAIに任せます。AIが生成した証明はLeanによって機械的に検証されるため、AIがハルシネーションを起こしても論理的な誤りが即座に検知されます。記事内では無線局のチャネル割り当てを例に、特定の制約条件が「あらゆる入力」に対して常に満たされることを数学的に保証するプロセスを実演しています。これにより、確率的に動くAIを決定論的な検証系に「接地」させ、信頼性の高いソフトウェア開発を低コストで実現する可能性を示唆しています。",
+    "topics": [
+      "Lean4",
+      "定理証明",
+      "AI駆動開発",
+      "形式手法",
+      "ソフトウェア検証"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 65,
+      "overall": 90
+    }
+  }
+}

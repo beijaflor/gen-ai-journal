@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:26:03.876664+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
+    "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "カウシェ社がエンジニア以外の部署でもAIを活用可能にするため、Slack常駐型の「AI社員」botを内製し、業務自動化と社内のAI活用文化を促進した事例を紹介。",
+    "summaryBody": "カウシェは「100人で企業価値1兆円」を目指し、非エンジニアやBPOメンバーもAIの恩恵を受けられる環境を整えるため、Slack上で動作する「AI社員」botを開発しました。このbotはClaude Agent SDKを基盤とし、BigQueryの調査やNotion検索、広報レビューなどを代行します。技術的な特筆点として、メンションなしの投稿に対しても「文脈を読んで反応すべきか」を判定する仕組みにTypeSafeの`jev`を採用し、確率ベースで適切な応答制御を行っています。現在はCS部門を中心に高い効果を上げており、PdMによる分析スキルの追加や他メンバーによる秘書bot開発など、社内のAIムーブメントの起点となっています。",
+    "topics": [
+      "AIエージェント",
+      "Claude",
+      "Slack Bot",
+      "業務自動化",
+      "LLM活用事例"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 88
+    }
+  }
+}

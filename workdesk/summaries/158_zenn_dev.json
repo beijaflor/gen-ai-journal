@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:24:58.936823+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+    "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "MCPサーバーを介して作業手順を「スキル」として動的に取得する構成を採用し、AIエージェントの初期コンテキスト（AGENTS.md）を1/3に軽量化しつつ、複数環境での手順共通化を実現した事例。",
+    "summaryBody": "AIエージェント（Claude CodeやCodex等）の指示ファイルであるAGENTS.mdが肥大化し、開発環境ごとに手順を同期させるコストが増大している課題に対し、Model Context Protocol (MCP) を用いた「Skills over MCP」というアプローチを提案。作業手順を`SKILL.md`としてMCPリソース化することで、エージェントが必要な時にのみ特定の手順を読み込めるようにした。具体的にはPythonを用いたMCPサーバーを構築し、共有メモリの更新やクラウド同期などのツールと手順をセットで提供。これにより、プロンプトの肥大化を防ぎつつ、異なるエージェント間でも常に最新の共通手順を適用可能にしている。記事内ではFastMCPを用いた実装コードも紹介されており、リリース作業の自動化などへの応用可能性についても言及されている。",
+    "topics": [
+      "MCP (Model Context Protocol)",
+      "Claude Code",
+      "AI Agent",
+      "Prompt Engineering",
+      "Python"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 95,
+      "overall": 90
+    }
+  }
+}

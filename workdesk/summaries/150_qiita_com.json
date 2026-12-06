@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:26:47.654654+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI エージェントに任せた長時間ジョブの完了検知をどう設計するか",
+    "url": "https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントに依頼した長時間ジョブの完了を確実に検知するため、「完了マーカー」「定期ポーリング」「状態の正本管理」を組み合わせた堅牢な設計手法を提案する。",
+    "summaryBody": "AIエージェント（Muse等）がVM外の外部環境（手元のPCやGPU環境）で実行する長時間ジョブの完了を、エージェントが再起動しても追跡できるようにする設計指針。筆者は「DONEファイルの書き出し（完了マーカー）」「エージェントランタイムによる数分おきの変化確認（見張り）」「ジョブIDと確認先を一括管理する記録（状態の正本）」の3要素をセットで用意することを推奨している。また、即時性を高める補足手段として、Cloudflare Workersを活用してWebhook通知をサイドチャットに届けるOSSツール「MuseKnock」の導入手順も詳説。通知が来ない場合もポーリングで救う二段構えの運用により、AIによる業務自動化の信頼性を高める実践的な知見を共有している。",
+    "topics": [
+      "AIエージェント",
+      "Muse",
+      "ジョブ管理",
+      "Webhook",
+      "Cloudflare Workers"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 35,
+      "overall": 89
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:26:18.368018+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIが使うCADソフトでトークン消費とクオリティはどう変わる？",
+    "url": "https://zenn.dev/mkj/articles/ai-and-cad-tools",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントにCAD設計をさせる際、CadQuery、FreeCAD、SolidCraftという異なるツール間でのトークン消費量と出力品質を比較した実証検証。",
+    "summaryBody": "松尾研究所のエンジニアによる、AIエージェントを用いたCAD設計のベンチマーク調査。MCP（Model Context Protocol）を介してAIに3Dモデルを作成させ、消費トークンと造形品質を測定した。結果、Pythonコードで形状を記述する『CadQuery + cad-coworker』構成が、FreeCADやSolidCraftと比較してトークン消費量を1/3〜1/6程度にまで劇的に抑制できることが判明した。一方で、自由なデザイン指示においてはFreeCADによる出力が人間からの評価で最も高く、AIに渡すツールの選定がコスト効率とクリエイティビティの両面に決定的な影響を与えることを示している。",
+    "topics": [
+      "CAD",
+      "AI Agent",
+      "MCP",
+      "Token Optimization",
+      "3D Modeling"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 88,
+      "annexPotential": 30,
+      "overall": 92
+    }
+  }
+}

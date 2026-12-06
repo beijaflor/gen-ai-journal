@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:08:39.022358+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Flava MCP Hubの歩み：AI時代に向けた配管工事",
+    "url": "https://techblog.lycorp.co.jp/ja/20261203a",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LINEヤフーが社内でのMCP活用をスケールさせるために構築した、認証と運用の複雑さを吸収する共通プラットフォーム「Flava MCP Hub」の設計と成果の全貌。",
+    "summaryBody": "AIエージェントが外部コンテキストを取得するための規格「MCP（Model Context Protocol）」を社内で普及させる際、各チームが個別に認証ロジックを実装し運用するコストが大きな障壁となっていました。LINEヤフーはこの課題を解決するため、共通プラットフォーム「Flava MCP Hub」を構築しました。\n\n本記事では、このプラットフォームを支える「4層配管モデル」について解説しています。具体的には、社内認証とMCP標準の乖離（Protocol Gap）を解消する「MCP Connector」、トラフィックを制御する「MCP Gateway」、統合的な認証・監視層から構成されます。特筆すべきは、当初導入したRustベースのオープンソースGatewayを、社内要件への適合性とデバッグの容易さを重視してGo製の自社開発Gatewayへリプレースし、運用安定性を向上させた点です。\n\n結果として、認証準備にかかる時間を1週間から5分へ短縮し、現在では650以上のサーバー、1,150万回を超えるツール呼び出しを支える巨大な観測地点へと成長しています。",
+    "topics": [
+      "MCP (Model Context Protocol)",
+      "LLMエージェント",
+      "プラットフォームエンジニアリング",
+      "社内認証 (OIDC)",
+      "API Gateway"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 94
+    }
+  }
+}

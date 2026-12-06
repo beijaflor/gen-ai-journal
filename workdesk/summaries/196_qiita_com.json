@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:16:05.594873+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Codeの従量課金対策：既定モデルをSonnetにし、Statuslineに利用料金を円で表示する",
+    "url": "https://qiita.com/dev-udagawa/items/36c8adf46ae5b03c4ae3",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claude CodeのEnterpriseプラン移行に伴う従量課金対策として、既定モデルをSonnetに設定し、Statuslineに為替レートを反映した日本円での利用料金を表示する方法を解説。",
+    "summaryBody": "### 概要\nClaude CodeがEnterpriseプランへ移行し従量課金制になったことを受け、開発コストを可視化・抑制するための具体的なカスタマイズ手法を紹介しています。上限のない環境で金銭感覚を保ち、効率的な開発を行うためのTipsです。\n\n### 主な対策とカスタマイズ\n- **モデル構成の最適化**: プロジェクト共通の `.claude/settings.json` で、既定モデルをSonnet、判断役(advisor)をOpus、サブエージェントをHaikuに設定。日常的なコーディングのコストを抑えつつ精度を維持します。\n- **Statuslineの活用**: `settings.json` の `statusLine` 項目で自作のシェルスクリプトを指定し、リアルタイムの利用状況を表示させます。\n- **日本円換算の自動化**: 為替APIを `curl` と `jq` で叩き、1日1回レートを取得・キャッシュしてStatuslineに日本円(¥)で表示。ドル表示よりも直感的にコストを把握可能にします。\n\n### 導入の効果\nセッションコストが常時視界に入ることで、無意味なコンテキストの蓄積を防ぐために `/clear` で文脈をリセットする習慣が身につき、コスト意識を高めた開発環境が構築できます。",
+    "topics": [
+      "Claude Code",
+      "Anthropic",
+      "CLI",
+      "Shell Script",
+      "コスト管理"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 95,
+      "overall": 90
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:22:42.008541+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "コンテキストの腐敗：長いセッションでAIエージェントの性能が低下する理由",
+    "url": "https://openrouter.ai/blog/tutorials/context-rot/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "コンテキストウィンドウ内であっても履歴が長くなるほどモデルの推論能力が低下する「コンテキストの腐敗」現象の検証と、要約による解決策を解説したレポート。",
+    "summaryBody": "OpenRouterによる調査で、AIモデルがコンテキストウィンドウの制限内であっても、セッションが長くなるにつれて精度が低下する「コンテキストの腐敗（Context Rot）」が明らかになりました。特に、単一の事実の想起（Needle-in-a-Haystack）は900Kトークンまで100%の精度を保つ一方で、セッション全体にまたがる「失敗したテストの回数を数える」といった複雑なタスクでは、わずか80Kトークン付近から精度が急落します。この問題に対し、古い履歴を単純に削除する（Truncation）手法は精度を壊滅させますが、チャンク化された要約（Compaction）を用いることで、精度を維持しながらプロンプトトークン数を約80%削減し、推論コストを大幅に抑えられることが実証されました。記事では最新モデル群の比較データと共に、実用的な実装レシピが紹介されています。",
+    "topics": [
+      "Context Rot",
+      "LLM Benchmarking",
+      "AIエージェント",
+      "コンテキスト圧縮",
+      "トークンコスト最適化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 98
+    },
+    "originalTitle": "Context Rot: Why Your AI Agent Gets Worse in Long Sessions"
+  }
+}

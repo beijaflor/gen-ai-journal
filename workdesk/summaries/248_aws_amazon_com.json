@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:04:13.136826+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AWSがエージェント向けデータ基盤を強化：Aurora、DuckDB、AWS Contextによる最新イノベーション",
+    "url": "https://aws.amazon.com/jp/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "AWSは、AIエージェントのパフォーマンス最大化に向け、Amazon Auroraの機能拡張、DuckDB統合による分析の高速化、およびビジネス文脈を共有するAWS Contextの一般提供を発表しました。",
+    "summaryBody": "AWSは、AIエージェントが「マシン速度」でデータを活用するための新たなデータ基盤機能を発表しました。\n\n### データベース：Amazon Auroraの進化\nエージェントが開発や運用を止めないよう、以下の機能をプレビュー公開しました。\n- **Database branching**: 本番環境に影響を与えず、安全な開発・実験用コピーを即座に作成。\n- **Data groups**: 1つのクラスター内で1,000以上のデータベースを個別に管理・復元可能にし、マルチテナント環境を最適化。\n- **Amazon S3 Tables統合**: 運用データを数分でApache Iceberg形式にレプリケートし、分析パイプラインの構築を不要にします。\n\n### アナリティクス：DuckDBによる革新\n高速なシングルサーバー処理を実現する「DuckDB」をAWSに統合しました。\n- **Amazon Athena powered by DuckDB**: クエリ速度を最大2倍向上させ、コストを最大50%削減。大規模データ向けの「DuckDB Scales」も展開予定。\n- **共通言語化**: 2027年にかけてEMRやRedshiftへも展開し、SQLの互換性を高めます。\n\n### ビジネス理解：AWS Contextの一般提供\nエージェントが組織固有のルールや用語を理解するための「共有知識グラフ」を提供。BBVAの事例では、回答精度が54%から最大97%に向上しました。IAM権限を継承し、セキュリティと透明性を確保した上で、各種DBサービスから無料で利用可能です。",
+    "topics": [
+      "AWS",
+      "AIエージェント",
+      "Amazon Aurora",
+      "DuckDB",
+      "AWS Context"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 30,
+      "overall": 92
+    },
+    "originalTitle": "AWS helps agents do more with your data"
+  }
+}

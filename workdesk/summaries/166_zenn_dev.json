@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:23:07.123327+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+    "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "既存のAIリサーチが抱える「情報の浅さ」を解消するため、適応的分岐モンテカルロ木探索（AB-MCTS）や情報の抽象化レイヤーを導入した自作AIリサーチスキルの技術解説。",
+    "summaryBody": "既存のAIディープリサーチが表面的な回答に留まる要因として、検索能力の不足と情報の咀嚼・統合工程の欠如を指摘し、それを解決する2つのツールを提案している。`grove-search`は、サブエージェントを用いた並列検索により、有名サイトだけでなく一次資料やIssueの議論まで掘り下げ、情報の鮮度と網羅性を担保する。上位版の`grove-insight`は、Sakana AIのAB-MCTS（適応的分岐モンテカルロ木探索）の着想をリサーチスケジューラに応用。トンプソンサンプリングを用いて「有望な枝の深掘り」と「新規ルートの探索」を動的に最適化し、最大数時間に及ぶ自律的な深層調査を可能にする。さらに、収集した情報を「観測・機構・原理」の層で整理し、Claudeを用いた論理的監査と日本語執筆規範を適用することで、単なる情報の羅列ではない洞察に満ちたレポートを出力する。",
+    "topics": [
+      "AIエージェント",
+      "Deep Research",
+      "AB-MCTS",
+      "Claude Code",
+      "情報検索"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

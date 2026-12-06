@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:10:30.141850+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "コード駆動型AIイラストレーションは専用画像モデルよりも有用である",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "language": "en",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "LLMが生成するSVGやHTMLコードベースの画像は、編集の容易さ、正確性、一貫性の面で、従来のビットマップ出力型画像生成モデルを上回る有用性を示し始めている。",
+    "summaryBody": "Simon Willison氏は、2026年後半のフロンティアLLM（Gemini 4 Neon、GPT-6 Astra、Claude 5.5等）の進化により、コード生成を通じたビジュアルデザインが専用画像モデル（Stable DiffusionやMidjourney等）よりも実用的になっていると論じています。\n\n**主な論点:**\n- **編集可能性:** コード（SVG, HTML/CSS, WebGPU等）で出力される画像は、後から人間やAIがテキストエディタやデザインツールで直接微調整することが可能であり、プロンプトの試行錯誤による不確実性を排除できます。\n- **正確性と一貫性:** 専用モデルで発生しやすいフォントの崩れや細部のグリッチが、コードベースのデザインでは発生せず、正確なタイポグラフィや図解が保証されます。\n- **マルチモーダルな拡張性:** コーディングエージェントを介することで、2D画像だけでなく、3Dモデル（Blenderスクリプト）、ゲームアセット、プレゼンテーション資料などをシームレスに生成・調整できます。\n\nフォトリアルな画像生成には依然として専用モデルの価値があるものの、図解やUIデザイン、機能的な資産作成においては、コード駆動型のアプローチが「苦い教訓（The Bitter Lesson）」の新たな形態として主流になると予測しています。",
+    "topics": [
+      "AIデザイン",
+      "LLM",
+      "SVG",
+      "コード生成",
+      "画像生成"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 12,
+      "overall": 90
+    },
+    "originalTitle": "Code-driven AI illustrations are more useful than images from dedicated image models"
+  }
+}
