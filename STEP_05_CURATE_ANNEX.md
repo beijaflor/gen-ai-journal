@@ -31,7 +31,7 @@ uv run scripts/export_curation_flags.py
 ```
 
 This outputs a JSON/CSV mapping article IDs to flags:
-- `annex_flag=true` — editor explicitly marked for annex consideration (strong inclusion signal)
+- `annex_flag=true` — editor marked this as a good annex candidate (strong annex inclusion signal). NOTE: this never made the article ineligible for the main journal; main is chosen on merits first (see `criteria/annex_curation_criteria.md` Principle 5).
 - `standout_flag=true` — editor marked as exceptional (boost priority)
 - `upvote_flag=true` — positive signal
 - `downvote_flag=true` — negative signal (deprioritize)
