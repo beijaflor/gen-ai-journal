@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:12:22.804822+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIによるコード生成が加速する中で、いかにしてセキュリティを確保するか",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "GitHubが提供するCodeQLとAI駆動のスキャン機能を組み合わせ、開発サイクルの各段階でAI生成コードの脆弱性を特定・修正する実践的なセキュリティワークフローを紹介しています。",
+    "summaryBody": "AIエージェントによるコード生成が普及する中、GitHubは開発効率を維持しつつセキュリティを担保するための「セキュリティ・イン・ザ・ループ」という考え方を提唱しています。主なアプローチは以下の4つの柱で構成されます。\n\n1. **ローカルでの早期発見**: Copilot Chatで `/security-review` を実行し、PR作成前にエディタ上で脆弱性を特定。\n2. **PR時の自動ガードレール**: 静的解析ツール「CodeQL」と、ビジネスロジックの脆弱性を探る「AI Scanning」を併用し、変更内容を多角的に検証。\n3. **既存コードの継続的スキャン**: 修正対象外のレガシーコードに潜むリスクを「Standard AI Scan」で定期的に探索。\n4. **高度な監査対応**: 重要なリリース前には、より深い解析を行う「Deep Scan」を活用。\n\nこれらの機能はすべてGitHubのワークフローに統合されており、脆弱性の発見からAIによる自動修正（Autofix）までをシームレスに行える点が特徴です。",
+    "topics": [
+      "GitHub Copilot",
+      "Application Security",
+      "CodeQL",
+      "AI Code Generation",
+      "DevSecOps"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "How do you build securely when AI is writing more of the code? - The GitHub Blog"
+  }
+}

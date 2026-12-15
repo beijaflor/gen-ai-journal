@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:09:11.455335+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェント・ハーネスにはeBPFが必要だ",
+    "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LinuxのeBPFに触発された「ext」は、エージェントが自らの実行ポリシーを安全に拡張・最適化できる検証可能なハーネスインターフェースである。",
+    "summaryBody": "コーディングエージェント等の実行環境（ハーネス）において、固定されたヒューリスティックによる制御と、エージェントによる無制限なコード改変の間にあるジレンマを解消する研究です。提案された「ext」は、LinuxのeBPFモデルを採用し、エージェントが「いつ要約を行うか」「どの情報を保持するか」といったポリシーを専用の制限された言語（extLang）で記述します。これらのポリシーはロード前にSMTソルバ（Z3）によって検証され、コスト予算や特定の証拠保持といった安全ルールを満たすことが数学的に証明されます。\n\n評価では、Claude Code等の既存ハーネスを拡張し、コンパクションのスラッシング（要約の繰り返しによる動作停止）の回避や、厳格な予算制限下でのタスク完遂率向上を確認。また、Qwen3.5-9Bをポリシー作成者として学習させ、検証可能なポリシー生成率を97.8%まで向上させることにも成功しています。エージェントが自身の実行プロセスを安全かつ自律的に改善するための新しいインフラストラクチャを提案しています。",
+    "topics": [
+      "Agent Harnesses",
+      "eBPF",
+      "LLM Security",
+      "Verification",
+      "Self-Improving AI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 60,
+      "overall": 92
+    },
+    "originalTitle": "Agent Harnesses Need Their eBPF"
+  }
+}

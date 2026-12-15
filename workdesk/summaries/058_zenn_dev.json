@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:46:28.939588+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI にデータを丸ごと読ませてない？",
+    "url": "https://zenn.dev/motimotinotch/articles/afa2b7300c7680",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIに大量のデータを直接読み込ませるのではなく、スクリプトの引数で絞り込みを行い、必要な時に必要な分だけ情報を取得させる「Just In Time」なコンテキストエンジニアリング手法の紹介。",
+    "summaryBody": "多数のリポジトリを管理する著者が、AIによるセキュリティ情報やリリースノートの判定作業を効率化するために編み出した手法を解説しています。AIに巨大なJSONやREADMEを丸ごと読み込ませて判断させるのではなく、走査用スクリプトに「目次表示」と「タグによる絞り込み」の機能を実装。AIはまず軽い目次を読み、必要なタグのメタデータ（場所情報を含む）のみをスクリプト経由で取得、詳細が必要な場合のみ原典（README等）を開くという3段階のステップを踏みます。このアプローチにより、AIの「読み落とし」や「取り違え」を減らしつつ、トークン消費の抑制と精度の向上を同時に実現しています。AIに「選ばせる」負荷を「コードによるフィルタリング」に移譲することが、JIT（Just-In-Time）なデータ活用の核心であると説いています。",
+    "topics": [
+      "Context Engineering",
+      "AI Agents",
+      "Just-In-Time",
+      "Python",
+      "Efficiency"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

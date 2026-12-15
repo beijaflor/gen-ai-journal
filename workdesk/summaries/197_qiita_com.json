@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:15:51.736056+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI に「確認済み」と書いたコードを渡すと、AI のレビューは甘くなるのか",
+    "url": "https://qiita.com/suwa_nobu/items/3f3b9ca6bd82b56e3bb4",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIに対して「テスト済み」などのバイアスをかける情報を与えても、主要なバグの検出精度はほぼ落ちないが、軽微な指摘の省略や重要度の過小評価が起こる可能性を検証したレポート。",
+    "summaryBody": "人間がAIの回答を無批判に受け入れてしまう「認知の降伏」がAI同士のレビューでも起こるかを検証した記事です。5つの意図的な不具合を仕込んだ112行のコードに対し、「テストで確認済み」「別のAIが指摘0件だった」等の条件を付けてClaude Code、Codex、Gemini CLIにレビューさせた結果、主要なバグの発見数には大きな影響がないことが分かりました。一方で、Claude Codeは「他AIの指摘が0」と伝えると軽微な指摘を出さなくなる傾向や、Codexでは指摘の重要度を低く見積もる傾向が確認されました。また、心理的要因よりも、Windows環境での文字化けによる仕様誤認（docstringの読み取り失敗）の方がバグ見逃しの原因として遥かに大きいという実務的な教訓も示されています。",
+    "topics": [
+      "生成AI",
+      "コードレビュー",
+      "Claude Code",
+      "LLM",
+      "ソフトウェアテスト"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 88,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

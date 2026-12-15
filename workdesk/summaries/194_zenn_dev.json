@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:16:30.445437+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
+    "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "GitHub Copilot FusionとAutoモデル選択の仕組みの違い、および実行されたモデルをユーザーや管理者が特定する方法を解説した実用ガイド。",
+    "summaryBody": "GitHub Universe 2026でGAとなった『GitHub Copilot Fusion』と従来の『Auto model selection』の違いを詳細に比較・解説しています。Autoは1つの最適なモデルへ振り分ける「ルーター」である一方、Fusionはリクエストに応じて複数モデルを組み合わせる（Single/Cascade/Critique）「オーケストレーター」であり、Standard/High/Maxのeffort levelによってコストと品質を制御します。記事では、VS CodeのチャットUIで各回答に使用されたモデルをホバーで確認する方法や、Copilot appでの確認手順、さらに管理者がUsage metricsやAI Creditsの消費量から利用状況を把握する方法について、具体的なステップとともに整理されています。Fusion利用時は破棄されたドラフトによるファイル編集が残る可能性があるため、git diffによる確認を推奨するなど、実務上の注意点も網羅されています。",
+    "topics": [
+      "GitHub Copilot",
+      "GitHub Copilot Fusion",
+      "VS Code",
+      "AI Credits",
+      "AIモデル"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

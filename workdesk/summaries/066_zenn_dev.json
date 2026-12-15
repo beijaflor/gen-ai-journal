@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:44:33.333366+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
+    "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Amazon Bedrockを用いたLLM機能の本番導入における、記号置換による個人情報保護の仕組みと、モデルの運用・監視体制の具体的な構築事例を解説しています。",
+    "summaryBody": "転職支援サービスの職歴要約機能にLLM（Claude 3.5）を導入した際の実践的な知見をまとめた記事です。主な焦点は「個人情報の匿名化」と「運用設計」の2点にあります。個人情報保護については、会社名や氏名を記号に置き換えてからAPIへ送信し、生成後に実名へ戻す独自のマスキング手法を採用。正規表現や辞書を用いたフィルタリングに加え、機械的に防げない『残留リスク』を明文化するリスク管理の考え方を示しています。運用面では、モデルの提供終了、検証不合格の増加、コスト急増や品質低下といったLLM特有の課題に対し、監視メトリクスの設定、ログ保存、フォールバック策の用意など、安定稼働に必要な具体的な対策が網羅されています。",
+    "topics": [
+      "Amazon Bedrock",
+      "LLM",
+      "個人情報保護",
+      "MLOps",
+      "マスキング"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 88
+    }
+  }
+}

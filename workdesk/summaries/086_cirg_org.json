@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:56:15.102823+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Anthropicの格子暗号に関する研究成果へのCIRGによる初期評価",
+    "url": "https://cirg.org/statements/1/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Anthropicが発表した構造化格子暗号に対する新たな量子攻撃手法について、CIRGは現在のNIST標準を即座に脅かすものではないとしつつ、将来的な安全性の議論や暗号アジリティの重要性を指摘している。",
+    "summaryBody": "Anthropicが公開した、耐量子計算機暗号（PQC）の主流である構造化格子暗号（Module-LWE等）に対する準多項式時間の量子アルゴリズムに関する評価。暗号インシデント・レビュー・グループ（CIRG）によれば、この攻撃手法は数学的に重要であるものの、現時点では「銀河級（galactic）」の膨大な計算リソースを必要とし、NISTが標準化したML-KEMやML-DSAの現行パラメータを実用レベルで打破するものではない。非構造化格子への影響や古典的攻撃の進展も見られなかった。しかし、本成果は格子暗号の漸近的な安全性が従来の想定より低くなる可能性を示唆している。CIRGは、既存の脆弱な暗号（RSA等）からの移行を止めるべきではないと強調した上で、より高いセキュリティレベルの選択、ハイブリッド方式の採用、そして特定のアルゴリズムに依存しない「暗号アジリティ」の確保を提言している。",
+    "topics": [
+      "格子暗号",
+      "耐量子計算機暗号 (PQC)",
+      "Anthropic",
+      "NIST標準",
+      "量子アルゴリズム"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 90
+    },
+    "originalTitle": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG"
+  }
+}

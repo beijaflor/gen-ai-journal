@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:16:17.804904+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Copilot code review が PR 上で依存関係の脆弱性とライセンスを指摘してくれる：Dependabot との違いと注意点",
+    "url": "https://qiita.com/shahin0809/items/d1a3fba8476a46d1d013",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "GitHub Copilot code reviewの新機能である、PR内での依存関係の脆弱性・ライセンススキャン機能の仕組み、Dependabotとの違い、および実際の検証結果を解説した記事。",
+    "summaryBody": "2026年12月3日（JST）に公開されたGitHub Copilot code reviewのパブリックプレビュー機能、Dependency vulnerabilitiesおよびLicense complianceについて解説しています。この機能は、PRでパッケージを追加・更新した際に、AIがGitHub Advisory Databaseと照合して脆弱性やライセンス上のリスクをインラインコメントで指摘するものです。\n\n記事では実際に`node-fetch`や`ffmpeg-static`を用いて検証を行い、High重要度の脆弱性やGPLライセンスが正しく検知されることを確認しています。一方で、Low重要度の脆弱性は無視されることや、lockfileのみの変更ではレビューが実行されないといった制約も明らかにしています。既存のDependabotやDependency review actionとの使い分けについても整理されており、AIクレジットの消費に伴うコスト面や、2026年末に予定されている課金体系の変更といった運用上の注意点についても言及されています。",
+    "topics": [
+      "GitHub Copilot",
+      "GitHub",
+      "Security",
+      "Dependabot",
+      "Code Review"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 25,
+      "overall": 92
+    }
+  }
+}

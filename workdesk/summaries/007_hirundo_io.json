@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:59:23.652791+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "PerplexityやCloudflareの意思決定モデルに中国バイアスを確認、Hirundoが17のモデルを修正",
+    "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AlibabaのQwenをベースとしたPerplexityやCloudflare等の意思決定AIモデルに存在する「中国関連の要求を過剰に拒絶するバイアス」を、精度を維持したまま削減するパッチが公開された。",
+    "summaryBody": "AIセキュリティ企業のHirundoは、Perplexityの`pplx-decider-v1.2`やCloudflareの`clef-flash`など、Alibabaの「Qwen」をベースとした主要な意思決定モデル17種に、中国に関連するプロンプトを不当に制限する「中国バイアス」が含まれていることを調査で明らかにした。分析によると、これらのモデルは中国以外の同様のトピックに比べ、中国関連のトピックを「制限すべき」と判定する確率が大幅に高い（例：vLLM Semantic Routerでは+23.1ポイント）。\n\nHirundoはこの問題を解決するため、独自の「Westernization adapter（LoRAによる修正パッチ）」を適用した修正版モデルを公開した。このパッチにより、バイアスは46〜82%削減され、GoogleのGemini Decisionと同等、あるいはそれ以下のレベルまで低減された。重要な点として、11万件以上のテストを用いたベンチマークにおいて、モデルの判断精度（Accuracy）の低下は1ポイント未満に抑えられており、有害な要求に対する安全性（ガードレール）も維持されている。修正モデルはHugging Faceで公開されており、既存の環境へドロップインで置換可能となっている。",
+    "topics": [
+      "AIバイアス",
+      "Qwen",
+      "Hirundo",
+      "意思決定モデル",
+      "AIセキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 95
+    },
+    "originalTitle": "Perplexity and Cloudflare Decision Models Carry China Bias. We Patched Them and 13 Others"
+  }
+}

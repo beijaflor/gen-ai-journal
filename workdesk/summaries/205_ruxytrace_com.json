@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:13:57.320076+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "人間の思考をQwenへ転送：脳信号をアダプター経由でLLMに直接マッピングする試み",
+    "url": "https://ruxytrace.com/research/thought-transfer/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "脳内の沈黙の声を小型のアダプターを通じてQwen2.5-7Bの内部レイヤーへ直接注入し、思考した文章を高い精度でテキスト化することに成功した画期的な実験報告。",
+    "summaryBody": "RuxyTraceによる本研究は、人間の脳活動（脳内発話）の記録を、小型の学習済みアダプターを介してQwen2.5-7BなどのLLMの特定のレイヤーに注入し、思考内容を復元する手法を提案しています。具体的には、128個の電極から得られた信号をリカレントニューラルエンコーダーで40個のベクトルに変換し、モデルの第18層に入力しました。結果として、100件のテスト中21件で一言一句違わぬデコードに成功しています。\n\n特筆すべきは「Chain-of-Thought (CoT)」の役割です。深いレイヤーに情報を注入した場合、モデルがそれを直接解釈して質問に答えることは困難ですが、思考プロセスの中で一度テキストとして書き出させる（CoT）ことで、正答率が大幅に向上することが判明しました。これは、AIモデルが内部状態として持つ情報を論理的に活用するためのメカニズムを示唆しています。また、このプロセスには物理的な電極と本人の協力が必要であり、意図しない思考の読み取りを防ぐパスフレーズロックの有効性についても言及されています。",
+    "topics": [
+      "BCI (脳・コンピュータ・インターフェース)",
+      "Qwen2.5",
+      "AIセーフティ",
+      "Chain-of-Thought",
+      "ニューラルデコーディング"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 45,
+      "overall": 92
+    },
+    "originalTitle": "Transferring human thoughts into Qwen — RuxyTrace"
+  }
+}

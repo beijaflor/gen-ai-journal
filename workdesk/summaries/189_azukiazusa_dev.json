@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:17:35.621170+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
+    "url": "https://azukiazusa.dev/blog/tanstack-oracles/",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIコーディングエージェント時代の検証課題を解決する、TanStack Oraclesの設計思想とVitestを用いた実践的な導入方法を解説したガイド。",
+    "summaryBody": "### TanStack Oraclesの概要と設計思想\nTanStack Oraclesは、AIエージェントによる大量のコード生成時代における「検証のボトルネック」を解消するためのフレームワークです。「One history, two answers」というコンセプトに基づき、独立した単純な「モデル」と実際の実装（ドライバー）を、自動生成された操作履歴（ヒストリー）で突き合わせることで、厳密な仕様検証を実現します。\n\n### 主要な構成要素\nテストの責務を以下の5つに分離します：\n- **Law**: ソフトウェアが守るべき約束と根拠の定義。\n- **Histories**: ランダム生成や境界条件を狙った操作履歴。\n- **Model**: 実装コードに依存しない単純な期待値計算ロジック。\n- **Driver**: 本番コードを操作し、結果を記録（observe）する役割。\n- **Check**: 期待値と観測値を照合し、違反（violation）を報告する判定器。\n\n### 高度な検証機能\nオラクル自体の信頼性を高める仕組みが備わっています：\n- **Calibration**: 観測値を意図的に改ざんし、Check関数が正しくエラーを検出できるか検証します。\n- **Oracle-gaps CLI**: 本番コードに変異（ミュータント）を注入し、既存のオラクルがそれを検出できない「ギャップ」を可視化します。\n- **Work Bound**: キャッシュ最適化などが無効化された際の計算量増加を検知し、パフォーマンス面での退行を防ぎます。",
+    "topics": [
+      "TanStack Oracles",
+      "ソフトウェアテスト",
+      "プロパティベーステスト",
+      "ミューテーションテスト",
+      "AIコーディングエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 85,
+      "overall": 92
+    }
+  }
+}

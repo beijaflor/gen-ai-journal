@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:05:51.186900+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "KV Cache Deep Dive",
+    "url": "https://speakerdeck.com/nttcom/kv-cache-deep-dive",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "NTTドコモビジネスが公開した、LLM推論の高速化に不可欠なKV Cacheの内部構造から、vLLMやSGLang等の最新OSSにおける高度な管理・共有・ルーティング手法までを網羅した詳細解説資料。",
+    "summaryBody": "LLM推論、特に長いコンテキストを扱うCoding Agent等の効率化において鍵となる「KV Cache」をテーマにした技術解説です。内容は、推論プロセスの基礎（Prefill/Decode）から始まり、各Engine（vLLM、SGLang）によるメモリ管理方式の違いを詳解しています。また、GPUメモリの限界を超えるためのNative Offloading、LMCache、Mooncake等を用いた階層的ストレージ活用や、Prefill/Decode分離（P/D Disaggregation）の仕組みについて触れています。さらに、NVIDIA Dynamoやllm-dを用いた、KV Cacheの所在（局所性）を考慮したインテリジェントなリクエストルーティングについても解説。実機検証データに基づき、適切なKV Cache管理がTTFT（最初のトークン生成時間）の劇的な改善に寄与することを示しており、大規模LLMサービング基盤構築のための実践的な知見が凝縮されています。",
+    "topics": [
+      "KV Cache",
+      "vLLM",
+      "SGLang",
+      "LLM推論最適化",
+      "分散サービング"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 30,
+      "overall": 98
+    }
+  }
+}

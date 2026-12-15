@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:12:51.463957+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "第一原理から構築するLLM Wiki：プロジェクト特化型のトークン効率的なナレッジ管理",
+    "url": "https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Markdownファイルのみで構成されるナレッジグラフ「LLM Wiki」を構築し、AIエージェントがトークンを節約しながら高度な推論を行えるようにする設計手法の解説。",
+    "summaryBody": "この記事では、AIエージェントの推論を補佐するための「LLM Wiki」という概念と、その第一原理に基づく構築方法を詳説しています。これはAndrej Karpathyが提唱した「Markdownによるエージェントのメモリ」という着想を実用化したもので、データベースを使わずに、ソースドキュメント、エンティティ、コンセプトという階層構造を持つMarkdownファイルを生成します。主な特徴は「段階的開示（Progressive Disclosure）」にあり、エージェントはインデックスから必要な情報にのみアクセスすることで、文脈ウィンドウの節約と正確な情報の取得を両立させます。ローカルファイル、GitHub、YouTubeなど多角的なソースの統合や、ユーザーとの対話から未知の問いを抽出する動的なナレッジ構築プロセスも紹介されており、特定の研究や開発プロジェクトにおける「使い捨ての外部メモリ」として非常に強力なツールとなります。",
+    "topics": [
+      "LLM",
+      "Knowledge Graph",
+      "RAG",
+      "AIエージェント",
+      "Markdown"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 95,
+      "overall": 90
+    },
+    "originalTitle": "Build an LLM Wiki from First Principles"
+  }
+}

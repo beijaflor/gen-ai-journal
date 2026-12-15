@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:13:19.820870+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIで構築したアプリの制御を失っている7つの兆候",
+    "url": "https://evilmartians.com/chronicles/7-signs-your-team-is-losing-control-of-your-ai-built-app",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントによる開発がスケールする際に直面する「制御不能」な状態を特定し、技術的負債やセキュリティリスクを回避するための7つの兆候と解決策を提示する。",
+    "summaryBody": "CursorやClaude Code等のAIツールで構築されたアプリ（Vibe-coded project）が、プロトタイプを超えて成長する際に直面する典型的な問題を解説しています。主な兆候として、実ユーザー利用時のパフォーマンス低下、修正が無限ループに陥る「コンテキスト腐敗」、セキュリティ設定（RLS等）の放置、内容を理解しないままの大量のPR承認、アーキテクチャの不明瞭化などが挙げられます。これらの対策として、LighthouseやSentryによる定量的モニタリング、エージェントへのテストコード先行依頼、秘密情報のスキャン、そして『AGENTS.md』を用いたAIへの指示系統の統合といった具体的かつ実践的なCI/CD戦略を推奨しています。最終的にはAIを加速装置としつつ、人間がアーキテクチャの意思決定を保持することの重要性を説いています。",
+    "topics": [
+      "AI駆動開発(AIDX)",
+      "Vibe Coding",
+      "技術負債",
+      "コード品質管理",
+      "CI/CDプラクティス"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "7 signs your team is losing control of your AI-built app—Martian Chronicles, Evil Martians’ team blog"
+  }
+}

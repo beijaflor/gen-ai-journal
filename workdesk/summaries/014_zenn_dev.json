@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:57:37.182425+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Code で KiCad 基板を設計して JLCPCB に発注し、Codex とも同じ条件で比べた",
+    "url": "https://zenn.dev/kzchd/articles/ai-kicad-pihat-claude-codex",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントを用いたKiCad基板設計の自動化と、品質管理のための「品質ゲート」構築、そしてClaude CodeとCodexの設計思想の違いを比較検証した技術レポート。",
+    "summaryBody": "AIコーディングエージェント（Claude CodeおよびCodex）を用いてRaspberry Pi用I/O基板を設計し、JLCPCBへ発注するまでの実践的な試みをまとめた記事です。著者は、AIのミス（接続漏れやルールの無視）を防ぐため、kicad-cliやPython APIを活用して回路図・基板データの整合性を自動検証する「品質ゲート」の仕組みを導入しました。このハーネスにより、AIが人間の要件定義の間違い（HAT+仕様との乖離）を見つけ出すといった高度なフィードバックも実現しています。また、Claude CodeとCodexに同じ要件で設計させた比較では、Codexは回路での精度追求、Claude Codeはコストと実装のしやすさを重視するという設計思想の明確な違いが示されました。AIが設計作業の多くを代行可能である一方、最終的な判断や物理的な仕様の検証には依然として人間の監督（Human-in-the-loop）が必要であると結論づけています。",
+    "topics": [
+      "KiCad",
+      "Claude Code",
+      "PCB設計",
+      "JLCPCB",
+      "AI駆動開発"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    }
+  }
+}

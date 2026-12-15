@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:17:21.193349+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Perplexityが自律型AIエージェント「Cairn」を用いた高度な探索・攻撃を検知・遮断し、その背後で他社も標的になっていた実態を明らかにしたインシデントのまとめです。",
+    "summaryBody": "Perplexityは2024年10月から11月にかけて、自律型のLLMエージェントによる組織的な攻撃を検知しました。攻撃者はオープンソースのエージェント基盤「Cairn」を悪用し、SSRF、API経路の総当たり、オブジェクトストレージの列挙など、6種類の手法を組み合わせてクラウド認証情報の入手を試みました。Perplexityはログの相関分析により、使い捨てアカウントやプロキシで隠蔽された数十のアカウントを1つの作戦として特定し、防御に成功。さらに、攻撃者のサーバーを特定したことで、他2社（Company A, B）に対する攻撃の痕跡や、AIエージェントが目標達成のために並列タスクを自ら生成して動く具体的なワークフローも判明しました。この事例は、AIエージェントが自律的にペネトレーションテストのような活動を現実の標的に対して行う脅威を示しています。",
+    "topics": [
+      "Perplexity",
+      "AIエージェント",
+      "Cairn",
+      "サイバーセキュリティ",
+      "SSRF"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 92
+    }
+  }
+}

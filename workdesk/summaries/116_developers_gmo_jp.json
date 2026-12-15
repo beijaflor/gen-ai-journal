@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:48:47.721525+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "コードレビューで毎回指摘するくらいなら、Linterを自作すればいいじゃない ── AI時代の自作ルールという選択",
+    "url": "https://developers.gmo.jp/technology/87631/",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントによる開発加速に伴うレビュー負荷の増大に対し、oxlintやVitestを用いた自作ルールによる自動チェックの導入と運用ノウハウを解説した記事。",
+    "summaryBody": "AIエージェントの普及により開発生産性が向上する一方で、コードのチェック負荷が増大しています。本記事では、プロジェクト固有の制約や設計ルールを機械的にチェックするため、Linterの自作ルールや構造テストを活用する手法を提案しています。具体的には、1ファイルで完結する判定にはoxlintのJS Plugins、依存関係にはdependency-cruiser、未使用コードにはKnip、それ以外の複雑な検証にはVitestによる構造テストと、対象に応じてツールを使い分けています。また、AIによる「抜け道」の防止策や、例外管理を厳格化する「ラチェット（件数を減らす方向にしか動かさない）」の仕組みなど、形骸化を防ぎつつ持続可能な運用を実現するための具体的なプラクティスが紹介されています。",
+    "topics": [
+      "静的解析",
+      "Linter",
+      "AI駆動開発",
+      "oxlint",
+      "コード品質"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 40,
+      "overall": 88
+    }
+  }
+}

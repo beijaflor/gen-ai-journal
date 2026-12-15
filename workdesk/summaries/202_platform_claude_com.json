@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:14:39.227622+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Anthropic Terraform プロバイダー: Claude Managed Agents のコードによる管理",
+    "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Anthropicが公式のTerraformプロバイダーを公開し、ClaudeのManaged Agentsやサンドボックス環境をコードとして管理（IaC）できるようになりました。",
+    "summaryBody": "Anthropicは、Claude Platformのリソースを管理するための公式Terraformプロバイダーをリリースしました。これにより、AIエージェント（Managed Agents）の定義、実行環境（サンドボックス）のネットワーク設定、組織リソースなどをInfrastructure as Code (IaC) のワークフローに統合できます。現在はベータ版として提供されており、Terraform 1.11以降と専用の `ant` CLI を使用した認証が必要です。エージェントのプロンプトやモデル選択、ツールの有効化、削除保護の設定などを設定ファイル（HCL）で記述し、バージョン管理やレビューを伴う運用が可能になります。",
+    "topics": [
+      "Anthropic",
+      "Terraform",
+      "Claude",
+      "Infrastructure as Code",
+      "AI Agents"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 35,
+      "overall": 90
+    },
+    "originalTitle": "Terraform provider - Claude Platform Docs"
+  }
+}

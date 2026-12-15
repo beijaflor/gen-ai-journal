@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:06:43.717527+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "サーバーファームウェアにおける18年前の脆弱性の発見と修正",
+    "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Anthropicは、内部研究用AIモデルを活用し、サーバーファームウェアの基盤であるEDK IIに18年間潜んでいた深刻なリモートコード実行の脆弱性（CVE-2026-97631）を発見し、修正パッチを開発した。",
+    "summaryBody": "Anthropicのフロンティア・レッドチームは、未公開のAIモデルを使用して、ほとんどのサーバーファームウェアの基盤となっているオープンソースプロジェクト「EDK II」のネットワークブート用ドライバに潜む脆弱性を特定しました。2008年から存在していたこの欠陥（CVE-2026-97631）は、PXEによるネットワークブート時に細工されたICMPエラーメッセージを介してメモリ破壊を引き起こし、OS起動前（Secure Boot適用前）にコード実行を可能にするものです。この脆弱性は長年の手動監査やファズテストを潜り抜けてきましたが、AIはコードの論理的な不整合を直接見抜くことで発見に成功しました。Googleも同時期に同様の発見をしており、AIによる脆弱性調査の並行発見が一般的になりつつある現状が浮き彫りになりました。UEFIの複雑なサプライチェーンにより、修正が最終的なユーザーに届くには数ヶ月を要すると予測されています。",
+    "topics": [
+      "EDK II",
+      "CVE-2026-97631",
+      "AIセキュリティ",
+      "UEFI",
+      "ファームウェア"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 98
+    },
+    "originalTitle": "Finding and fixing an 18-year-old vulnerability in server firmware"
+  }
+}

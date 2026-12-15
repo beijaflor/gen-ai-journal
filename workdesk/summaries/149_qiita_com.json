@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:27:00.693100+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "dotsと音声会話で開発 〜社内で独り言を言ってるヤバいやつになってみた〜",
+    "url": "https://qiita.com/watanabe_masaru/items/04049d02be7f03dfc288",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "ChatGPTの音声インターフェースを司令塔とし、Claude CodeやCodexなどのAIエージェントを裏側で操作して並行開発を行う音声駆動型ワークフローの構築事例。",
+    "summaryBody": "本記事は、ChatGPTの音声会話（dots）をフロントエンドに据え、Python製の自作ツールを介して複数のAIエージェントを制御する開発環境を紹介しています。主な構成として、モデル選定を行う「model_router.py」と実装を担う「Claude Code」を操作する「agent_runs.py」を組み合わせ、音声のみでタスクの依頼、進捗確認、設計、レビューまでを完結させています。\n\n著者は、この環境によって「作業をエージェントに任せている間に次の相談ができる」という並行作業の利便性を強調する一方、資料送付の難しさや、公共の場での機密情報の扱い、AIが文脈を忘れる際のコミュニケーションロスといった実運用上の課題も率直に綴っています。2026年のアドベントカレンダー記事として、最新のモデル（GPT-6.2やClaude Fable等）を活用した次世代の自律型開発スタイルが提示されています。",
+    "topics": [
+      "AIエージェント",
+      "Claude Code",
+      "ChatGPT",
+      "音声入力",
+      "自動化"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 3,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 88
+    }
+  }
+}

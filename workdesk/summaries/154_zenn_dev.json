@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:25:53.208906+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+    "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "GoogleのAIエージェント環境「Antigravity」の新機能「/swarm」を軸に、複数エージェントを連携させてソフトウェア開発を自動化・並列化する「スウォーム開発」の概念と仕組みを解説する記事。",
+    "summaryBody": "本記事では、AIコーディングエージェントの進化を「チャット」「自律ループ」「スウォーム」の3段階で捉え、複数エージェントが並行して役割を分担する「スウォーム開発」の必要性を詳述しています。1体のエージェントによる開発の限界（速度の上限やコンテキストの肥大化）を解決するため、Google Antigravityの`/swarm`コマンドでは「まとめ役（coordinator）」が複数の「ワーカー」や「検証役（verifier）」を管理し、共有掲示板（board）を通じて協調動作する仕組みを提供します。開発者の役割は直接のコード記述から、エージェントが動くための環境設計と自動検証プロセスの構築へと移行し、自分だけの「パーソナル・ソフトウェアファクトリー」を構築するスタイルを提唱しています。また、並行開発におけるGitの競合や調整役のボトルネックなど、実用上の課題についてもベンチマークを交えて言及しています。",
+    "topics": [
+      "Google Antigravity",
+      "AIエージェント",
+      "スウォーム開発",
+      "ソフトウェアエンジニアリング",
+      "LLM"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 95
+    }
+  }
+}

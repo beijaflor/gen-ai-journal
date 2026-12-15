@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:57:24.582133+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+    "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントが開発サイクルを自律的に回す「Software Factory」を、Kiro CLIとAWS Lambda MicroVMsを用いて構築するためのセットアップ手順を詳しく解説しています。",
+    "summaryBody": "Kiro開発チームによる運用手順「Kiro Factory Manual」をベースに、AIエージェントがGitHub Issueの分類から設計、実装までを自律的に行う開発環境をAWS上に構築するガイドです。実行環境として使い捨て可能なLambda MicroVMsを活用し、各ワーカー（AIエージェント）に最小限の権限を付与する高度なセキュリティ設計が特徴です。本記事（準備編）では、GitHub Appの作成、インスタンス定義（JSON/Markdown）、AWS CDKを用いたインフラデプロイ、および疎通確認用のsmokeテスト実行までの具体的なステップが網羅されています。単なるプロンプトの解説に留まらず、トークン発行の仕組みや権限分離など、実運用を想定したアーキテクチャが詳細に述べられています。",
+    "topics": [
+      "Kiro",
+      "AWS Lambda",
+      "AIエージェント",
+      "AWS CDK",
+      "Software Factory"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 10,
+      "overall": 95
+    }
+  }
+}
