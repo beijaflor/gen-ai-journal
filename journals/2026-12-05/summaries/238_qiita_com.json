@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:06:31.665284+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった",
+    "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Microsoft Copilotへの修正指示をMicrosoft Listsに蓄積・分析し、定型的なスキルやLinterへと昇華させることで、AIの回答精度を継続的に改善するワークフローを紹介しています。",
+    "summaryBody": "Microsoft Copilotの回答に対する細かな修正（ダメ出し）を、その場限りにせず「スキル」として定着させるための具体的な仕組みが解説されています。手法の核心は、Microsoft Listsを用いて「AI改善ログ」と「AI運用ノウハウ」を管理することにあります。Copilot Chatから直接リストに書き込みを行い、蓄積されたログを棚卸し用Skillで分析。それらを自然言語のルール、Pythonによる機械的なチェック（Linter）、場面別ノウハウの4種類に分類して再構築します。これにより、例えば『日程調整に必ず曜日を入れる』といった個別の要望が、次回のプロンプト入力なしに自動で反映されるようになります。また、公式のSkill機能が使えない環境向けに、OneDrive上のMarkdownファイルを活用した『疑似Skill』による代替運用案についても触れられています。",
+    "topics": [
+      "Microsoft Copilot",
+      "Microsoft Lists",
+      "生成AI",
+      "プロンプトエンジニアリング",
+      "業務効率化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

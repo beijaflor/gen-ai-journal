@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:50:16.107996+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI エージェントはあなたのウェブサイトをどう読み、どう操作するのか",
+    "url": "https://blog.agektmr.com/ja/2026/11/ai-agent-web-browsing.html",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントがWebサイトを理解・操作する4つの主要な技術的仕組み（Markdown変換、ヘッドレスブラウザ、browser use、WebMCP）と、開発者が取るべき対応策を詳説する記事。",
+    "summaryBody": "AIエージェントが単なる情報要約から、予約や購入を代行する自律的な実行者へと進化する中、Webサイト側で必要となる技術的対応を整理しています。主なアクセス手法として、**HTTPリクエストによるMarkdown取得**、**Cloudflare Kitesurf等の軽量ヘッドレスブラウザ**、**UIを直接推論操作するbrowser use**、そしてブラウザ標準APIを通じてサイト側がツールを公開する**WebMCP**の4つを挙げています。\n\n特にWebMCPは、StripeやShopify等の大手プラットフォームが採用を進めており、従来のブラウザ操作と比較してトークン消費量や処理時間を大幅に削減できる点が強調されています。また、エッジ側でのボット識別（Web Bot Auth）や決済プロトコル（x402）といった、AIエージェント向けの新しい経済圏（Agentic Internet）の構築についても触れています。\n\n開発者が今日から実践できることとして、セマンティックなHTMLの徹底、Markdown配信の最適化、そして主要な機能のWebMCPへの段階的な対応が推奨されています。",
+    "topics": [
+      "AI Agent",
+      "WebMCP",
+      "Cloudflare",
+      "Browser Use",
+      "Web Standards"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 96
+    }
+  }
+}

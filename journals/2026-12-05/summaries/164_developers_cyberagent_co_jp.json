@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:23:32.759289+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "CI ガードレールによるセキュリティシフトレフトを改めて考える",
+    "url": "https://developers.cyberagent.co.jp/blog/archives/67804/",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "生成AIによる開発加速と攻撃の高度化に対応するため、CIガードレールを活用して開発段階でセキュリティ上の脆弱性や設定不備を自動的に遮断する実務的なアプローチを解説しています。",
+    "summaryBody": "本記事では、ABEMAのセキュリティ強化に取り組むエンジニアが、生成AI時代の到来とクラウドセキュリティツールの進化を踏まえた「CIガードレール」の重要性を再定義しています。\n\n主な内容は以下の通りです：\n\n- **点とグラフの考え方**: 現代のセキュリティSaaSは攻撃経路を「グラフ」で可視化できますが、防御の要諦は個別の「点（脆弱性や設定不備）」を開発段階で断ち切ることにあります。\n- **実装と運用**: Wiz Codeを利用し、SAST、SCA、IaCスキャンなどをGitHubのPull Requestに統合。GitHub Rulesetsを用いて、特定のSeverity以上の問題があるコードのマージを機械的に制限しています。\n- **具体的な防止策**: GitHub ActionsにおけるバージョンタグからコミットSHAへの固定や、Amazon Cognitoの意図しないセルフサインアップの防止など、見落とされやすい設定を仕組みでカバーする例が示されています。\n- **AIが変えた運用**: AIの活用により、CIからのフィードバックを人間向けに細かく整えるコストが下がり、難解なPolicy as Code（Rego等）の記述や管理も容易になったことで、ガードレールの継続的な運用が現実的になったと述べています。\n\n半年間の運用で300〜400件の脆弱性をブロックし、80〜90%の対応率を維持している実績が紹介されています。",
+    "topics": [
+      "クラウドセキュリティ",
+      "CI/CD",
+      "生成AI",
+      "Shift Left",
+      "GitHub Actions"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 25,
+      "overall": 92
+    }
+  }
+}

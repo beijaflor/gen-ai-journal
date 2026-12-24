@@ -1,0 +1,42 @@
+# Curated Annex Journal Sources (Selected) - 2026-12-05
+
+## カタログ
+
+- [ ] 002. https://sizu.me/syakushinineko/posts/mrh17o7z82bd
+- [ ] 006. https://www.robert-glaser.de/conways-law-just-hit-your-software-factory/
+- [ ] 022. https://speakerdeck.com/nagise/2026-jjug-ccc-fall
+- [ ] 060. https://zenn.dev/watany/articles/c71f53f8c99002
+- [ ] 084. https://u-site.jp/alertbox/ai-empathy-mapping
+- [ ] 096. https://qiita.com/tomoma2/items/fc650d475b98a76468cb
+- [ ] 097. https://qiita.com/okayus/items/abb0ecfb6ca82e5e5237
+- [ ] 108. https://llyql57e4w.artifactshare.link/
+- [ ] 117. https://blog.nishimu.land/entry/2026/11/30/200331
+- [ ] 156. https://wirelesswire.jp/2026/12/95023/
+- [ ] 160. https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e
+- [ ] 163. https://techblog.kayac.com/intro-zaproom
+- [ ] 199. https://www.techno-edge.net/article/2026/12/04/5897.html
+- [ ] 219. https://www.microcontroland.org/en/projet.html
+- [ ] 232. https://qiita.com/haihaikazuma/items/15622d5b1c64b9d8d689
+- [ ] 193. https://zenn.dev/churadata/articles/f1d7b6de0ee52e
+- [ ] 148. https://qiita.com/yoshimi0227/items/a44d0975cbe9bc6bb3a9
+- [ ] 205. https://ruxytrace.com/research/thought-transfer/
+- [ ] 091. https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html
+- [ ] 177. https://kilianvalkhof.com/2026/web/webmcp-is-an-exciting-feature-built-for-the-wrong-target/
+- [ ] 008. https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/
+- [ ] 094. https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots
+- [ ] 220. https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+- [ ] 227. https://anil.recoil.org/notes/ai-prepping
+- [ ] 246. https://note.com/inunosenakaza/n/nbc5ce7589610
+- [ ] 239. https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000
+- [ ] 036. https://www.oreilly.com/radar/the-invariants-of-physics-research/
+- [ ] 131. https://note.com/profkoichirito/n/n9a424deffb7e
+- [ ] 123. https://sizu.me/oan/posts/94t4w74a086c
+- [ ] 075. https://anond.hatelabo.jp/20261130214506
+- [ ] 042. https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate
+- [ ] 105. https://zenn.dev/happy_elements/articles/ba33693ccc1228
+- [ ] 158. https://zenn.dev/marvelousu/articles/skills-over-mcp-practice
+- [ ] 058. https://zenn.dev/motimotinotch/articles/afa2b7300c7680
+- [ ] 240. https://speakerdeck.com/nrslib/llms-evolve-harnesses-break
+- [ ] 226. https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+- [ ] 103. https://zenn.dev/trust/articles/claude-code-harness-redesign
+- [ ] 189. https://azukiazusa.dev/blog/tanstack-oracles/

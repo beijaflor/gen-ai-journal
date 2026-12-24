@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:46:51.158890+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Apache-2.0はモデルウェイトの公開に適しているのか？",
+    "url": "https://shujisado.com/2026/12/02/apache_2_0_model_weights/",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIモデルのウェイト公開に多用されるApache-2.0ライセンスが、著作権を前提とするその法的な構造上、ウェイトの配布において抱える不整合と限界を論じた分析記事。",
+    "summaryBody": "本記事は、AIモデルのウェイト（重み）の公開において事実上の標準として扱われることが多いApache License 2.0（Apache-2.0）の構造的な問題点を論じています。主な議論の柱は、Apache-2.0が「著作権者による著作物（Work of authorship）の許諾」を前提としている点にあります。モデルウェイト自体に著作権が認められるかは法的に不透明（日米英の解釈を含む）であり、権利の根拠が曖昧なまま本ライセンスを適用すると、許諾の範囲や特許条項の解釈、再頒布時の条件承継において不確実性が生じると指摘しています。\n\nまた、ライセンス条文内の「Source/Object form」の定義が機械学習のワークフローと必ずしも一致しないことや、LoRAなどの派生成果物が「Derivative Works」に該当するかといった法的定義と技術的実態の乖離についても言及。結論として、普及度や知名度だけでApache-2.0を選択するのではなく、モデルやAIシステムの自由を法的に担保するためには、対象と権利の実態に適合した許諾の仕組みを再検討すべきであると提言しています。",
+    "topics": [
+      "AIライセンス",
+      "Apache License 2.0",
+      "モデルウェイト",
+      "オープンソースAI",
+      "知的財産権"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 45,
+      "overall": 90
+    }
+  }
+}

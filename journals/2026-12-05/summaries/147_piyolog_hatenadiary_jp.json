@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:27:23.782022+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」について",
+    "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LLM（OpenRouter等）を利用して自律的に攻撃計画の策定やコードの自己進化を行う、新しいタイプのWindows向けRAT「Neural Override」がUnit 42により報告されました。",
+    "summaryBody": "Unit 42が解析した「Neural Override」は、Pythonで記述されたWindows向けのリモートアクセス型マルウェア（RAT）です。最大の特徴は、LLM（OpenRouterの無料枠やローカルのDialoGPT）を攻撃プロセスに統合している点にあります。このマルウェアは、300秒ごとに感染ホストの情報をLLMへ送信し、最適な攻撃計画をJSON形式で返させて実行する「自律実行モード」を備えています。さらに、自身のソースコードをLLMに送り改良させて自己上書きする `evolve_bot()` 関数も確認されました。解析の結果、多くの機能が実際には動作しない「スタブ」であり、AIを用いて短期間に機能を誇張した可能性が高いものの、SCADA攻撃を想定した枠組みやランサムウェア、認証情報窃取といった実害のあるコードも含まれています。TelegramをC2通信に利用しており、AIがマルウェア開発や自律運用に実用され始めている状況を浮き彫りにしています。",
+    "topics": [
+      "Neural Override",
+      "RAT",
+      "LLM",
+      "AIマルウェア",
+      "Unit 42"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

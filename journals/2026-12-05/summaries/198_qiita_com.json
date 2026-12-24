@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:15:39.838760+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Herdrで自分好みのterminalを作る",
+    "url": "https://qiita.com/jagaimo_daisuki/items/4d217d20896354747d82",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "複数のAIエージェントを効率的に管理するため、HerdrデスクトップアプリをJavaScriptとGPUIを用いて自分専用のターミナルへとカスタマイズする手法を紹介した記事。",
+    "summaryBody": "### 概要\nHerdrは複数のAIエージェントの動作を一括管理・監視できるツールであり、コア機能（herdr-core）と表示層が分離された設計になっています。本記事では、デスクトップ版Herdr（Herdr app）をベースに、ユーザーが自身の作業スタイルに合わせてUIや機能を大幅に拡張した事例が解説されています。\n\n### 主なカスタマイズ内容\n- **エージェント管理の最適化**: 各スペース（タブ）内で動くエージェントの状態や経過時間を一行で表示し、即座にアクセス可能にしました。\n- **通知・ステータス管理**: 多数のエージェントを並行稼働させる際に便利な「未読・既読」フラグやピン留め機能を実装。\n- **操作系の改善**: 選択中のペインのみを閉じるショートカットの設定や、右クリックメニューへのファイルパス操作（Finderで開く等）の追加。\n- **付加機能**: Claude/CodexのAPI使用量表示や、作業環境を彩るドット絵の猫の常駐など、実用から遊び心まで多岐にわたります。\n\n### 結論\nlibghosttyやGPUIといった近代的な基盤を活用し、AIエージェントにコードを書かせることで、既存のツールに自分を合わせるのではなく「道具を自分に合わせて作り変える」ことが容易な時代になっていると強調しています。",
+    "topics": [
+      "Herdr",
+      "AI Agent",
+      "Terminal",
+      "GPUI",
+      "Customization"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 25,
+      "overall": 88
+    }
+  }
+}

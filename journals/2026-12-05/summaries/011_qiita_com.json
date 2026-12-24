@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:58:30.701280+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Code の作業環境を Mac から GitHub とクラウドへ移して、Duet からも使えるようにした",
+    "url": "https://qiita.com/okeee0315/items/262ca780e38f6b3dcd3b",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claude Code のローカル設定（スキル、ルール、メモリ）を GitHub で一元管理し、クラウド環境や Claude Duet とシームレスに共有・自動化するための実践的ガイド。",
+    "summaryBody": "この記事では、Mac ローカルに散らばっていた Claude Code の設定（スキル、ルール、メモリなど）を GitHub のプライベートリポジトリへ移行し、クラウド環境や Claude Duet からも同じ環境で作業できるようにしたプロセスを詳説しています。\n\n主な工夫点として、Mac 側ではシンボリックリンクを用いて既存の操作感を維持しつつ履歴管理を導入したこと、クラウドセッション開始時に `SessionStart` フックを利用して Mac と同じディレクトリ構造を動的に生成し、絶対パス依存のスキルを動作可能にしたことが挙げられます。\n\nまた、API キーなどの機密情報は Network Secret で管理し、Mac 上の定期タスクを Claude.ai の「ルーティン」機能へ移行することで、物理端末の稼働状況に依存しない自動化ワークフローを実現しています。Duet の作業スレッドと Default 環境の使い分けについても具体的な指針が示されています。",
+    "topics": [
+      "Claude Code",
+      "GitHub",
+      "Automation",
+      "Claude Duet",
+      "LLM Ops"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 40,
+      "overall": 92
+    }
+  }
+}

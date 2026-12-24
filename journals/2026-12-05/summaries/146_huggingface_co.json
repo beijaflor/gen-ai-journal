@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:27:36.909504+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Qwen4-35B-A3B: 線形・スパース注意力のハイブリッドMoEによる100万トークンの文脈窓",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Qwen4-35B-A3Bは、線形注意力とスパース注意力を組み合わせた独自のMoEアーキテクチャにより、100万トークンの文脈長と圧倒的な推論効率を実現した35Bパラメータのマルチモーダルモデルです。",
+    "summaryBody": "AlibabaのQwenチームがリリースしたQwen4-35B-A3Bは、推論効率と長大なコンテキスト処理に特化した次世代のMixture of Experts（MoE）モデルです。総パラメータ数35Bのうち、実行時にアクティブになるのは3Bのみであり、Gated DeltaNet（線形注意力）とQwen Sparse Attentionを組み合わせたハイブリッド構造を採用しています。これにより、キャッシュフットプリントを劇的に削減しながら、ネイティブで1,048,576トークンのコンテキストウィンドウをサポートします。また、20Bのn-gram埋め込みやマルチトークン予測（MTP）技術を導入し、追加の計算コストなしでモデル品質を向上させています。本モデルは視覚と言語の両方を処理可能で、特に長期的なタスク（Agentic AI）やコーディング、3Dモデリングなどの実務ワークフローで高い性能を発揮します。さらに「Thinking Mode」を搭載しており、タスクの難易度に応じて思考レベル（reasoning_effort）を調整可能です。vLLMやSGLangなどの主要な推論エンジンで即座に利用可能となっています。",
+    "topics": [
+      "Qwen4",
+      "Mixture of Experts",
+      "Long Context",
+      "Linear Attention",
+      "Multimodal"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    },
+    "originalTitle": "Qwen/Qwen4-35B-A3B · Hugging Face"
+  }
+}

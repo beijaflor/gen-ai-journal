@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:11:24.450550+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIモデルは「依存関係」である：LLMをソフトウェア・サプライチェーンとして管理する6つの習慣",
+    "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+    "language": "en",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "LLMをソースコードのない「奇妙な依存関係」と定義し、従来のソフトウェア・サプライチェーンの原則を適用することで、本番環境でのリスク管理と運用を安定させるための6つの実践的習慣を解説している。",
+    "summaryBody": "## LLMをソフトウェアの「依存関係」として再定義する\n本記事は、大規模言語モデル（LLM）をLog4jのようなソフトウェアライブラリと同様の「依存関係」と見なすべきだと提唱しています。LLMはソースコードがなく、挙動が非決定的な「奇妙な依存関係」ですが、従来のソフトウェア・サプライチェーンの管理手法がそのまま適用可能です。\n\n### 6つの核心的な習慣\n1. **クロージャ全体を固定（Pin）する**: モデルIDだけでなく、プロンプト、パラメータ、出力スキーマ、ツール定義を含めた「AIロックファイル」を作成し、環境を厳密に固定します。\n2. **統計的にアップグレードをテストする**: 挙動の変動を考慮し、複数回の試行で統計的に評価します。特に、古いモデルで正解し新しいモデルで不正解となる「ネガティブ・フリップ」の検出を重視します。\n3. **AI部品表（AI-BOM）の維持**: CycloneDXなどの標準を用い、どのシステムがどのモデルやデータセットに依存しているかを可視化し、脆弱性対応に備えます。\n4. **エージェントの不要機能（Bloat）を削除**: 未使用のツール定義を削除することで、トークン節約と精度向上、攻撃表面の縮小を実現します。\n5. **ロードする内容の検証**: コミットハッシュの固定、Pickle形式の回避（safetensorsの使用）、ダイジェスト確認により、モデルの改ざんやサプライチェーン攻撃を防ぎます。\n6. **終了戦略（Exit Plan）の策定**: モデルの廃止期限を追跡し、ベンダーロックインを避けるためのフォールバック環境と移行訓練を準備します。\n\n金融機関などのミッションクリティカルな環境において、LLMを単なる魔法のAPIではなく、管理可能なエンジニアリング対象として扱うための実践的なガイドです。",
+    "topics": [
+      "LLMOps",
+      "Software Supply Chain",
+      "AI Governance",
+      "Security",
+      "Reliability Engineering"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 30,
+      "overall": 96
+    },
+    "originalTitle": "Your Model Is a Dependency"
+  }
+}

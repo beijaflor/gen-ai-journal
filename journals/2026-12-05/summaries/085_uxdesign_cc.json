@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:56:38.309248+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIモデルはネイティブアプリをデザインできるのか？483画面の計測による検証",
+    "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "6つの主要なAIモデルに対し、特定のプラットフォーム（iOS/Android）を指示した際に生成されるUIのネイティブ性を483枚の画面データから定量的に分析した調査。",
+    "summaryBody": "この研究では、Claude、GPT-6、Gemini 4などの主要AIモデルを用い、生成された483枚のHTMLモックアップがどれほどプラットフォーム（iOS/Android）のネイティブな設計慣習に従っているかを検証しました。結論として、AIはネイティブ風のUIを描画することは可能ですが、その知識には顕著な「遅れ」があります。例えば、Androidを指定すると2021年のMaterial 3が再現される一方で、iPhoneの指定は汎用的なモバイルWebに近いスタイルになりやすく、iOS 26で導入されたような最新の構造的特徴（浮遊タブバーなど）を再現できるモデルは極めて限定的でした。また、「最新の慣習に従う」という指示はスイッチの色などの表面的な修正には寄与しますが、画面構造の根本的なアップデートには不十分であることも判明しました。デザイナーがAIを活用する場合、単にプラットフォーム名を指定するだけでなく、最新のコンポーネント名を個別に指定するか、開発段階でシステム標準の部品へ意図的に置換する必要があることを示唆しています。",
+    "topics": [
+      "生成AI",
+      "UIデザイン",
+      "UX研究",
+      "iOS/Android",
+      "デザインシステム"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 94
+    },
+    "originalTitle": "Do AI models design native apps? 483 screens, measured | UX Collective"
+  }
+}

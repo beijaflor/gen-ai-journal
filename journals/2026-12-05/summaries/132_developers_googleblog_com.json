@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:30:33.990124+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェントの異常検知によるトークン不正使用の検出",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "GoogleがGemini Enterprise Agent Platform向けに、正当なパワーユーザーを阻害せずAIエージェントのトークン浪費や悪用を検知する新機能を発表しました。",
+    "summaryBody": "Googleは、Gemini Enterprise Agent Platformの異常検知機能に「Token Misuse（トークン不正使用）」検出器を追加し、Private Previewとして提供を開始しました。従来の一律なトークン上限設定では、法的文書の作成など大量のトークンを正当に消費する「パワーユーザー」まで制限してしまう課題がありました。本機能は2段階のパイプラインを採用しており、まず統計的なチェックで不審な挙動をフィルタリングし、その後LLMがセッション内容を分析して、異常な出力要求（3万語以上の要求など）、再帰的な要約の繰り返し、無限ループといった「不正な浪費パターン」を特定します。シミュレーションテストでは、正当なパワーユーザーの誤検知をゼロに維持しつつ、不正検知の再現率を29%から76%に向上させました。",
+    "topics": [
+      "Gemini",
+      "AI Agents",
+      "Security",
+      "Cost Management",
+      "Anomaly Detection"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Catch token misuse with Agent Anomaly Detection"
+  }
+}

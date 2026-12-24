@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:16:42.896396+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "47年前のPC「PC-8001」でローカルLLMを動かす：Z80マシン語とZigによる挑戦",
+    "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "1979年発売のNEC PC-8001をMacに接続し、自作のZ80開発ツールと100バイトの機械語ローダーを用いてローカルLLM（Ollama）のチャットクライアントとして動作させるプロジェクトの記録。",
+    "summaryBody": "この記事は、1979年発売のレトロPC「PC-8001」で、現代のローカルLLM（Gemmaなど）を利用する環境を構築した技術解説です。\n\n### 構築のポイント\n- **ハードウェア構成**: Raspberry Pi Pico 2をUSB-UARTブリッジとして活用し、MacとPC-8001間の300bpsシリアル通信を実現。\n- **ソフトウェア環境**: Zigで実装した自作のZ80開発環境「Zig_80」を使用。アセンブルから実機へのデプロイまでを効率化しています。\n- **ブートストラップの工夫**: 最初の機械語ローダーを100バイトまで削減して手入力の負担を軽減し、そこから3段階の転送を経て2KBのチャットクライアントを常駐させています。\n- **LLM連携**: Mac側でOllamaを実行し、300bpsという極低速な通信速度に合わせてレスポンスをチャンク分割してストリーミング表示する仕組みを実装しました。\n\nメモリ2KBという厳しい制約の中で、キー入力をMacへ送信し、LLMからの回答をリアルタイムに画面表示させるという、47年前のハードウェアと最新AIの融合を成功させています。",
+    "topics": [
+      "PC-8001",
+      "Z80",
+      "LLM",
+      "Zig",
+      "レトロPC"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 2,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 95
+    }
+  }
+}

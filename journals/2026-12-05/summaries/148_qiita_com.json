@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:27:11.617159+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "M5Stack製ロボット「スタックチャン」に私専属のAWSコンサルタントになってもらいました",
+    "url": "https://qiita.com/yoshimi0227/items/a44d0975cbe9bc6bb3a9",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "M5Stackベースのロボット「スタックチャン」に、Amazon BedrockやAgentCoreを連携させ、個人のAWS環境のセキュリティやコストを監視・対話形式で助言するシステムを構築した事例です。",
+    "summaryBody": "小型マイコンM5Stackを用いたオープンソースロボット「スタックチャン」を、AWSの運用支援を行う「専属コンサルタント」として活用する試みを紹介しています。生成AI（Amazon Bedrock）やAgentCoreを活用し、ユーザーの過去の技術ブログや興味関心を考慮した対話が可能です。システム構成としては、MQTT（AWS IoT Core）による軽量な通知と、wss（WebSocket）を用いたリアルタイム音声ストリーミングを使い分け、Amazon Transcribe/Pollyによる音声合成・認識を組み込んでいます。Security HubやGuardDutyなどの異常検知イベントをトリガーに、スタックチャンが物理的なアクション（首振りや表情変化）を伴いながら警告や解決策を提案します。ハードウェアのRAM制約といった実装上の課題や、チャットUIと比較した際のロボット対話の利点についても言及されています。",
+    "topics": [
+      "M5Stack",
+      "AWS",
+      "Amazon Bedrock",
+      "スタックチャン",
+      "IoT"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 30,
+      "overall": 88
+    }
+  }
+}

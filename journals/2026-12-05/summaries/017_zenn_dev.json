@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:56:59.820483+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる",
+    "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Kiro CLIとAWS Lambda MicroVMsを組み合わせ、GitHubのIssueから自動で設計・実装・PR作成を行い、人間のフィードバックから学習する自律型開発ワークフローの検証記録。",
+    "summaryBody": "本記事は、Kiro CLIを用いた「Software Factory（ソフトウェア工場）」の構築と実践的な動作検証をまとめた記録です。AWS Lambda MicroVMs上で動作するtriage、design、implement、learnといった複数のAIエージェント（ワーカー）が、GitHubのIssueをトリガーに自律的に動作します。検証では、Python製アプリのバグ修正Issueに対し、エージェントがコードを読み、修正方針を設計し、テストを含むPRを作成するまでを約19分で完結させました。特筆すべきは、エージェントが作成したコードの重複を人間が指摘すると、その修正履歴を「learn」ワーカーが学習し、将来の改善案をrules.mdへのパッチとして提案するサイクルが実現されている点です。各工程の所要時間やKiroクレジットの消費量も具体的に示されており、AIエージェントによる開発自動化の現実的な運用コストとポテンシャルを詳らかにしています。",
+    "topics": [
+      "Kiro",
+      "AIエージェント",
+      "AWS Lambda",
+      "Software Factory",
+      "GitHub"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 92,
+      "overall": 90
+    }
+  }
+}

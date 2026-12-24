@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:57:13.247362+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ルールを増やすな、検証を自動化しろ",
+    "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+    "language": "ja",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "AIエージェントへの指示をMarkdownのテキストで増やすのではなく、lintやテストなどの決定論的な仕組みで検証を自動化する「ハーネスエンジニアリング」の重要性を解説する。",
+    "summaryBody": "AIエージェント（特にClaude Codeなど）を活用する際、指示書（CLAUDE.md等）に禁止事項を書き足しても、コンテキストの飽和により無視されるケースが発生する。筆者はこれを「厨房の貼り紙」に例え、言葉によるお願いではなく、物理的な鍵（lint、型検査、テスト、Git Hooks）によって機械的に制約を課すべきだと主張する。SpaceXのエンジニアLauren Tan氏の「信頼のピラミッド」の考え方を引用し、AIによって検証コードを書くコストが劇的に下がった現代こそ、決定論的なチェックを基盤に据える「ハーネスエンジニアリング」が有効であると説く。最終的に、不完全なAIと人間が協調するための仕組み作りとして、検証可能な成果物のみを信頼するスタンスを推奨している。",
+    "topics": [
+      "AIエージェント",
+      "ハーネスエンジニアリング",
+      "Claude Code",
+      "LLMプロンプト",
+      "自動テスト"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

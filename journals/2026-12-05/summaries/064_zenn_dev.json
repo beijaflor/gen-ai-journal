@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:45:03.692771+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ソフトウェアファクトリのオーケストレーター「taisan」を公開",
+    "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "GitHub Issueの選定から実装、レビュー、PR作成までの開発フローを一貫して管理し、人間の判断が必要な箇所で適切に待機・再開できるOSSオーケストレーター「taisan」が登場。",
+    "summaryBody": "ソフトウェア開発工程の自動化を目指すTokyo Tiny Builders Club（TTBC）より、オーケストレーター「taisan」がOSSとして公開されました。本ツールは、AIエージェント等による開発フローにおいて「状態の不整合」や「判断の委譲」という課題を解決するために設計されています。具体的には、作業状態を一元的なストアで管理し、プロセスの観測結果に基づいて進行を判断します。また、実装やレビューのロジックは「Adapter」として切り離されており、プロジェクトの特性に応じた柔軟な構成が可能です。自動化が困難な状況では「Attention」機能により人間に理由と判断を仰ぐ仕組みを備えており、長期間運用可能なソフトウェアファクトリの基盤を目指しています。現在はv0.3.0で、今後はリモート実行や自動復旧機能の拡充が予定されています。",
+    "topics": [
+      "OSS",
+      "ソフトウェアファクトリ",
+      "オーケストレーション",
+      "AIエージェント",
+      "GitHub"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:14:26.619477+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ポスト量子WireGuardとWireGuard v2：AIによる暗号解読の進展への対応計画",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "language": "en",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "WireGuardの開発者Jason A. Donenfeld氏が、AIによる数学的進歩が暗号セキュリティに与える影響を認め、ポスト量子暗号の導入を含むWireGuard v2の開発と当面の対策を公表した。",
+    "summaryBody": "WireGuardの主開発者であるJason A. Donenfeld氏が、AIを活用した数学的進歩による暗号解読のリスク（いわゆるQ-dayや新たな暗号解読技術）に対し、プロジェクトとしてのロードマップを共有しました。主なポイントは以下の通りです。まず、現在の暫定的な安全策として、非対称暗号の脆弱性を回避するために256ビットの事前共有鍵（PSK）の使用を推奨しています。また、既存のトンネル内でポスト量子（PQ）鍵交換を行い、その結果をPSKスロットに入力する手法の有効性にも触れています。長期的には、プロトコルの『バージョン化された暗号』という設計思想に基づき、WireGuard v2の開発に着手しています。PQプリミティブは従来の楕円曲線暗号（ECC）に比べて実装上の利便性が低いという課題があるものの、WireGuardが持つシンプルさとエレガントさを維持しつつ、新たな脅威に適応していく方針が示されました。",
+    "topics": [
+      "WireGuard",
+      "ポスト量子暗号",
+      "ネットワークセキュリティ",
+      "暗号プロトコル",
+      "VPN"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:13:05.703785+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "IronwoodにおけるMoE学習ベンチマーク（第2部）：ピーク性能の追求",
+    "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Google Cloudの第7世代TPU「Ironwood」上でDeepSeek-V3を8,192チップ規模で効率的に学習させるための、通信隠蔽やメモリ最適化、カーネル融合の技術を解説。",
+    "summaryBody": "Google Cloudの第7世代TPU「Ironwood (TPU7x)」を用いて、超大規模MoEモデル「DeepSeek-V3 (671B)」を最大8,192チップでトレーニングした際の実践的な最適化手法が詳説されています。主なポイントは以下の3点です。\n\n1. **バッチ分割スケジューリング**: 小規模なローカルバッチサイズ（1チップあたり1シーケンス）でも計算と通信を完全にオーバーラップさせるため、マイクロバッチを2つに分割してインターリーブ実行し、トークン通信と重み通信を計算の裏側に隠蔽しました。\n2. **HBMメモリの効率化**: MoE特有の「疎」なデータの性質を利用し、全層で共有するアクティベーションバンクを導入。最悪ケースではなく実際のトークン量に応じたバッファ管理を行うことで、再計算を回避しメモリ消費を劇的に削減しました。\n3. **カーネルレベルの融合**: データ移動、量子化、GMM (Grouped Matmul)、Attentionの各工程をカスタムカーネルとして統合し、HBMへの不必要な往復を排除しました。\n\nこれらの最適化により、8,192チップ構成でも45%という高い実効モデルFLOPs利用率 (EMFU) を達成しています。",
+    "topics": [
+      "TPU",
+      "MoE (Mixture of Experts)",
+      "DeepSeek-V3",
+      "分散学習",
+      "パフォーマンス最適化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:26:33.115692+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "コーディングエージェントに docs と ADR を渡したときの規約違反の比較",
+    "url": "https://zenn.dev/edash_tech_blog/articles/c3081d65f597ba",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "コーディングエージェント（Claude Code）に対し、開発規約を通常のドキュメント形式とADR形式で提供した際の実装精度やコストへの影響を比較・検証した実験レポート。",
+    "summaryBody": "本記事は、開発規約の提供方法がコーディングエージェント（Claude Code / Claude 3.5 Sonnet）の実装品質にどのような影響を与えるかを調査した実験記録です。自作のイベント管理アプリを対象に、「規約なし」「docs（現行規約のみ）」「ADR（意思決定の経緯を含む）」の3つの条件下で20件の機能追加を実装させ、ディレクトリ構成や依存関係の規約違反件数を測定しました。\n\n実験の結果、ドキュメント（docs/ADR）を提供することで、規約違反件数は「なし」の場合と比較して約8分の1に激減することが確認されました。一方で、docsとADRの間には違反件数の有意な差は見られず、ADRの方が情報の多さゆえにトークンコストが約7%、所要時間が約4%増加する傾向が示されました。ただし、別のOSSアプリを用いた予備実験ではADRの方が違反が増えるケースも確認されており、文脈の複雑さがモデルの判断に影響を与える可能性についても考察されています。エンジニアが意思決定を言語化し、エージェントが参照できる形でリポジトリに配置することの重要性を実証する内容となっています。",
+    "topics": [
+      "AIエージェント",
+      "Claude Code",
+      "ADR (Architecture Decision Record)",
+      "開発規約",
+      "LLMの実装精度"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 30,
+      "overall": 88
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:09:24.673680+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "tellusにおけるローリングアップグレード：スキーマ・バージョン管理による互換性の確保",
+    "url": "https://heikoseeberger.de/2026-11-24-rolling-upgrades/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Rust製アクターフレームワーク「tellus」において、ローリングアップグレード中に新旧バージョンのノードが混在しても通信を維持するための、スキーマ・バージョン管理とアップキャスト・ダウンキャストの実装手法を解説する。",
+    "summaryBody": "Rustのアクターフレームワーク『tellus』における、ローリングアップグレード時のデータ互換性の問題とその解決策についての技術解説です。ノードの逐次更新中、古いノードと新しいノードが共存するため、メッセージの形状（スキーマ）の変化がデシリアライズの失敗や誤った値の解釈を招くリスクがあります。tellusでは、`cluster::Schema`トレイトを使用してメッセージにバージョン番号を付与し、ピア接続時に交換されるアプリケーション・バージョンに基づいて、新旧の形式を変換します。具体的には、新しいコードが古い形式を解釈する「アップキャスト」だけでなく、新しいノードが古いノードに送信する際に古い形式に変換する「ダウンキャスト」も実装することで、1回のリプレースで安全な移行を可能にしています。また、`Vec&lt;T&gt;`などのコンテナ型が安易にSchemaを実装しない理由など、Rustの型システムを活用した堅牢な設計思想についても言及されています。",
+    "topics": [
+      "Rust",
+      "tellus",
+      "Distributed Systems",
+      "Rolling Upgrade",
+      "Serialization"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Rolling upgrades in tellus: old code cannot learn a new shape"
+  }
+}

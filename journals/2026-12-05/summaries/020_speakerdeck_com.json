@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:56:12.445394+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェント中心アーキテクチャ―人の判断を仕組みに移し、チームの役割を変えるまで / architecture-con2026",
+    "url": "https://speakerdeck.com/visional_engineering_and_design/architecture-con2026",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "ビズリーチが推進する、AIエージェントを開発の中心に据え、人間を「開発の実行」から「ルールの策定と検証」へとシフトさせる次世代のソフトウェア開発アーキテクチャの実践事例。",
+    "summaryBody": "ビズリーチ（Visional）による、AIエージェントが自律的に開発を行う「AIエージェント中心アーキテクチャ」の解説資料です。\n\n主な内容は以下の通りです：\n- **Human on the Loop (HOTL) への移行**: 各工程で人の承認を待つ「Human in the Loop」から、AIが自律的に開発を回し、人は外から方向性とルールを管理する「Human on the Loop」への転換を目指す。\n- **三権分立による統治モデル**: AIの「手抜き」や「検証回避」を防ぐため、立法（ルール策定）、行政（エージェントによる実装）、司法（静的ルール・AIレビューによる検証）に役割を分離。司法を独立させ、機械的に強制できる形にすることで、人の判断を仕組みへと移管する。\n- **開発基盤「Praetor」**: GKE Autopilotを活用し、Issueごとに独立したサンドボックス環境でエージェントを並列稼働。RustやBazel、TypeSpecなど、決定論的にエラーを検出できる技術選定を重視している。\n- **成果と変化**: PR作成までの時間を約1/10に短縮し、マージ数を6倍に増加。エンジニアの役割は「コードを書くこと」から「何を正しいとするか（判断の基準）」を設計することへと変化している。",
+    "topics": [
+      "AIエージェント",
+      "AI駆動開発",
+      "ソフトウェアアーキテクチャ",
+      "プラットフォームエンジニアリング",
+      "ビズリーチ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 94
+    }
+  }
+}

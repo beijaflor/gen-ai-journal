@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:36:51.423415+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Vlt.ioレジストリがMCPをサポート：AIエージェントによるパッケージ管理が可能に",
+    "url": "https://www.vlt.io/blog/registry-mcp-support",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "AIエージェントがvlt.ioレジストリと直接連携可能になり、OAuth認証を通じた安全なパッケージ管理やセキュリティ設定を自然言語で実行できるようになりました。",
+    "summaryBody": "vlt.ioがModel Context Protocol (MCP) のサポートを開始しました。これにより、Claude Code、ChatGPT、VS CodeなどのAIエージェントを `https://mcp.vlt.io` に接続し、自然言語でパッケージ管理を行えるようになります。\n\n**主な特徴:**\n- **OAuth連携:** 複雑なトークンの手動管理は不要です。ブラウザ経由で認証し、特定のアカウントへのアクセスを許可します。権限はユーザーのロールに準拠し、90日間有効です。\n- **高度な操作:** パッケージの検索やリリース廃止、メンバー管理に加え、リポジトリと連携した「信頼されたパブリッシャー（Trusted Publishing）」の設定もエージェント経由で完結します。\n- **強固なセキュリティ:** 重要な変更には2要素認証（2FA）が要求されます。また、パッケージのREADME等の外部コンテンツは「信頼できないデータ」としてマークされ、エージェントへの不正命令を防ぎます。\n\n現在はClaude DesktopやVS Code、Gooseなどで利用可能ですが、Cursorなど一部の動的クライアント登録が必要な環境には今後の対応が待たれます。",
+    "topics": [
+      "MCP (Model Context Protocol)",
+      "vlt.io",
+      "AIエージェント",
+      "パッケージ管理",
+      "セキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Registry MCP Support"
+  }
+}

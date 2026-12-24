@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:21:03.217554+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "商品オプションの標準化：AIに製品選択を明確に伝える手法 (2026年) - Shopify",
+    "url": "https://shopify.engineering/option-standardization",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "ShopifyがLLMを活用して、数百万のマーチャント間で異なる商品オプション名（「Color」と「Colour」など）を標準化し、AIエージェントによる商品比較と検索精度を向上させる取り組み。",
+    "summaryBody": "### Shopifyにおける商品オプション標準化の取り組み\n\nShopifyは、数百万のマーチャントが提供する膨大な商品データをAIが理解しやすい形式に変換するため、LLMを活用した新しい標準化パイプラインを開発しました。従来、同じ「黒」という色でもマーチャントによって「Color: Black」「Colour: Noir」「Style: Black/M」など表記がバラバラであり、これがAIによる検索や比較を困難にしていました。\n\n#### システムの主要コンポーネント\n\n- **Buildパイプライン**: 既存の分類学（Taxonomy）に基づき、LLMが属性名と値を整理・統合します。単なる名称一致ではなく、商品カテゴリの文脈を考慮して「Style」が何を指すのかを正確に判断します。\n\n- **Option Mining**: 商品名や説明文の中に隠れている重要な選択肢を抽出し、正式なオプションとして復元することで情報の欠落を補います。\n\n- **Applyパイプライン**: 整理された語彙を実際の製品に適用し、不足している値を補完します。\n\n#### 品質評価の仕組み\n人間（分類学専門家）の判断基準を学習した4つのLLMジャッジを導入し、属性や値の正確性を自動評価することで、大規模な品質維持を実現しています。これにより、AIエージェントや消費者はストアの垣根を越えて一貫した基準で商品を比較・選択できるようになります。",
+    "topics": [
+      "Shopify",
+      "LLM",
+      "データ標準化",
+      "Eコマース",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 94
+    },
+    "originalTitle": "Product option standardization: Making product choices clear to AI (2026) - Shopify"
+  }
+}

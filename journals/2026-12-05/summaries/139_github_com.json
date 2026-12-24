@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:29:10.606444+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "MiniMax-M4: 2.74兆パラメータと100万トークンの文脈窓を持つ大規模マルチモーダルMoEモデル",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "MiniMax社が発表したMiniMax-M4は、2.74兆の総パラメータを持ち、SSDへのKVキャッシュオフロード技術等により高効率な推論を実現するオープンウェイトのマルチモーダルMoEモデルです。",
+    "summaryBody": "MiniMax-M4は、ネイティブ・マルチモーダルなMixture-of-Experts (MoE) アーキテクチャを採用した大規模言語モデルです。総パラメータ数は2.74兆に及びますが、トークンあたりのアクティブパラメータは66Bに最適化されています。100万トークンという膨大なコンテキストウィンドウをサポートしており、長文のコーディングや複雑なエージェントタスクにおいて高い性能を発揮します。技術的なハイライトとして、ハードウェアのHBM（広帯域メモリ）制限を克服するために設計された「MiniMax Sparse Attention 2 (MSA2)」と「MFlashKV」が挙げられ、これによりKVキャッシュをレイテンシを維持したままSSDへ直接オフロードすることが可能です。また、学習面では複数の専門家モデルを並列に学習させ、Multi-Teacher On-Policy Distillation (MOPD) を通じて1つのモデルに統合する「Scale-out-then-scale-in」戦略を採用しています。推論効率も極めて高く、Ascend 950DTなどのアクセラレータ上で、他社の小規模モデルを上回るスループットと低遅延を達成しています。",
+    "topics": [
+      "LLM",
+      "Mixture of Experts",
+      "Multimodal",
+      "Open Weights",
+      "Inference Optimization"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 5,
+      "overall": 94
+    },
+    "originalTitle": "GitHub - MiniMax-AI/MiniMax-M4"
+  }
+}

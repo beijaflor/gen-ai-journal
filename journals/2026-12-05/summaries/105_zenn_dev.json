@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-05T12:51:29.435122+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+    "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": ".claude/rules/にキーワードとファイルパスの対応表を配置することで、Claude Codeのファイル検索効率を上げ、特定時間を最大3分の1に短縮する手法。",
+    "summaryBody": "Claude Codeが日本語の機能名から英単語のファイル名を推測する際の試行錯誤を減らすため、キーワードとファイルパスの対応表（マップ）を`.claude/rules/`に配置する最適化手法を紹介。検証の結果、推測しにくいファイル特定においてツール呼び出し回数が7回から2回へ、時間は約25秒から約8秒へと大幅に改善された。マップ導入により入力トークンは増えるものの、ツール呼び出し回数が減ることでAPIコストも約4割削減できる。運用のポイントとして、全ファイルではなく主要なエントリーポイントに絞ることや、誤ったマップがAIを誤誘導するリスク、命名規則の追記などが挙げられている。",
+    "topics": [
+      "Claude Code",
+      "LLM",
+      "開発効率化",
+      "プロンプトエンジニアリング",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

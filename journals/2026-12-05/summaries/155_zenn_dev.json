@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:25:39.300444+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+    "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "自律型エージェント開発ツール「Antigravity」を用いた12時間のスウォーム開発ベンチマーク結果を公開し、指示待ちや衝突を防ぎ開発速度を3倍に高める最適化手法「agy swarm playbook」を解説しています。",
+    "summaryBody": "エージェントスウォーム（群れ）開発における実用的なボトルネックとその解決策を、12時間の連続実行ベンチマークを通じて詳細に分析しています。前編で課題となった「指示待ちの発生」や「並列マージによるコード消失」を解決するため、以下の3つのプラクティスを提案しています。(1) 掲示板ではなくGitHub Issueを唯一のタスク管理源（SSoT）とする、(2) 定型的なブランチ操作やロック管理はスクリプト（ready/claim/land.sh）に任せ、モデルには判断のみを行わせる、(3) 定期的な自動UX点検ワークフローで新たな課題を継続的に起票する。これらの手法により、単一エージェント比で約3倍の速度で実用レベルのプロダクト開発が可能になることを実証しました。また、Gemini 4の各モデル（Neon, Carbon, Hydrogen）の性能・コスト特性を比較し、コストパフォーマンスに優れたハイブリッド構成についても言及しています。",
+    "topics": [
+      "Antigravity",
+      "Agent Swarm",
+      "Gemini",
+      "Software Development",
+      "Benchmark"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 98
+    }
+  }
+}

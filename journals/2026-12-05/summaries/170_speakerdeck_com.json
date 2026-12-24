@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:22:04.319728+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality",
+    "url": "https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AI（LLM）と形式手法（Quint/Alloy）を組み合わせることで、実装前に仕様の不備を数学的に検証し、開発のシフトレフトを実現する新しい開発パラダイムの解説。",
+    "summaryBody": "本スライドは、AIを活用して形式手法（Formal Methods）を実務に導入し、開発プロセスを「シフトレフト」させる手法について解説しています。形式手法はシステムの振る舞いを数学的に定義し、モデル検査によって不変条件の違反（バグ）を機械的に発見する強力な手法ですが、記述の難易度が障壁となっていました。著者は、AI（LLM）に対話形式で要件を伝え、QuintやAlloyなどの形式仕様言語を自動生成・検証させることで、この課題を解決できると述べています。具体例として、管理者の削除ロジックにおける「最後の管理者が消えてしまう」といったコーナーケースを実装前に特定し、仕様を修正するプロセスを詳解。さらに、これらのワークフローを支援するOSSツール「TAKT」やパーソナルアシスタント「CooSenpAI」を用いた実践的なアプローチと、組織的な導入の重要性を提唱しています。",
+    "topics": [
+      "形式手法",
+      "AI駆動開発",
+      "Quint",
+      "モデル検査",
+      "シフトレフト"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

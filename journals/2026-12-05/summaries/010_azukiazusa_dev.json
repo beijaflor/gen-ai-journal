@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-01T02:58:44.200496+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
+    "url": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Mastra Factoryを使用して、GitHub Issueの起票から設計・実装・コードレビュー・PR作成までを自律的に行う「ソフトウェアファクトリー」の構築手順と活用方法を解説しています。",
+    "summaryBody": "TypeScript製AIエージェントフレームワーク「Mastra」のチームが公開した、開発プロセス全体をパイプライン化する『Mastra Factory』の試用レポートです。単なるコーディング補助ではなく、GitHub Issueを起点にPlanning、Building、Reviewといった各フェーズをエージェントが自律的に遷移する仕組みを構築できます。\n\n主な特徴と検証内容は以下の通りです：\n- **ステートマシンによる管理**: IntakeからDoneまでのフローをボード形式で管理し、フェーズごとに特化したスキル（エージェント）が動作します。\n- **人間による承認ゲート**: Planningフェーズでの設計案に対し、人間が承認しない限り実装（Building）へ進まない構造的な安全策が備わっています。\n- **独立したレビュー体制**: 実装担当とは別の独立したセッションでレビューを実行し、アンカリングバイアスを排除した品質チェックが可能です。\n- **高度なカスタマイズ**: `PlatformFactorySandbox`によるクラウドサンドボックス利用や、`AgentBrowser`を組み合わせたブラウザ上での動作検証手順を`AGENTS.md`で定義するハーネス改善の手法も紹介されています。",
+    "topics": [
+      "Mastra Factory",
+      "AIエージェント",
+      "ソフトウェアファクトリー",
+      "TypeScript",
+      "GitHubオートメーション"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:21:15.501674+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "フロンティアモデルの性能を推論コスト7%で実現：プロンプト適応とルーティングの効果",
+    "url": "https://www.oreilly.com/radar/matching-a-frontier-model-at-7-of-the-inference-cost/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "プロンプトの適応とモデルルーティングを最適化することで、最新のGPT-6世代モデルの性能を維持しつつ、推論コストを最大93%削減することに成功したPropensity Labsによる実証レポート。",
+    "summaryBody": "Propensity Labsが実施した実験により、モデルを単にアップグレードするのではなく、モデルごとの特性に合わせたプロンプトの最適化と動的なルーティングを組み合わせることで、劇的なコストパフォーマンスの向上が得られることが示されました。Sierraのτ³-Bankingベンチマークを使用したテストでは、GPT-6 Luna（中位モデル）に特化したプロンプト適応を行うだけで、上位のGPT-6.1 Solと同等の成功率をわずか7%のコストで達成しました。さらに、Lunaが失敗しそうなケースを判別してSolに切り替える「ミドル予算設定」では、最上位のGPT-6 Astraを圧倒する費用対効果を記録し、最終的にはAstraの3分の1のコストで成功率を27%向上させています。本記事では、モデルに「何をしてはいけないか」だけでなく「代わりの行動」を教えることや、短い命令文の有効性など、具体的なプロンプトエンジニアリングの知見も共有されています。",
+    "topics": [
+      "LLM",
+      "Prompt Engineering",
+      "Inference Cost",
+      "Model Routing",
+      "GPT-6"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 90
+    },
+    "originalTitle": "Matching a Frontier Model at 7% of the Inference Cost"
+  }
+}

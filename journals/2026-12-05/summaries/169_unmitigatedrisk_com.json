@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-06T02:22:30.432850+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "NSAが耐量子計算機暗号（PQC）への移行を急がせる理由",
+    "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+    "language": "en",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "NSAが国家安全保障システム運用者に対し、AIによる数学的解析の進歩と既存暗号アルゴリズムの脆弱化懸念を背景に、耐量子計算機暗号（PQC）への迅速な移行と更新可能なシステム設計を強く促している。",
+    "summaryBody": "### 概要\nNSA（アメリカ国家安全保障局）が国家安全保障システム（NSS）の所有者・運用者に対し、耐量子計算機暗号（PQC）への移行を加速するよう異例の勧告を出した背景を分析する。\n\n### 要点\n\n- **AIによる暗号解読リスク**: AIが数学的難問の解決を支援するようになり、従来の公開鍵暗号の前提が揺らいでいる。Anthropicによる格子の研究などが実例として挙げられる。\n\n- **特定アルゴリズムの弱体化**: 暗号学者のFilippo Valsordaは、NSAの勧告内容からP-256やCurve25519といった広く使われている楕円曲線暗号が既に脆弱になっている可能性を読み取っている。\n\n- **移行の長期化問題**: DNSSECの普及に17年以上かかっている現状を鑑み、ハードウェアの寿命や調達サイクルを考慮して今すぐPQC対応を契約に含める必要がある。\n\n- **推奨される対策**: 長期秘匿が必要なデータにはML-KEMを用いたハイブリッド鍵交換を導入し、将来的にアルゴリズムを変更可能な「暗号アジリティ」を確保することが不可欠である。\n\n### 結論\n「攻撃が実用的になる前に移行を完了せよ」というNSAのメッセージは、調達と設計の段階で将来の脅威に備えるべきという強い警告である。",
+    "topics": [
+      "耐量子計算機暗号",
+      "NSA",
+      "サイバーセキュリティ",
+      "AI",
+      "暗号アジリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 70,
+      "overall": 88
+    },
+    "originalTitle": "Why the NSA wants you to hurry"
+  }
+}
