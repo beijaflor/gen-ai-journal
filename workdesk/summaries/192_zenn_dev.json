@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:56:13.393312+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "445KBの自作AIで、日本語も英語もなぞり入力できるようにした話 — データゼロからAndroidキーボードに載せるまで",
+    "url": "https://zenn.dev/4g/articles/e68a37bc57bffc",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "自作の軽量AIモデル（445KB）とC++17推論エンジンを用い、Android向けキーボードアプリ「Sumire」で日本語ローマ字および英語のなぞり入力を完全オフラインで実現した開発記。",
+    "summaryBody": "Android向け日本語キーボード「Sumire」における、日本語ローマ字と英語の両方に対応した「なぞり入力（グライド入力）」のフルスクラッチ開発記録です。外部の重厚な推論ライブラリ（ONNX Runtime等）に頼らず、C++17とARM NEONを用いた独自の推論エンジンを構築することで、バイナリサイズ増分を約1.54MBに抑えつつ高速な推論を実現しています。\n\n技術的なハイライトは、日本語のなぞり軌跡データが皆無という状況を、英語データへの幾何変換（Co-Augmentation）による言語バイアスの除去と、Transformer-CVAEおよび物理モデルを用いた擬似データの合成で克服した点です。また、2D-DCT（2次元離散コサイン変換）の基底を利用した出力ヘッドにより、キー配列や画面サイズの変化にも動的に対応可能な汎用性を備えています。\n\n学習パイプライン、INT8量子化済みのモデル、合成データセット、そしてC++推論エンジンのソースコードがすべてオープンソースとして公開されており、組み込みAI実装の非常に高度な事例となっています。",
+    "topics": [
+      "Android",
+      "機械学習",
+      "IME",
+      "C++",
+      "PyTorch"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 96
+    }
+  }
+}

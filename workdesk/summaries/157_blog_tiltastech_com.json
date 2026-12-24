@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:04:18.241173+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Qwen 4 Is Looped! (12月7日更新：制御された再テストで維持された成果)",
+    "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Qwen 4-35B-A3Bに再帰的ループ構造を導入し、思考トークン数を半減させながら特定のタスクで同等の性能と高い推論効率を実現した検証レポート。",
+    "summaryBody": "Jason Titus氏による、Qwen 4-35B-A3Bの中間層（L12-27）をOpen-Channel再帰ループ構造に統合する試みのアップデート。当初のベンチマークでの劇的な精度向上は単発実行の幸運も含まれていたが、再テストの結果、構造化プランニングやバグ修正等のタスクにおいて、従来の約半分（-46%〜-49%）の思考トークンで同等の精度（97.5%–98.8%）を維持できることが実証された。これにより、KVキャッシュメモリを約半分に削減しつつ、実時間で約9%の高速化が可能となる。特筆すべきは、22.8MBの極小アダプタのみを使用し、ベースモデルの重みを一切変更しない「Zero LoRA」構成でこの性能を達成している点である。Apple Silicon（mlx-serve/sushi）やNVIDIA H100（vLLM）向けの展開方法も公開されている。",
+    "topics": [
+      "Qwen 4",
+      "Recurrent Depth",
+      "Inference Optimization",
+      "Zero LoRA",
+      "LLM Benchmarking"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "Qwen 4 Is Looped! (Updated Dec 7: What Held Up in Our Controlled Re-Test)"
+  }
+}

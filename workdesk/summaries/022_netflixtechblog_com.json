@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T09:54:58.251057+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Netflixにおける推論実行基盤の進化：古典的MLからLLMまでを支える統一サービスへの移行",
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Netflixが推論実行環境をJVM内プロセスから、TritonやOpen Inference Protocolを採用した独立した統一サービスへと進化させ、スケーラビリティと保守性を向上させた経緯を解説しています。",
+    "summaryBody": "Netflixは、モデル推論の実行環境を従来のJVM内プロセス（JNI経由）から、独立した「統一推論サービス」へと移行させました。かつてはJava環境とMLランタイムがリソースを奪い合い、スケーリングや保守に課題がありましたが、新基盤ではNVIDIA TritonやvLLMをエンジンに採用し、業界標準のOpen Inference Protocol (KServe V2) を通じて通信を行います。これにより、古典的な機械学習、ディープラーニング、そしてLLMまでを単一のインターフェースで扱えるようになりました。また、統合されたコントロールプレーンにより、ワークフローと推論クラスターのライフサイクル管理やルーティングを最適化し、GPUの活用や独立したスケーリング、パフォーマンスチューニングが可能になっています。ベンチマークでは、ネットワーク越しのリモート推論が、リソース競合の解消やネイティブ実行の最適化によって、JNIベースよりも高いスループットと安定したレイテンシを実現できることが示されています。",
+    "topics": [
+      "Inference",
+      "Model Serving",
+      "Netflix Engineering",
+      "Triton Inference Server",
+      "LLMOps"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    },
+    "originalTitle": "Inference in Netflix’s Model Serving: From Classical ML to LLMs"
+  }
+}

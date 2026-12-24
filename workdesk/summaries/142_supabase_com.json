@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:07:33.247173+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Supabase MCPにおけるスコープ指定アクセスの導入",
+    "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Supabase MCPに、特定のプロジェクトへの制限、ユーザー権限の継承、および重要な操作前の人間による承認機能が導入され、AIエージェントの安全性が大幅に強化されました。",
+    "summaryBody": "Supabaseは、Model Context Protocol (MCP) を通じたAIエージェントの利用をより安全にするための新しいセキュリティ機能を発表しました。主な更新点は3つあります。1つ目は「プロジェクト単位のスコープ制限」で、エージェントがアクセス可能なプロジェクトを個別に選択できるようになりました。2つ目は「権限の継承」で、エージェントは接続したユーザーのロール設定を引き継ぎ、ユーザーの権限変更が即座に反映されます。3つ目は「Elicitations（確認機能）」で、破壊的なSQLの実行や課金が発生する操作の前に、エージェントがユーザーに承認を求めるプロンプトを表示します。これにより、シークレット情報をエージェントに渡さずに管理することも可能となり、本番環境での安全なAI活用が促進されます。",
+    "topics": [
+      "Supabase",
+      "MCP",
+      "AI Security",
+      "PostgreSQL",
+      "OAuth"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 90
+    },
+    "originalTitle": "Scoped access for Supabase MCP"
+  }
+}

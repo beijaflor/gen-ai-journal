@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:59:56.129786+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Ergotamine-Coder-26B-A3B: Apple Silicon向け高効率コーディング特化型モデル",
+    "url": "https://github.com/RemergentSky/ergotamine",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Apple Siliconでの動作に特化し、既存モデルから66.7%の性能向上と146 tok/sの高速推論を実現した、蒸留・微調整済みのコーディングLLM。",
+    "summaryBody": "Remergent Skyが公開した「Ergotamine-Coder-26B-A3B」は、Apple Silicon環境でのローカル利用を前提とした3.4BアクティブパラメータのコーディングLLMです。Inkling-2-Miniをベースモデルとし、Amazon-FMR/Ergoからの蒸留、SFT、および外科的なオンポリシーDPOを組み合わせて構築されています。主な特徴は以下の通りです：\n\n- **驚異的なパフォーマンス**: 基盤モデルと比較してイミュータブルなテストで+66.7%の精度向上を達成し、特にPython、Rust、Swiftに最適化されています。\n- **高速なローカル推論**: M5 Pro MacBook Proにて146.2 tok/sのデコード速度を実現。GGUF形式でQ4からQ8まで提供されます。\n- **大幅なコスト削減**: GPT-6.2などの商用APIモデルとペアで利用するサブエージェントとして活用することで、APIコストを最大3.6倍削減可能です。\n- **透明性の高い開発**: 評価ハーネス、CPUベースのGGUFエクスポーター、詳細な実験ノートが公開されています。\n\nMacBook上の開発フローを劇的に効率化する、強力なローカルツールとして期待されます。",
+    "topics": [
+      "LLM",
+      "Apple Silicon",
+      "Coding Agent",
+      "Model Distillation",
+      "GGUF"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "GitHub - RemergentSky/ergotamine: Ergotamine-Coder-26B-A3B - +66.7% immutable coding uplift over stock Inkling-2-Mini, 146 tok/s on Apple Silicon, 3.6x lower frontier API spend. Eval harness & pure-CPU GGUF exporter. v5.7b downloads are on hold."
+  }
+}

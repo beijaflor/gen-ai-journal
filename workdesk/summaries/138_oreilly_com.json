@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:08:37.838661+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI時代におけるエンジニアリングの教訓：医師から学ぶ「不確実な挙動」への対処法",
+    "url": "https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/",
+    "language": "en",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "AI生成コードの普及により挙動の完全把握が困難になる中、不確実性を管理するために医療現場の診断手法やエビデンス評価をソフトウェア開発に導入すべきだと提言する記事。",
+    "summaryBody": "AIが生成するコードの量は人間がレビューできる限界を超えつつあり、ソフトウェアの挙動を完全に理解した状態で出荷することが困難になっています。本記事では、不完全な情報に基づいて命に関わる決断を下す「医療」の知見をエンジニアリングに応用することを提案しています。主な戦略として、最初の仮説に固執せず代替案を保持する「早期閉鎖の回避」、信頼性を『テスト済』『観察済』『仮定』などのラベルで分類するエビデンス評価、そして沈黙しているユーザー（離脱者）を追跡するサイレント失敗の調査を挙げています。また、単純なコードのロールバックが現場の運用に与える人的コストを軽視せず、システム全体の回復力を高めるための臨床的なアプローチの重要性を説いています。最終的に、エンジニアはAIを信頼するのではなく、AIの出力を検証するための独立したテストや制約を構築することに注力すべきだと結論づけています。",
+    "topics": [
+      "AI-generated code",
+      "Software Reliability",
+      "Medical Metaphor",
+      "Risk Management",
+      "SRE"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "What Doctors Can Teach Engineers About Shipping a Product Without Perfect Knowledge of Its Behavior"
+  }
+}

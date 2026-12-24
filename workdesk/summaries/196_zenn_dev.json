@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:55:17.949208+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」",
+    "url": "https://zenn.dev/u1/articles/projects-core-config-sync",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Claude Projectsのプロジェクト指示やスキルをGitHubリポジトリで一元管理し、自動同期や会話への再注入を実現するツール「projects-core」の解説。",
+    "summaryBody": "Claude Projectsを利用する際、プロジェクト数が増えると「プロジェクト指示」や「スキルの同期」が手作業となり、管理が困難になる課題があります。本記事で紹介される「projects-core」は、GitHubのプライベートリポジトリを真実のソース（Source of Truth）として、大規模なプロジェクト運用の自動化を実現する仕組みです。\n\n主な機能として、1) **3階層（共通・グループ・個別）の指示（AGENTS.md）の自動結合と反映**、2) **UTF-8で16,000バイトの制限チェック**、3) **会話の要約（compact）発生後の指示・スキルの自動再注入**が挙げられます。独自のGo製バイナリとプラグインを組み合わせることで、Claude Codeやプロジェクト機能における「ルールの風化」を防ぎ、生産性を大幅に向上させます。記事内ではひな形リポジトリを用いた導入手順も解説されています。",
+    "topics": [
+      "Claude Projects",
+      "Claude Code",
+      "GitHub",
+      "LLM Agents",
+      "Automation"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

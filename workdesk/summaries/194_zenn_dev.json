@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:55:44.513432+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き日本語言語モデル開発ノート",
+    "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "2026年9月のCommon Crawlから抽出した約1,086億字の日本語データに、話題や品質などの詳細なタグを付与した大規模データセットが公開されました。",
+    "summaryBody": "### データセットの概要\n2026年9月のCommon Crawl（CC-MAIN-2026-39）から抽出された約1,086億字（約635億トークン）の大規模日本語データセット「cc-ja-tagged-2026-39」が公開されました。既存のABEJA-CC-JA（2019-2023年分）に比べ鮮度が高く、ModernBERTを用いた多角的なタグ付けが特徴です。\n\n### 特徴と革新性\n1. **全データ公開とメタデータ付与**: 低品質・成人向け・宣伝等のコンテンツを安易に削除せず、話題（36種）やCPT価値、自然さなどの品質タグを付与して公開。利用者が用途に応じてフィルタリング可能です。\n2. **AIエージェント対応**: CodexやClaude Code等のコーディングエージェントにデータ抽出を指示するための手順書「AGENTS.md」を同梱。複雑な絞り込みを対話型で行えます。\n3. **高い透明性**: 抽出ロジック、タグ付けモデルの精度評価、重複除去プロセスが詳細に解説されています。\n\n### 実践的効果\n本データセットを用いてQwen3.5-0.8Bの継続事前学習（CPT）を行った結果、日本語の常識推論スコアが向上し、中国語（簡体字）や英語の混入が完全に抑制されるなど、日本語モデルとしての質が大幅に改善されました。ライセンスはデータベース権にODC-By 1.0、予測タグにCC0が適用されています。",
+    "topics": [
+      "日本語データセット",
+      "Common Crawl",
+      "LLM",
+      "継続事前学習",
+      "Hugging Face"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

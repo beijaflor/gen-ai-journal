@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:05:48.569401+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Search Console API の生成 AI パフォーマンス データとプラットフォーム プロパティ",
+    "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Google Search Console API が更新され、AI による概要（生成 AI）のパフォーマンス統計と、SNS 等のプラットフォームプロパティのデータがプログラム経由で取得可能になりました。",
+    "summaryBody": "Google は Search Console API を大幅に更新し、検索エコシステムから要望の多かった「生成 AI パフォーマンスデータ」と「プラットフォームプロパティ」のサポートを開始しました。\n\n- **生成 AI データ**: `scope` パラメータを `generativeAi` に設定することで、AI による概要や AI モード、Discover の生成 AI 機能におけるクリック数、表示回数、CTR を取得できます。ウェブ、マルチモーダル、Discover の各検索タイプに対応しており、2026 年 5 月 18 日まで遡ってデータ取得が可能です。\n- **プラットフォームプロパティ**: Instagram、TikTok、X、YouTube のコンテンツが Google 検索でどのように機能しているかを示す「プラットフォームプロパティ」が API および BigQuery への一括エクスポートに対応しました。`sites.list` メソッドなどで各プラットフォームの識別子（アカウントハンドル等）も確認できます。\n\nこれにより、開発者や SEO 担当者は、ウェブサイトとソーシャルメディアを横断した検索トラフィックの自動レポーティングや、より高度なデータ分析を大規模に実行できるようになります。",
+    "topics": [
+      "Search Console API",
+      "生成AI",
+      "SEO",
+      "プラットフォームプロパティ",
+      "データ分析"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    }
+  }
+}

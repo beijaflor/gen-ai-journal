@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:08:02.696640+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIがパッチを書くとき、その証拠は誰が所有するのか？",
+    "url": "https://www.oreilly.com/radar/when-ai-writes-the-patch-who-owns-the-evidence/",
+    "language": "en",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "AIエージェントによるコード生成において、単なるコードの差分だけでなく、その生成過程で行われた検証ステップを「証拠」として可視化し評価する重要性を提案する。",
+    "summaryBody": "AIがプルリクエスト（PR）を自動生成する時代において、エンジニアは巨大なコード差分をどうレビューすべきかという課題に直面している。著者のElliot Gardiner氏は、成果物としてのコードだけを見るのではなく、AIがどのようなツールを使い、いかにテストを実行したかという「開発過程のテレメトリ」を重視すべきだと主張する。単にCIが通ったかどうかではなく、AIがリポジトリ固有の規約（AGENTS.md等）に従ったか、適切な環境で動作確認したかを「グレーダー（採点機）」で自動評価し、PRにエビデンスとして付与する手法を提案。HotRODを用いたデモでは、同一のコード修正でも検証プロセスの有無で信頼性が明確に異なることを示している。最終的な意思決定は人間が行うべきだが、AIの作業過程を透明化することで、より効率的で安全なコードレビューが可能になる。",
+    "topics": [
+      "AI Coding Agents",
+      "Code Review",
+      "DevOps",
+      "SRE",
+      "Observability"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 88
+    },
+    "originalTitle": "When AI Writes the Patch, Who Owns the Evidence?"
+  }
+}

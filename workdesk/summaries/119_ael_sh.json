@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:13:31.890262+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AEL: エージェント向けエンジニアリング言語 (The Agentic Engineering Language)",
+    "url": "https://ael.sh/",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AELは、リポジトリの設計意図や構造を機械的に検証可能な形式で定義し、AIエージェントと人間が大規模なコードベースを厳密に管理・開発するための専用言語である。",
+    "summaryBody": "AEL（Agentic Engineering Language）は、従来のARCHITECTURE.mdのような非構造化されたドキュメントに代わり、コードベースの設計意図、アーキテクチャ、振る舞い、推論プロセスを型定義されたデータとして記述するツールです。主な特徴は以下の通りです。 \n1. **機械検証可能な仕様**: `ael check`コマンドにより、実装コードが設計上の制約（例：特定のモジュール間依存の禁止）や不変条件（Invariant）から逸脱していないかを自動検証できます。\n2. **AIエージェントとの統合**: Claude CodeやCursor等のAIツールがコードを編集する前に、関連するファイルやコンポーネントの「コントラクト」を読み込ませることで、設計ミスを未然に防ぎます。\n3. **13種類のコア・エンティティ**: Component（構成要素）、Requirement（要件）、Decision（決定事項）、Tradeoff（トレードオフ）など、設計思想を体系的に記述するための豊富なスキーマが用意されています。\n4. **ライブコードとの同期**: ASTシンボルやファイルグロブを使用して仕様と実コードをバインドし、コードの変更を仕様に反映させたり、ドリフトを検出したりすることが可能です。",
+    "topics": [
+      "AEL",
+      "AIエージェント",
+      "ソフトウェアアーキテクチャ",
+      "コードドキュメンテーション",
+      "開発ツール"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    },
+    "originalTitle": "AEL: The Agentic Engineering Language"
+  }
+}

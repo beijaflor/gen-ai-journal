@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T08:28:45.649168+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AXを使ってAIエージェントのワークロードをローカルからKubernetesまで一度の定義で実行する",
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Googleが公開したオープンソース「AX (Agent Executor)」を利用し、AIエージェントの実行環境や設定をYAMLで一度定義するだけで、ローカルからKubernetes環境まで一貫して動作させる方法を解説しています。",
+    "summaryBody": "AIエージェントの開発において、ローカルPCと共有クラスタ環境（GKE等）での実行環境の差異は大きな課題です。Googleが発表した「AX (Agent Executor)」は、Agent Substrate上に構築されたオープンソースのコントロールプレーンであり、この「環境の不一致」を解消します。AXでは、エージェントが必要とするファイルセットを定義する「Workspace」、通信先を制限しAPIキーを安全に注入する「Gateway」、そして実行単位である「Task」をYAMLで一度宣言すれば、ローカルのkind環境から本番のGKEまで同じ設定で動作させることができます。記事ではPythonのバグ修正エージェントの例を用いて、ローカルでのテスト実行から『ax promote』コマンドによるGKEへのシームレスな移行手順を技術的に詳しく説明しています。セキュリティを損なわず、手動での環境構築なしにエージェントのスケールを可能にする新しい開発ワークフローを提案しています。",
+    "topics": [
+      "AX (Agent Executor)",
+      "AIエージェント",
+      "Kubernetes",
+      "GKE",
+      "Google Cloud"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX"
+  }
+}

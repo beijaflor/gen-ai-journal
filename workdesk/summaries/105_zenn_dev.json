@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:16:37.166715+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+    "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIによる確率的な生成コードを、Quint（仕様検証）とLean（実装検証）を用いた機械検証ゲートによって、決定論的に正しい実装へ収束させる高度な開発戦略。",
+    "summaryBody": "AIエージェントによる開発が普及する中、本質的に確率的な生成コードをいかにして「正しい仕様」に合致させるかが課題となっています。本稿では、要求・仕様・実装の各フェーズに決定論的な検証ゲートを設ける戦略を提案しています。具体的には、上流でEARSやGherkinを用いて要求を構造化した後、Quintによるモデル検査（Apalache/TLC）で仕様自体の矛盾を排除します。実装フェーズでは、副作用を切り離した「関数型コア」を抽出し、CharonとAeneasを用いてLeanでの定理証明を行うことで、数学的に実装の正しさを保証します。また、Leanの対象外となる並行処理やI/O領域は、Quintから生成したトレースを用いたモデルベーステスト（MBT）で補完する、多層的な検証エコシステムの設計が解説されています。",
+    "topics": [
+      "形式手法",
+      "AI駆動開発",
+      "Quint",
+      "Lean",
+      "Rust"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 96
+    }
+  }
+}

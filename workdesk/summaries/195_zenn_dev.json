@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:55:31.143535+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Strands Evals Harness Optimization でエージェントを最適化しよう",
+    "url": "https://zenn.dev/aws_japan/articles/strands-harness-optimizer",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Strands Evals のハーネス最適化機能を使い、テストケースに基づきエージェントのプロンプトやツール構成を自動で改善するプロセスを解説した技術記事。",
+    "summaryBody": "この記事では、2026年11月に発表された Strands Evals の「ハーネス最適化（Harness Optimization）」機能を最小構成のコードで検証しています。ハーネス最適化は、システムプロンプトやツールの説明、モデル設定などを最適化対象として宣言し、Reflection（文章改善エージェント）やTPE（ベイズ最適化）を用いて、手元のテストケースで最高得点を得られる組み合わせを自動探索する仕組みです。\n\n具体例として、監視アラートを分類するエージェントを題材に、初期の正解率0.78から最適化後の0.97までの向上プロセスを紹介しています。特に、エージェントが外部ツール（手順書）の内容をプロンプト内に「書き写して」しまう挙動や、それを抑制するための制約設定（edit_instructions）、実行にかかる時間（約10分）とコスト（約1ドル前後）など、実践的な検証結果が詳しくまとめられています。単なる評価にとどまらず、開発者の試行錯誤を自動化する実用性の高い手法として解説されています。",
+    "topics": [
+      "Strands Agents",
+      "AIエージェント",
+      "Amazon Bedrock",
+      "Strands Evals",
+      "プロンプト最適化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

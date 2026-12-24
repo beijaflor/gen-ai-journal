@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:58:39.150129+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude を日本国内だけで動かすなら、どのモデルが使えるのか",
+    "url": "https://qiita.com/suwa_nobu/items/b48f7ee597eb223e7411",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Amazon Bedrock上でClaudeのデータ処理を日本国内（東京・大阪）に限定する方法と、Opus 5.5やHaiku 5.5を含む対応モデルの調査結果を解説しています。",
+    "summaryBody": "AWS上のAmazon BedrockでClaudeを利用する際、データ主権の観点から「日本国内での処理」が必須となる組織向けの技術ガイドです。推論プロファイルIDの先頭に「jp.」が付与されたモデルを使用することで、処理を東京（ap-northeast-1）と大阪（ap-northeast-3）のリージョン内に限定できます。調査時点でOpus 5.5/4.8/4.7、Haiku 5.5/4.5、Sonnet 4.6/4.5の計7モデルが対応していますが、Sonnet 5.5はグローバル処理のみとなっている点に注意が必要です。記事では、AWS CLIを用いた最新の対応状況確認方法や、意図しない国外転送を防ぐためのSCP（サービスコントロールポリシー）の設定例、さらには専用設備を用いる「AWS AI Factories」の概念についても触れています。",
+    "topics": [
+      "AWS",
+      "Amazon Bedrock",
+      "Claude",
+      "データ主権",
+      "セキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 30,
+      "overall": 90
+    }
+  }
+}

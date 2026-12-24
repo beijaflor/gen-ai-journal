@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:56:37.789606+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ローカル音声合成(TTS)はどれを選ぶ？ 6種類の生成時間とPCへの負荷を比べてみた #ベンチマーク",
+    "url": "https://qiita.com/naoto714714/items/39059294fb9deb925d3e",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "M2 MacBook Airを使用し、VOICEVOXやIrodori-TTSなど主要なローカルTTS 6種類の生成速度・リソース負荷・音質を多角的に比較・検証した記事。",
+    "summaryBody": "M2 MacBook Air（メモリ24GB）環境にて、VOICEVOX、COEIROINK、Kokoro-82M、AivisSpeech、Qwen3-TTS、Irodori-TTSの6モデルを対象としたベンチマークを実施。検証では、CPU/GPUごとの生成時間、メモリ使用量、Mac全体の負荷を詳細に計測しています。\n\n結果として、VOICEVOXとCOEIROINKがCPU環境下で最も高速（200文字で8-9秒）でしたが、CPU使用率はVOICEVOXが約6コア分に達し非常に高い負荷がかかることが判明。一方、GPUを活用するとIrodori-TTSなどの新型モデルは生成時間が劇的に短縮（CPU比で約8倍速）されますが、GPU使用率が97%に達する場合もあり、動画制作時のレンダリングなど他作業への影響に注意が必要です。音質面では、Irodori-TTSやAivisSpeechが感情表現の豊かさで高く評価される一方、VOICEVOXなどは解説動画に適した安定性が特徴です。著者は、CPU速度と表現力のバランスからAivisSpeechを実況動画制作に推奨しています。",
+    "topics": [
+      "音声合成",
+      "TTS",
+      "Apple Silicon",
+      "VOICEVOX",
+      "ベンチマーク"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

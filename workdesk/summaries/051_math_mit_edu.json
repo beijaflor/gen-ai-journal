@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:30:22.022588+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "拡張リーマン予想：検証ステータス",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "OpenAIの数学モデルが作成した拡張リーマン予想を含む一連の形式証明が、Lean 4の厳格な検証プロセスを経て承認されたことを報告する技術レポート。",
+    "summaryBody": "OpenAIの数学モデル「math family 384」が生成した、リーマン予想（RH）、一般化リーマン予想（GRH）、拡張リーマン予想（ERH）、およびヘッケ・アルティンL関数に関する形式証明の検証結果が報告された。MITのAndrew Sutherland氏らにより、Lean 4 (v4.34.1)を用いて検証が実施された。証明は計1,081モジュール、約20万行のLeanコードで構成されており、Mathlib以外の外部依存関係を持たない。検証プロセスでは、複数の独立したカーネル（lean4lean, nanoda, con-leche, con-ron等）によるリプレイが行われ、すべてのチェックを正常に通過した。この成果は、AIが生成した極めて複雑な数学的証明が、形式手法によって客観的に検証可能であることを示している。",
+    "topics": [
+      "Lean 4",
+      "形式証明",
+      "リーマン予想",
+      "OpenAI",
+      "数論"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 95
+    },
+    "originalTitle": "The extended Riemann hypothesis: verification status"
+  }
+}

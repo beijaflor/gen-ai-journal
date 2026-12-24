@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:09:10.929813+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ソフトウェア・ファクトリーを構築するための簡単で実践的な方法",
+    "url": "https://blog.master.dev/an-easy-practical-way-to-get-a-software-factory-going/",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントとエラー監視ツールを統合し、バグの特定から修正プルリクエストの作成までを自動化する「ソフトウェア・ファクトリー」の構築手順を解説しています。",
+    "summaryBody": "Chris Coyier氏が提案する、AIを活用して開発サイクルを自動化する「ソフトウェア・ファクトリー」の概念とその実装方法についての記事です。核となるのは、Sentryなどの監視ツールを「仕事の源泉（Source-of-Work）」として位置づけ、AIエージェント（Claude等）に優先順位付けとコード修正、PR作成を担当させる自動ループの構築です。記事では、どこに「Human in the loop（人間の介在）」を残すかを検討することの重要性を説き、低リスクなPRの自動マージやAIによるコードレビューの併用など、段階的な自動化の可能性を示唆しています。具体的なツール連携やプロンプトの例も紹介されており、開発プロセスの大幅な効率化を目指すチームにとって実践的なガイドとなっています。",
+    "topics": [
+      "Software Factory",
+      "AI Agents",
+      "Sentry",
+      "GitHub Automation",
+      "CI/CD"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 3,
+      "mainJournal": 85,
+      "annexPotential": 70,
+      "overall": 82
+    },
+    "originalTitle": "An Easy & Practical Way to Get a Software Factory Going"
+  }
+}
