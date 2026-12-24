@@ -41,7 +41,7 @@ If using the Supabase admin system, you can now review and flag summaries before
 - [ ] Review workdesk summaries (accessible from homepage sidebar)
 
 - [ ] For each summary, click "Edit Curation" and set flags:
-  - **Annex flag**: Consider for annex journal (unique perspectives)
+  - **Annex flag**: Good annex candidate (unique perspectives); does NOT exclude the article from the main journal
   - **Standout flag**: Exceptional content worth highlighting
   - **Omit flag**: Too specialized or low quality
   - **Upvote/Downvote**: Editorial endorsement or concerns

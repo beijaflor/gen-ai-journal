@@ -99,14 +99,19 @@ def get_journal_date() -> str:
 def export_main_candidate_flags(metadata: List[Dict[str, Any]]) -> None:
     """Export curation flags for main journal candidates to curation_flags.md.
 
-    Filters out annex-flagged articles and exports articles that have at least
-    one curation signal (standout, upvote, downvote, or omit).
+    Exports articles that have at least one curation signal (standout, upvote,
+    downvote, or omit), INCLUDING annex-flagged ones. annex_flag is a positive
+    annex signal only and must never exclude an article from main selection
+    (see criteria/annex_curation_criteria.md Principle 5). Note: an article
+    whose ONLY signal is annex_flag is surfaced for main consideration via
+    curated_annex_journal_sources.md (see STEP_03b), not here.
     """
-    # Filter: not annex, has at least one flag set
+    # Filter: has at least one flag set. Annex-flagged articles are NOT excluded
+    # here — annex_flag must never veto main eligibility
+    # (see criteria/annex_curation_criteria.md Principle 5).
     candidates = [
         m for m in metadata
-        if not m.get("annex_flag")
-        and any([
+        if any([
             m.get("standout_flag"),
             m.get("upvote_flag"),
             m.get("downvote_flag"),

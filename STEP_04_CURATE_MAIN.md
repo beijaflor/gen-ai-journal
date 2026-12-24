@@ -49,7 +49,7 @@ uv run scripts/export_curation_flags.py
 ```
 
 This creates:
-- **`workdesk/curated_annex_journal_sources.md`**: Summaries flagged for annex (with ⭐/👍/👎 markers)
+- **`workdesk/curated_annex_journal_sources.md`**: Summaries flagged for annex (with ⭐/👍/👎 markers). Annex-flagged articles remain fully eligible for main themes — select main on merits first; the flag only marks them as annex candidates if they are not chosen for main.
 - **`workdesk/omitted_sources.md`**: Summaries flagged for omission
 
 **Note:** These are suggestions based on initial admin review, not final decisions. Apply editorial judgment and curation criteria when making final selections.

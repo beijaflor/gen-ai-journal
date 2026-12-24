@@ -64,7 +64,7 @@ The Supabase admin system adds a **human-in-the-loop curation layer** to the jou
 
 | Flag | Purpose | Export Behavior |
 |------|---------|-----------------|
-| **annex_flag** | Consider for annex journal (unique perspectives, niche value) | Exported to `curated_annex_journal_sources.md` |
+| **annex_flag** | Positive annex signal: an annex candidate if not chosen for main. Never affects main eligibility (see `criteria/annex_curation_criteria.md` Principle 5). | Exported to `curated_annex_journal_sources.md`; also treated as a main candidate in STEP_03b/STEP_04 |
 | **standout_flag** | Exceptional content marker | Adds ⭐ marker in exports |
 | **omit_flag** | Exclude from both journals (too specialized, low quality) | Exported to `omitted_sources.md` |
 | **upvote_flag** | Curator endorsement (critical insight, high value) | Adds 👍 marker in exports |
