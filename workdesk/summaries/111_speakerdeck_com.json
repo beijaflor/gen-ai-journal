@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:15:20.054924+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "コーディングを丸投げし続けるために",
+    "url": "https://speakerdeck.com/fujiwara3/findy-thanksgiving-2026",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AI（Claude Code）に開発の96%を委ねる中で、品質を維持し「丸投げ」し続けるために人間が構築すべきガードレールとフレームワークの重要性を説く。",
+    "summaryBody": "藤原俊一郎氏（@fujiwara）による、さくらのクラウド用エミュレータ「sakumock」の開発事例を通じたAIネイティブな開発プロセスの解説です。コミットの96%をClaude Codeが担当する状況下で、人間が注力すべきは実装そのものではなく、「AIが間違えたら即座に失敗する仕組み」を作ることであると強調しています。具体的には、OpenAPI specからのバリデータ自動生成、レスポンスの実行時スキーマ照合、未テストルートの検知、共通処理のライブラリ化（core切り出し）といったガードレールを数ヶ月かけて段階的に構築した経緯が紹介されています。「作りが悪くなっていないか」のみを人間が管理し、ツールではなくフレームワークを作るというAI時代のエンジニアの新しい役割を提示しています。",
+    "topics": [
+      "AI Coding",
+      "Claude Code",
+      "OpenAPI",
+      "Software Engineering",
+      "Test Automation"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

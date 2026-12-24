@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:17:06.042331+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "マルチエージェントハーネスを試してみた",
+    "url": "https://developers.gmo.jp/technology/88638/",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claude CodeやCodexといった複数のAIエージェント間で、指示ファイルやObsidianの記録を共有し、セッションを跨いでシームレスに作業を引き継ぐ「マルチエージェントハーネス」の構築事例。",
+    "summaryBody": "GMOグローバルサイン・ホールディングスのエンジニアが、複数のAIエージェント（Claude Code, Codex）を効率的に併用するための仕組み「マルチエージェントハーネス」を提案しています。開発や調査が複数のセッションに及ぶ際、都度前提を説明し直すコストを削減することを目的としています。\n\n主な構成要素は以下の通りです：\n1. **共通指示 (AGENTS.md):** 両エージェントが守るべき基本ルールや行動指針を統一。\n2. **スキル (SKILL.md):** 週次Todo整理や引き継ぎなどの定型作業をプロンプトから切り離して再利用。\n3. **Obsidian連携:** ローカルのMarkdownファイルを介して、人間とエージェントが「案件ノート」や「申し送り」を動的に読み書き。これにより文脈が永続化されます。\n4. **cmuxによる通信:** ターミナル管理ツールcmuxを用い、稼働中のセッションに別のセッションから依頼や通知を飛ばすメッセージング機構。\n\nこの仕組みの運用により、判断は人間が行い、実作業や記録の更新はAIが担うという役割分担が明確化され、開発・検証・執筆のあらゆるシーンで作業の継続性と並行性が向上したと報告されています。",
+    "topics": [
+      "AIエージェント",
+      "Claude Code",
+      "Codex",
+      "Obsidian",
+      "マルチエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 90
+    }
+  }
+}

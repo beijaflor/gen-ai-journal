@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:56:25.787847+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる",
+    "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "定理証明支援系Lean 4を用いてAI生成SQLが業務ルール（二重計上防止等）を遵守しているかを形式検証し、検証器の健全性を数学的に保証する手法のPoC報告。",
+    "summaryBody": "LLMによるSQL生成（NL2SQL）において、文法的に正しくても「売上の定義」などの業務ルールを逸脱してしまう問題に対し、定理証明支援系Lean 4を活用した形式検証のアプローチを提案しています。具体的には、SQL実行モデルと業務ルールの仕様をLeanで定義し、「検査器がOKを出せば必ず仕様を満たす」という健全性定理を証明しました。672件の生成SQLを用いたテストでは、業務ルール違反の見逃しおよび誤検知がともに0件という高い信頼性を示しました。AIに証明を書かせてLeanのカーネルで検証するサイクルにより、人間は短い仕様の定義とカーネルの正当性にのみ責任を持てば済む点が大きな利点です。一方で、自然言語の細かなニュアンス（質問意図）の合致については、セマンティックレイヤー等の別のアプローチとの併用が必要であると指摘しています。",
+    "topics": [
+      "Lean4",
+      "NL2SQL",
+      "形式検証",
+      "AIエージェント",
+      "SQL"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 93
+    }
+  }
+}

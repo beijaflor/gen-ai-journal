@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:54:55.101794+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Macで完結する音声評価：TTSで作った会議で文字起こし・話者分離を比べてみよう",
+    "url": "https://zenn.dev/mkj/articles/c67217c43a135a",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "MacBook Proのローカル環境でTTS合成音声を用いて、最新の文字起こし（ASR）と話者分離（Diarization）モデルの精度・パフォーマンスを多角的に比較検証したレポート。",
+    "summaryBody": "松尾研究所による、MacBook Pro（M4 Pro）上で完結する音声認識および話者分離モデルの評価手法と結果の詳報です。実データの正解ラベル確保の難しさを、VoxCPM2等のTTS（音声合成）を用いた疑似会議音声作成によって解決しています。検証ではCohere Transcribe 2、Whisper、Sortformerなどの主要なローカル動作モデルを比較。文字起こし単体のCERは3-4%と高精度な一方、話者分離を伴う精度（cpCER）が実運用上のボトルネックであることや、既知の参加人数をパラメータとして渡すことでエラー率が半減すること、Core MLやMLXを利用した軽量モデルがリソース消費と精度のバランスに優れていることなど、実践的な知見がまとめられています。",
+    "topics": [
+      "ASR",
+      "Speaker Diarization",
+      "Local LLM",
+      "MacBook Pro",
+      "TTS"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

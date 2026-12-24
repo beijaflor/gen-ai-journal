@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:11:56.934243+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Skills over MCP の話をさせてくれ",
+    "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "MCPサーバーがツール詳細を遅延読み込み可能にする「Skills over MCP」拡張について、コンテキスト節約の仕組みと実装時の注意点を解説する記事。",
+    "summaryBody": "Model Context Protocol (MCP) の新機能である「Skills over MCP (SEP-2640)」について詳説されています。従来のMCPツールは起動時にすべてのDescriptionとSchemaを読み込むためコンテキストを圧迫していましたが、Skills拡張により「ツールの使い方（本体）」を必要な時だけ読み込む遅延読み込みが可能になりました。これにより、Claude Codeなどのエージェントにおける文字数制限（4,096文字など）を回避し、トークン効率を大幅に向上させることができます。実装面では、クライアントの`capabilities`を確認し、Skills非対応のエージェントには従来の長いDescriptionを、対応済みには短いDescriptionとSkill URIを出し分ける設計が推奨されています。",
+    "topics": [
+      "MCP",
+      "Skills over MCP",
+      "SEP-2640",
+      "Claude Code",
+      "LLM Context Optimization"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 20,
+      "overall": 88
+    }
+  }
+}

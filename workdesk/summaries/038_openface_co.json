@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:33:18.860567+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "OpenFace: オープンソースAIモデルとデータセットのための分散型アーカイブ・プラットフォーム",
+    "url": "https://openface.co/",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "BitTorrent v2とWebSeedを活用し、Hugging FaceなどのオープンソースAIモデルやデータセットを分散保存して、削除や検閲から永続的に保護するプロジェクト。",
+    "summaryBody": "OpenFaceは、オープンソースAIの資産を永続的に保存することを目的とした、MITライセンスの分散型プラットフォームです。中央集権的なストレージを持たず、BitTorrent v2、HTTP WebSeeds、HF_ENDPOINTミラーを組み合わせることで、モデルやデータセットの保存と配布を実現しています。特に『Tier-0』と呼ばれる重要なモデルの保存を優先しており、シード数が少ない『絶滅危惧（Endangered）』状態のアーカイブを自動的に特定し、ボランティアノードが優先的にシードする仕組みを備えています。ユーザーは専用のCLIツールを用いてHugging Faceのキャッシュを直接プルしたり、LM StudioやOllamaなどの既存の重みファイルをディスク容量を消費せずに『クロスシード』して配布に貢献したりできます。AI資産のレジリエンス（回復力）を高め、プラットフォームによる削除やアクセス制限に対抗するための強力なインフラを提供します。",
+    "topics": [
+      "Open Source AI",
+      "Decentralized Storage",
+      "BitTorrent v2",
+      "Hugging Face",
+      "Data Archiving"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "OpenFace — The Permanent Archive for Open-Source AI"
+  }
+}

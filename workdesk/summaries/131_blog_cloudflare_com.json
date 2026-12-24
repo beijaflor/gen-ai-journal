@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:10:36.710519+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Cloudflare、脆弱性と攻撃チェーンを特定する新世代AIセキュリティ監査ツールをオープンソース公開",
+    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Cloudflareは、LLMを活用してソースコードを精査し、単体では見逃されがちな低リスクな脆弱性を組み合わせて悪用可能な攻撃チェーンを特定する強化版監査ツール「security-audit-skill」を公開しました。",
+    "summaryBody": "Cloudflareは、GitHubで8万スター以上を獲得した人気のセキュリティ監査AIスキルを大幅に刷新し、オープンソースとしてリリースしました。新バージョンは単一のAIエージェントではなく、複数の専門レビュアーとチェッカーをスクリプトで制御する「ハーネス」構造へと進化しています。\n\n**主な特徴と機能:**\n- **コンテキストの深掘り:** コードを小単位に分割し、バグクラスごとに最適化された複数のAIレビュアーが並列で精査します。\n- **攻撃チェーンの検出:** 個別には低深刻度とされる脆弱性（プリミティブ）をAIが自動的に連結し、実際に悪用可能な攻撃ルートとして報告します。\n- **モデル非依存と低コスト:** 独自の専用モデルを必要とせず、GPT-4oやClaude 3.5などの既存の frontier モデルで動作。1サービスあたり15〜100ドル程度のコストで詳細な監査が可能です。\n- **実証済みの性能:** 内部テストでは、バグバウンティ等で発見された既知の脆弱性の約70〜80%を特定することに成功しています。\n\n同社はこのツールを内部リポジトリのCI/CDプロセスに統合しており、AIによる開発加速に伴うリスク（古い前提条件の崩壊など）を最小化するために活用しています。",
+    "topics": [
+      "Cloudflare",
+      "AI Security",
+      "Open Source",
+      "Vulnerability Management",
+      "LLM Agents"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 30,
+      "overall": 94
+    },
+    "originalTitle": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed"
+  }
+}

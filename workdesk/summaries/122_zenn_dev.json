@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:12:45.203882+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "いま、あえて手でコードを書いてみる",
+    "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
+    "language": "ja",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "AIによるコード生成が主流となる中で、Go言語によるtimeoutコマンドの自作を通じて、システムプログラミングの深奥と手書きコードの達成感を再発見する試み。",
+    "summaryBody": "## 概要\nコーディングエージェントの普及により、コードの9割をAIが生成するようになった現状に対し、著者があえて「手書き」でGo言語による`timeout`コマンドの実装に挑戦した記録です。macOS環境における課題解決を題材に、システムプログラミングの基礎と、AIとの新たな距離感について考察しています。\n\n## 技術的な学びと知見\n実装の過程で、単一のプロセス終了だけでは不十分なケースへの対処法が詳説されています。\n- `Setpgid`を用いたプロセスグループの作成と管理。\n- プロセスグループID（PGID）を指定したシグナル送信による、子孫プロセスを含めた確実なクリーンアップ。\n- `syscall.Kill`を用いたプロセスの存在確認（シグナル0）などの低レイヤー制御。\n\n## AIとの共存方法\n完全にAIを排除するのではなく、仕様の壁打ち、テストコードの拡充、CI/CD構築といった「副次的な作業」をAIに任せることで、本質的なロジックの実装と理解に集中する開発スタイルを提案しています。手作業での実装がもたらす深い理解と達成感の価値を強調しています。",
+    "topics": [
+      "Go",
+      "システムプログラミング",
+      "AI開発",
+      "プロセス管理",
+      "Advent Calendar"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 85,
+      "annexPotential": 50,
+      "overall": 85
+    }
+  }
+}

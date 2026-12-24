@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:54:05.209984+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+    "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "RTX 3060環境におけるローカルLLMの1年間の進化を、精度・速度・容量の観点から詳細にベンチマーク測定した検証レポート。",
+    "summaryBody": "2021年発売のミドルレンジGPU（RTX 3060 12GB）と32GBのRAMを搭載したPCを用い、2025年12月から2026年12月までの1年間におけるローカルLLMの性能向上を定量的に評価した報告です。\n\n### 検証の主要な結果\n- **精度の飛躍的向上**: 日本語指示追従性能（neoAI-InstructBench）において、最高合格率が71.6%から93.1%へと大幅に上昇。特にReasoning（思考型）モデルの普及により、指示追従の精度が劇的に改善されました。\n- **エンジンの最適化**: llama.cppやStrata等の推論エンジンの更新により、16Kトークン入力時のTTFT（初回トークン生成時間）が3〜4割短縮。SSDストリーミング技術の活用により、物理RAM容量（32GB）を大きく上回る92GBのモデルも動作可能になっています。\n- **モデル効率の進化**: 2026年の軽量モデル（5〜7GB）は、1年前の巨大モデル（30GB級）と同等の精度を達成しており、パラメーター効率が著しく向上しています。\n\n結論として、ミドルレンジ環境でもクラウドモデル（GPT-5.2等）に迫る精度が実現可能となった一方、高精度モデルの推論にはPC資源の多くを占有するため、他作業との並行利用には課題が残る実態が浮き彫りになりました。",
+    "topics": [
+      "ローカルLLM",
+      "llama.cpp",
+      "RTX 3060",
+      "Qwen",
+      "ベンチマーク"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

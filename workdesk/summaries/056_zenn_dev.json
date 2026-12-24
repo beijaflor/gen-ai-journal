@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:29:03.513803+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+    "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+    "language": "ja",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "AI駆動開発において、非決定論的なLLMの上に自然言語の仕様やレビューを重ねる「非決定論の掛け算」が信頼性を低下させていると指摘し、決定論的な「Quality Gate」による機械的検証の重要性を説く論説。",
+    "summaryBody": "AI駆動開発の現場で「真面目に」取り組まれている仕様駆動開発（SDD）や多段エージェント、人間による全行レビューが、実は非決定論的な要素を直列に繋ぐことで全体の成功率を指数関数的に下げている（非決定論の掛け算）と論じています。著者は、自然言語による曖昧な指示や「AIによる自己申告の評価」を排除し、BDD、型、形式検証、構造化データなどの「決定論的なQuality Gate（合否判定機）」を出口に配置するワークフローへの転換を提唱しています。LLMのモデルが進化するほど、腐りやすい自然言語の指示書（Slop）よりも、機械的に検証可能なゲート資産こそが開発資産として価値を持つという洞察を提示し、具体的な検証ツール（meta-lang, rubicon等）も紹介しています。",
+    "topics": [
+      "AI駆動開発",
+      "LLM",
+      "ソフトウェア品質",
+      "Quality Gate",
+      "形式検証"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

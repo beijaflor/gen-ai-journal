@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:11:45.235740+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Cloudflareが意思決定モデル「Clef 2」を発表：精度と速度が大幅向上",
+    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Cloudflareは、推論・分類精度が向上し、最大32枚の画像入力と高速なレスポンスを実現した次世代の意思決定用マルチモーダルモデル「Clef 2」をリリースした。",
+    "summaryBody": "Cloudflareは、オープンウェイトの意思決定モデルの第2世代となる「Clef 2」をWorkers AIにて公開しました。Mixture-of-Experts (MoE) 方式のQwen4をバックボーンに採用し、分類、推論、ツール呼び出しの性能が旧モデルから大幅に向上しています。\n\n主な特徴は以下の通りです：\n- **パフォーマンス**: 典型的なリクエストで約100msの応答速度を実現。長い入力文ではClef比で最大2.7倍高速化されました。\n- **マルチモーダル拡張**: 1リクエストにつき最大32枚の画像を処理可能になり、複数の製品写真や文書ページを一度に分析できます。\n- **ベンチマーク**: MMLU-ProやMuSRなどの推論テストにおいて、Jev 1.14やGPT-6 Luna (Decisions) を上回るスコアを記録しています。\n- **利用環境**: Workers AIおよびREST APIから利用可能。料金は100万入力トークンあたり0.24ドルと低価格に抑えられており、Apache 2.0ライセンスでHugging Faceでも公開されています。",
+    "topics": [
+      "Cloudflare",
+      "Clef 2",
+      "Workers AI",
+      "Decision Models",
+      "Multimodal AI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "Introducing Clef 2: our most accurate decision model, now on Workers AI · Changelog"
+  }
+}

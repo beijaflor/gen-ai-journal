@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:03:18.091961+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Jeveration: 1回の推論で高品質な画像を生成するSystem Oneモデル",
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "凍結されたVLMを活用し、わずか78msという驚異的な速度でテキストからの画像生成やマルチタスク画像解析を1回の順伝播で実行する新手法「Jeveration」が登場。",
+    "summaryBody": "Jeverationは、従来の自己回帰型や拡散型モデルのような逐次的なサンプリングを必要とせず、単一の順伝播（System One的思考）で高品質な画像生成を行う新しいフレームワークです。凍結されたQwen3.5-4Bをバックボーンとし、LoRAアダプターを通じて128個の画像トークンを並列に予測します。並列生成時に発生する一貫性の欠如という課題を解決するため、共有されたランダム状態を用いた条件付けと、2段階の学習フェーズ（画像分布の学習と、その分布に基づく決定の学習）を導入しています。H200上での推論速度は512px画像で78msと、Janus-Pro-7Bと比較して122倍の高速化を達成しました。さらに、テキストからの画像生成（T2I）だけでなく、画像変換（I2I）やセグメンテーション・深度推定といった密度予測タスクも単一のチェックポイントで統合的に処理できる点が大きな特徴です。",
+    "topics": [
+      "Text-to-Image",
+      "Vision-Language Model",
+      "Fast Inference",
+      "Multitask Learning",
+      "System One"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 94
+    },
+    "originalTitle": "Jeveration: System One Models Now Generate"
+  }
+}

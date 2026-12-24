@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:25:51.352233+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "スキルブリッジ、AlibabaのAI「Qwen」の日本語を改善。中国語混入問題を解決",
+    "url": "https://ai.watch.impress.co.jp/docs/news/2162953.html",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "スキルブリッジは、Alibabaの最新AIモデル「Qwen」における中国語混入問題を、出力層のピンポイント学習とガード機能によって解決した改良版を公開した。",
+    "summaryBody": "スキルブリッジは、AlibabaのオープンソースAI「Qwen4-35B-A3B」をベースに、日本語の回答精度を向上させた2つの改良モデルをApache-2.0ライセンスで公開した。従来のモデルでは回答中に中国語（簡体字）や不自然な英単語が混入する課題があったが、同社はモデル内部を分析し、知識を司る前半34層は維持したまま、言葉を選択する後半6層のみを学習し直す手法を開発。その結果、中国語の混入率を従来の46.0%から最小0.7%まで劇的に低減させた。追加設定なしで使える「ja-clean」と、出力時のチェック機能を備えた「ja-clean-guarded」が提供されており、日本語ベンチマークスコアも向上している。Hugging FaceおよびGitHubで学習・評価用のコード一式とともに公開されており、商用利用も可能。",
+    "topics": [
+      "Qwen",
+      "LLM",
+      "スキルブリッジ",
+      "日本語特化モデル",
+      "オープンソース"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 88
+    }
+  }
+}

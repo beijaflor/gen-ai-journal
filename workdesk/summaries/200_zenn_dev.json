@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:54:31.424316+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "トレンド判定ルールを、LLMで自動改善する仕組み",
+    "url": "https://zenn.dev/y8dectir/articles/c329ecdd3389d6",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LLMを用いてトレードのトレンド判定ルールの評価・コード修正・検証を自動で行う「ループエンジニアリング」の実装事例と設計の勘所を解説した記事。",
+    "summaryBody": "ゴールド先物取引のトレンド判定API（TrendAPI）において、LLMを活用して判定ルール（コード）を継続的に自動改善する「ループエンジニアリング」の仕組みを紹介しています。OpenAIやAnthropicが提唱するエージェント改善のトレンドを汲み、不一致事例の特定から、回帰テスト、本番採用の判断までを人の介入なしに自動化するプロセスを詳述。具体的には、判定用AI「Jev」と改善案作成用AI「Neon」を使い分け、評価基準を固定した上で、Obsidianに残した過去の実験データも検索・参照して改善案の精度を高めています。実際に1週間で7回の自動更新を行い、一致率を5%向上させ、不要な判定見送りを半減させた成果についても触れており、AIエージェント開発における実践的な評価・改善の設計指針を示しています。",
+    "topics": [
+      "AIエージェント",
+      "LLM",
+      "ループエンジニアリング",
+      "金融・トレード",
+      "自動化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 25,
+      "overall": 95
+    }
+  }
+}

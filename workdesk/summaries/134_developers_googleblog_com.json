@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:09:44.041071+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "MedGemma 2によりエッジデバイスでのヘルスケアAI活用を実現",
+    "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Googleは医療特化型モデルMedGemma 2のエッジデバイス最適化を発表し、スマホやPC上で完全オフライン動作する高度なヘルスケアAI開発を可能にしました。",
+    "summaryBody": "Googleは、医療向けAIモデル「MedGemma 2」をエッジデバイスで実行可能にする「MedGemma 2 E4B」および「Google AI Edge」の対応を発表しました。LiteRT-LMを用いた4/8ビット混合精度量子化（PTQ）により、モデルは4〜5GBのRAMフットプリントで動作し、8GB以上のGPUを持つPCや12GB以上のRAMを搭載したモバイル端末（Pixel 11やGalaxy S26等）で実行可能です。\n\n主な特徴は以下の通りです：\n- **完全オフラインRAGの実現**: ローカルの医療文書をオンデバイスでインデックス化し、根拠（引用元）を伴う回答生成をオフラインで提供します。\n- **マルチプラットフォーム展開**: 単一の`.litertlm`形式により、Android、iOS、デスクトップ（Python/C++）、Web（WASM）への展開を容易にします。\n- **開発者向けリソース**: ファインチューニングから量子化、デプロイまでをカバーする4つのColabノートブックを公開。SCIN皮膚科データセットを用いた例などが含まれます。\n\nこれにより、通信環境が制限された地域や、高度なプライバシーが求められる医療現場でのAI活用が期待されます。なお、本モデルは開発の出発点であり、診断等の直接的な臨床利用にはさらなる検証が必要であるとされています。",
+    "topics": [
+      "MedGemma 2",
+      "エッジAI",
+      "ヘルスケアAI",
+      "LiteRT-LM",
+      "オンデバイスAI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 94
+    },
+    "originalTitle": "Bringing Health AI to the Edge with MedGemma 2"
+  }
+}

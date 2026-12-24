@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T08:28:17.238555+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントの図解ガイド：構築手法と信頼性の評価",
+    "url": "https://www.oreilly.com/radar/beyond-the-book-an-illustrated-guide-to-ai-agents/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "LLMを核に、推論・記憶・ツール利用・計画・反省の5要素を組み合わせ、自律的な問題解決を実現するAIエージェントの構造と評価法を包括的に解説しています。",
+    "summaryBody": "O'Reillyから出版された『An Illustrated Guide to AI Agents』の著者らが、AIエージェントの基礎から応用までを解説しています。AIエージェントは、単なるテキスト生成を超え、環境を認識し自律的に目標を追求するエンティティとして定義されます。本書の要点は以下の通りです。\n\n### エージェントの「脳」と拡張\n中核となるのは推論能力の高いLLM（OpenAI o1やDeepSeek-R1等）です。これに「記憶（文脈保持）」、「ツール（外部操作）」、「計画（タスク分解）」、「反省（自己修正）」の4つのモジュールを統合することで、静的なモデルを動的な「拡張LLM」へと進化させます。\n\n### 自律性とシステム設計\nエージェントの自律性はスペクトラム（連続体）であり、完全に自律的なシステムから、人間が承認を行う「Human-in-the-loop」まで、用途に応じたガードレールの設計が重要です。また、評価においては最終結果（Outcome）だけでなく、思考プロセスやツール活用の妥当性（Trajectory）の両面を検証する必要があります。\n\n### 特化型とマルチエージェント\n個別のタスクに特化した「コーディング・エージェント」や、画像・音声を扱う「マルチモーダル・エージェント」、さらに複数の専門エージェントを監督役が統括する「マルチエージェント・コラボレーション」など、複雑な実社会の課題を解決するための発展的なアーキテクチャについても詳述されています。",
+    "topics": [
+      "AIエージェント",
+      "LLM",
+      "エージェント・アーキテクチャ",
+      "自律システム",
+      "AI安全性"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "Beyond the Book: An Illustrated Guide to AI Agents – O’Reilly"
+  }
+}

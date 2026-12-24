@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:58:08.967427+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "シャドウバースのAIを作って大会に参加して学んだこと",
+    "url": "https://qiita.com/hiromichinomata/items/537171cfc38c67fc0653",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "自作のシャドウバースWBシミュレータとAI（探索、LightGBM、NN）を用い、テンポ重視のプレイングやゲーム理論に基づくデッキ選択など、実戦に即した知見を導き出した検証記録。",
+    "summaryBody": "シャドウバース: Worlds Beyondのオフライン再現エンジンを独自に構築し、機械学習を用いてプレーイングのセオリーを研究した過程が記されている。Kaggleのポケカコンペでの経験を元に、数層程度の軽量なTransformerモデルやLightGBM、リーサル探索を組み合わせたハイブリッドAIを開発。自己対戦の結果から、「コンボの最大値を待たず序盤から盤面を形成する」といった、人間の直感とは異なるが勝率に直結するテンポ重視のセオリーを多数発見した。また、プロのデッキの完成度の高さや、頻繁なカードプール更新（ローテーション）がAI開発の経済的合理性を阻むといった、TCG特有の構造的課題についても深い考察がなされている。",
+    "topics": [
+      "Shadowverse",
+      "機械学習",
+      "ゲームAI",
+      "強化学習",
+      "Kaggle"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 25,
+      "overall": 92
+    }
+  }
+}

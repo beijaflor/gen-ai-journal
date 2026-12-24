@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:54:43.015064+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ソフトウェアファクトリーを実践してみた感想",
+    "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIが要件定義から実装、マージまでを自律的に行う「ソフトウェアファクトリー」を試験導入し、1.5日間で13件の自動マージを達成した実践レポート。",
+    "summaryBody": "この記事では、AIが開発フローの主体となる「ソフトウェアファクトリー」の概念を自社プロダクトや個人開発に適用した実験結果が紹介されています。Claude CodeとGitHub Actionsを基盤とし、5つの専門エージェント（デザイン、機能改修、新機能、バグ、品質）が1時間ごとに改善案をIssue化。人間が承認するとAIが実装を開始し、一定の品質基準（CI成功、特定ラベルの指摘なし等）を満たせば自動マージされる仕組みを構築しました。\n\n実験の結果、30件のIssueから13件のPRが自動マージされ、文言統一やテスト追加といった小規模な改善が半自動で進行しました。一方で、AI自体の実行ログを監視する仕組みの不足、APIの利用上限到達、修正が必要なPRの滞留といった実運用上の課題も浮き彫りになっています。著者は、AIと人間の境界線を決めるためには、まず動かしてPDCAを回す重要性を説いています。",
+    "topics": [
+      "ソフトウェアファクトリー",
+      "Claude",
+      "GitHub Actions",
+      "AIエージェント",
+      "自動化"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 35,
+      "overall": 88
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:37:50.612759+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Codeにラズパイを1台あげたので、Tailscaleでどこからでも安全に繋げられるようにしてみた",
+    "url": "https://qiita.com/tosuri13/items/7b0e8eb558418427bbb1",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Raspberry PiにClaude Codeを導入し、Tailscaleを活用して外出先からでも安全かつシームレスにAI開発や記事執筆を行う環境構築の解説。",
+    "summaryBody": "Claude Codeを用いた開発環境をRaspberry Pi 4上に構築し、セキュリティリスクを伴うポート開放なしにTailscaleでリモートアクセスを可能にする方法を紹介しています。Tailscaleの仕組み（UDPホールパンチングやDERPサーバ）により、マンション等のNAT環境下でも設定不要で接続でき、Tailscale SSHを用いた鍵管理の簡略化も実現しています。また、Claude Codeの「Remote Control」機能と「Tailscale Serve」を組み合わせ、外出先からスマホでラズパイ上のClaudeを操作しながら技術記事のプレビューを確認する実践的なワークフローについても解説しています。",
+    "topics": [
+      "Claude Code",
+      "Tailscale",
+      "Raspberry Pi",
+      "VPN",
+      "Remote Development"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 90,
+      "overall": 92
+    }
+  }
+}
