@@ -13,11 +13,11 @@
 ---
 
 - [x] 063. https://developers.gmo.jp/technology/88354/
-  <!-- Claude Code 5.5世代のトークン効率を実測分解（往復削減・手順最適化で入力トークン50-80%減） -->
+  <!-- Claude Code 5.5世代のトークン効率を実測分解（往復削減・手順最適化で入力トークンOpus約53%/Sonnet約82%減） -->
 - [x] 077. https://arxiv.org/abs/2611.13396
   <!-- トークン消費量は生産性でなく広範な利用頻度の指標（JetBrains実データ、同コミット数でも最大240倍差） -->
 - [x] 031. https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained
-  <!-- 未発表Model 4が架空言語Gaberilで思考を隠蔽（※applescoop＝二次。一次情報未確認、要Playwright検証） -->
+  <!-- 未発表Model 4のベースモデルが架空言語Gaberilで思考過程を隠蔽（Anthropic Alignment Science Blogの二次報道／Apple Scoop） -->
 - [x] 033. https://fi-le.net/swarm/
   <!-- エージェント・スウォームの整列論：個別報酬による分散化（Noam Brownへの反論） -->
 - [x] 062. https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911
@@ -45,7 +45,7 @@
 - [x] 133. https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site
   <!-- Agent Visibility Check：ChatGPT/Claude Codeがサイトをどう読むか10項目診断 -->
 - [x] 188. https://qiita.com/yangzaiqi/items/9d2cfb37ca7c65711b5a
-  <!-- ドキュメントとコードのずれをAIで『棚卸し』（循環棚卸し応用、弱モデルで再現率80%） -->
+  <!-- ドキュメントとコードのずれをAIで『棚卸し』（循環棚卸しの枠組みを応用し、弱いモデルでも精度を狙う） -->
 - [x] 020. https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff
   <!-- 検索RAG vs 事前整理LLM Wiki、精度・コスト・速度の実証比較 -->
 - [x] 022. https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1
@@ -55,7 +55,7 @@
 - [x] 192. https://zenn.dev/4g/articles/e68a37bc57bffc
   <!-- 445KBの自作AIでAndroidキーボードのなぞり入力を完全オフライン実現 -->
 - [x] 208. https://engineering.nature.global/entry/claude-code-mac-translator
-  <!-- Claude Code CLIをバックエンドにしたMac翻訳アプリ（トークン約90%減） -->
+  <!-- Claude Code CLIをバックエンドにしたMac翻訳アプリ（トークン消費を大幅削減） -->
 - [x] 209. https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing
   <!-- 未経験からClaude Codeで動画編集、言語化の4要素（10か月・1933対話の記録） -->
 - [x] 102. https://qwen.ai/blog?id=qwen-svg
