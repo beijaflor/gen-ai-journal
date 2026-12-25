@@ -45,7 +45,7 @@
 - [x] 133. https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site
   <!-- Agent Visibility Check：ChatGPT/Claude Codeがサイトをどう読むか10項目診断 -->
 - [x] 188. https://qiita.com/yangzaiqi/items/9d2cfb37ca7c65711b5a
-  <!-- ドキュメントとコードのずれをAIで『棚卸し』（循環棚卸しの枠組みを応用し、弱いモデルでも精度を狙う） -->
+  <!-- ドキュメントとコードのずれをAIで『棚卸し』（循環棚卸しを応用、再現率は強モデルで27→80%・弱い12Bでも50%） -->
 - [x] 020. https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff
   <!-- 検索RAG vs 事前整理LLM Wiki、精度・コスト・速度の実証比較 -->
 - [x] 022. https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1
@@ -55,7 +55,7 @@
 - [x] 192. https://zenn.dev/4g/articles/e68a37bc57bffc
   <!-- 445KBの自作AIでAndroidキーボードのなぞり入力を完全オフライン実現 -->
 - [x] 208. https://engineering.nature.global/entry/claude-code-mac-translator
-  <!-- Claude Code CLIをバックエンドにしたMac翻訳アプリ（トークン消費を大幅削減） -->
+  <!-- Claude Code CLIをバックエンドにしたMac翻訳アプリ（フラグ最適化でトークン約90%減） -->
 - [x] 209. https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing
   <!-- 未経験からClaude Codeで動画編集、言語化の4要素（10か月・1933対話の記録） -->
 - [x] 102. https://qwen.ai/blog?id=qwen-svg
