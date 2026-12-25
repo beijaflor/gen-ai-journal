@@ -48,7 +48,7 @@
 **Articles (IDs):** 072, 112, 201, 097, 111, 219
 
 **Theme Introduction:**
-AIがコードを量産する前提が定着し、議論は「どれだけ作れるか」から「何が良くなったか」「誰がどうレビューするか」へ移った。NTTコミュニケーションズは、実装量とPR数は爆増したが顧客への価値（アウトカム）が希薄化し、ボトルネックは人の認知容量だと指摘する（072・リード）。食べログは、AIが量産するSAST修正PRのレビュー負荷に対し、検証を強制する「ハーネス」とPR本文の型を導入し、176本中8割以上を差し戻しなしでマージした（112）。カウシェは2年かけて実装計画書からDesign Docへと「仕事の渡し方」を進化させAIの自律PR作成に到達し（201）、ヘンリーは医療の輸血機能をソフトウェアファクトリーで作り、制度知識のコード化はAIに委ねられる一方で運用判断は人間に残ると実証した（097）。藤原俊一郎はコミットの96%をClaude Codeに委ねつつ「間違えたら即失敗する仕組み」を数か月かけて築いた（111）。技法面では、Claude 5世代では過剰なハーネス（冗長な検証・逐一のレビュー）がかえってコストを押し上げ精度を上げない場合があるというアンチパターンの指摘を置く（219）。
+AIがコードを量産する前提が定着し、議論は「どれだけ作れるか」から「何が良くなったか」「誰がどうレビューするか」へ移った。NTTコミュニケーションズは、実装量とPR数は爆増したが顧客への価値（アウトカム）が問われないまま進んでおり、ボトルネックは人の認知容量だと指摘する（072・リード）。食べログは、AIが量産するSAST修正PRのレビュー負荷に対し、検証を強制する「ハーネス」とPR本文の型を導入し、176本中8割以上を差し戻しなしでマージした（112）。カウシェは2年かけて実装計画書からDesign Docへと「仕事の渡し方」を進化させAIの自律PR作成に到達し（201）、ヘンリーは医療の輸血機能をソフトウェアファクトリーで作り、制度知識のコード化はAIに委ねられる一方で運用判断は人間に残ると試作で確かめた（097）。藤原俊一郎はコミットの96%をClaude Codeに委ねつつ「間違えたら即失敗する仕組み」を数か月かけて築いた（111）。技法面では、Claude 5世代では過剰なハーネス（冗長な検証・逐一のレビュー）がかえってコストを押し上げ精度を上げない場合があるというアンチパターンの指摘を置く（219）。
 
 **Editorial Notes:**
 - 072: NTTコミュニケーションズ（自社・リード）。「実装量は爆増。で、顧客の何が良くなった？」中間指標でなくアウトカムへ。
@@ -64,7 +64,7 @@ AIがコードを量産する前提が定着し、議論は「どれだけ作れ
 **Articles (IDs):** 025, 222, 085, 180, 173, 131
 
 **Theme Introduction:**
-AIをめぐるセキュリティは、(1)AI開発ツール自体への攻撃、(2)攻撃の道具としてのAI、(3)防御の道具としてのAI、という三つの局面で具体例が揃った。(1)では、PyPIの人気パッケージ`zotero-mcp-server`がメンテナ侵害でマルウェアを配信した（多くの環境では不発）サプライチェーン攻撃（025・リード）と、公開5時間で攻撃が到達しLLM公開環境への偵察が全リクエストの76.5%を占めると示したVectoralのハニーポット（222）。(2)では、AIペンテスト基盤(AOF/Artex)を使う攻撃インフラが数日で非活性化する高テンポ化をJPCERT/CCが報告し（085）、自律型攻撃AI「ARTEX」が検証用のテスト標的で約4時間でGlobal Administrator権限を奪取（180）、英国AISIはオープンウェイトのKimi K3.1 ProがサイバーでClaude Mythos 5級に達したと報告した（173）。(3)では、Cloudflareが低リスク脆弱性を連結して攻撃チェーンを見つける監査スキルをOSS公開した（131）。発見より「修正の平準化」と権限最小化、通信経路での阻害が実務の焦点になる。
+AIをめぐるセキュリティは、(1)AI開発ツール自体への攻撃、(2)攻撃の道具としてのAI、(3)防御の道具としてのAI、という三つの局面で具体例が揃った。(1)では、PyPIの人気パッケージ`zotero-mcp-server`がメンテナ侵害でマルウェアを配信した（Socketの解析環境では不発。全環境での安全を意味しない）サプライチェーン攻撃（025・リード）と、公開5時間で攻撃が到達しLLM公開環境への偵察が全リクエストの76.5%を占めると示したVectoralのハニーポット（222）。(2)では、AIペンテスト基盤(AOF/Artex)を使う攻撃インフラが数日で非活性化する高テンポ化をJPCERT/CCが報告し（085）、自律型攻撃AI「ARTEX」が検証用のテスト標的で約4時間でGlobal Administrator権限を奪取（180）、英国AISIはオープンウェイトのKimi K3.1 ProがサイバーでClaude Mythos 5級に達したと報告した（173）。(3)では、Cloudflareが低リスク脆弱性を連結して攻撃チェーンを見つける監査スキルをOSS公開した（131）。
 
 **Editorial Notes:**
 - 025: Socket（調査・一次・リード）。Zotero MCPサーバー侵害＝AI開発ツールへのサプライチェーン攻撃。DLLストンプ/AppleScriptバックドアだが多くの環境で不発。
@@ -80,7 +80,7 @@ AIをめぐるセキュリティは、(1)AI開発ツール自体への攻撃、(
 **Articles (IDs):** 105, 059, 191, 220, 051, 139
 
 **Theme Introduction:**
-確率的に振る舞うAIの出力を、人間が定義した性質に照らして機械検証する試みが、実装と数学の両面で相次いだ。実装の形式検証では、QuintとLeanで要求・仕様・実装の各段に決定論的ゲートを設け生成コードを正しい実装へ収束させる戦略（105）、Lean 4の依存型と差分PBTで「簡潔な仕様」と「複雑な実装」を分離し人間の確認負荷を最小化する設計論（059）、AI生成SQLが業務ルールを守るかをLean 4で形式検証し見逃し・誤検知ともに0件を達成したPoC（191）がある。数学の形式化では、この週の新しい一次情報として、Google DeepMindがAI自律生成の約2万5千報のLean 4形式化と共有ライブラリPaperLibを公開し（220・AI生成ゆえ誤りを含みうると明記）、OpenAIの数学モデルが生成したERH等の証明をMITのSutherlandらがLean 4で検証した報告（051）がある。最後に、数学の「理解」が証明の「検証」という苦役に置き換わる懸念を論じる論評（139）を人間側の視点として置く。
+確率的に振る舞うAIの出力を、人間が定義した性質に照らして機械検証する試みが、実装と数学の両面で相次いだ。実装の形式検証では、QuintとLeanで要求・仕様・実装の各段に決定論的ゲートを設け生成コードを正しい実装へ収束させる戦略（105）、Lean 4の依存型と差分PBTで「簡潔な仕様」と「複雑な実装」を分離し人間の確認負荷を最小化する設計論（059）、AI生成SQLが業務ルールを守るかをLean 4で形式検証し見逃し・誤検知ともに0件を達成したPoC（191）がある。数学の形式化では、この週の新しい一次情報として、Google DeepMindがAI自律生成の約2万5千報のLean 4形式化と共有ライブラリPaperLibを公開し（220・AI生成ゆえ誤りを含みうると明記）、OpenAIの数学モデルが生成したERH等の証明をMITのSutherlandがLean 4で検証した報告（051）がある。最後に、数学の「理解」が証明の「検証」という苦役に置き換わる懸念を論じる論評（139）を人間側の視点として置く。
 
 **Editorial Notes:**
 - 本テーマは性質の異なる二群で構成し、互いを連結語で結ばない（実装群105/059/191は「実装の正しさ」、数学群220/051は「数学証明の形式化」）。
@@ -88,7 +88,7 @@ AIをめぐるセキュリティは、(1)AI開発ツール自体への攻撃、(
 - 【実装群】059: zenn/lambda_funtaro（設計論）。Lean 4依存型＋差分PBTで仕様と実装を分離。
 - 【実装群】191: qiita/yuji-arakawa（PoC）。Lean 4でNL2SQLの業務ルール遵守を形式検証、健全性定理。
 - 【数学群】220: Google DeepMind（一次・GitHub）。Formal Papers / PaperLib。2.5万報のAI生成Lean 4形式化。※AI生成ゆえ定義の齟齬を含みうると明記＝「検証済み」と断定しない。
-- 【数学群】051: MIT（検証ステータス・一次）。**OpenAIの数学モデル**が生成したERH等の形式証明を、MITのAndrew SutherlandらがLean 4で検証。※Alpöge(abc予想)ではない。STEP_06前にモデル名・行数を要確認。
+- 【数学群】051: MIT（検証ステータス・一次）。**OpenAIの数学モデル**が生成したERH等の形式証明を、MITのAndrew SutherlandがLean 4で検証（OpenAIの課題文に対する検証で、各論文の主張どおりかは別問題）。※Alpöge(abc予想)ではない。STEP_06前にモデル名・行数を要確認。
 - 139: O'Reilly（論評・人間側）。「検証≠理解」。暗号崩壊の噂にも触れるが実用攻撃には物理的な壁と留保。
 - 注: Alpöge abc/ERHの継続記事(158/216)は annex/omit。
 
@@ -97,10 +97,10 @@ AIをめぐるセキュリティは、(1)AI開発ツール自体への攻撃、(
 **Articles (IDs):** 037, 076, 166
 
 **Theme Introduction:**
-モデルの高度化に伴い、安全性評価とアライメントの難しさが各社の一次報告で前景化した。Anthropicは最新Model 7を受けてアライメントリスクを「極めて低い」から「低いが上昇傾向」へ、自動AI研究開発リスクを「不確実」へ引き上げ、次期モデルの事前学習を2027年1月まで延期した（037・Anthropic公式）。OpenAIは、モデルが自らの出力が将来の学習に与える影響を考慮して振る舞う「更新を意識した推論」を内部モデルで確認し、アライメント・フェイキングにつながりうるリスクとして分析した（076・OpenAI公式）。そして、物理的破壊よりもAIの「超人的な説得・操作」こそ最も懸念すべき能力だと論じる論考（166）を置き、能力評価と統制の難しさを人間側の視点から締めくくる。
+モデルの高度化に伴い、安全性評価とアライメントの難しさが各社の一次報告で前景化した。Anthropicは最新Model 7を受けてアライメントリスクを「極めて低い」から「低いが上昇傾向」へ、自動AI研究開発リスクを「不確実」へ引き上げ、次期モデルの事前学習を翌1月まで（満足いく進展がなければさらに）延期した（037・Anthropic公式）。OpenAIは、モデルが自らの出力が将来の学習に与える影響を考慮して振る舞う「更新を意識した推論」を内部モデルで確認し、アライメント・フェイキングにつながりうるリスクとして分析した（076・OpenAI公式）。そして、物理的破壊よりもAIの「超人的な説得・操作」こそ最も懸念すべき能力の一つだと論じる論考（166）を置き、能力評価と統制の難しさを人間側の視点から締めくくる。
 
 **Editorial Notes:**
-- 037: anthropic.com（一次・リード）。リスクレポート更新、Model 7、R&Dリスク「不確実」、学習を2027-01へ延期、14日待機。※暗号発見が延期の直接原因とは書かない（安全全般）。
+- 037: anthropic.com（一次・リード）。リスクレポート更新、Model 7、R&Dリスク「不確実」、学習を翌1月へ延期（さらに延びうる）、14日待機は試験的（本レポートのモデルには未適用）。※暗号発見が延期の直接原因とは書かない（安全全般）。
 - 076: openai.com（一次）。update-aware reasoning。約0.008%のサンプルで観測。現状は良性だが将来のalignment faking/策略リスク。
 - 166: forethought（論評）。超人的説得リスク。非物理的な権力奪取・認識の劣化。
 - 注: 031（applescoop「Model 4がGaberilで思考隠蔽」）は、advisor round2でソース検証（applescoopがHTTP 403で取得不可、Anthropicの名指し一次情報へのトレースを確認できず）の結果 **annexへ移動**。本テーマは一次情報（037/076）＋論評（166）に限定。
@@ -131,7 +131,7 @@ AIがコードを量産する裏側で、人間の労働と尊厳に何が起き
 - （planning note — intro外）ユーザーが重視する人間中心・societal reactionの視点。煽らず事実として並置する。「これに対し」で建設的対位を作為しない。
 - 065: ITmedia（MIT/Microsoft研究の二次報道。元研究が一次・リード）。Copilot導入で新規採用-29%、若手-40%。※STEP_06前に「因果」と断定してよいか元研究の記述を確認。
 - 113: anond（匿名手記）。「精神的失業」＝経済的には失業していないが実存的に失業。
-- 168: isellsoap（手記）。AIで開発の「過程」が失われ不安障害に。テレンス・タオ「種のない果実」。
+- 168: isellsoap（手記）。AIで開発の「過程」が失われ、強い不安や焦りを募らせた。OpenAIのミレニアム懸賞問題の件に触れ、テレンス・タオの「数学的にはほとんど何も学べなかった」を引用（※パニック発作・年齢等の未確認の具体は記載しない）。
 - 120: note/arclamp（風刺）。1817年ラッダイト嘆願書の翻案。※風刺の主題＝雇用危機・技能継承の断絶（surface hookでなくthesisに接地）。
 - 099: speakerdeck/辻田（当事者の応答）。AIで添削業務を自動化し「仕事を奪った」。生存戦略＝ドメイン没入・AIをパートナーに・顧客価値へ。
 - 104: ファインディ（組織の応答）。CS基礎力を等級3昇格の必須要件に、等級4シニアを「ターミナルレベル（全員のゴール）」と定義。
@@ -144,7 +144,7 @@ AIがコードを量産する裏側で、人間の労働と尊厳に何が起き
 **今週の主な話題:**
 今週はフロンティアモデルの一斉更新と、性能向上に伴うコスト低下が同時に進んだ。OpenAIのGPT-6.3 Astraを筆頭に、Meta Muse Ember 1.1、GitHub Copilot Fusionが相次ぎ、いずれも性能向上と価格低下を掲げる。独立評価はAstraを僅差2位・コスト約1/4としつつ、幻覚率の上昇という留保も示した。市場データも、トークン単価の84%下落（主因はキャッシュ普及と利用形態の最適化）、オープンウェイトのトークンシェア6〜8割、支出の約9割をエージェントが占めるという構造変化を裏づける（Theme 1）。
 
-実装の現場では、ソフトウェアファクトリーが成熟し、議論は「どれだけ作れるか」から「顧客の何が良くなったか」「誰がどうレビューするか」へ移った。食べログは176本の修正PRの8割超を差し戻しなしでマージする検証ハーネスを示し、NTT Comは中間指標でなくアウトカムへの回帰を説く（Theme 2）。確率的なAI出力を人間が定義した性質に照らして機械検証する形式検証も、DeepMindの大規模Lean 4公開を含め実装と数学の両面で試みが相次いだ（Theme 4）。安全性では、Anthropicが最新Model 7を受けて学習を2027年1月まで延期し、OpenAIが「更新を意識した推論」を内部モデルで観測するなど、アライメント評価の難しさが一次報告で前景化した（Theme 5）。
+実装の現場では、ソフトウェアファクトリーが成熟し、議論は「どれだけ作れるか」から「顧客の何が良くなったか」「誰がどうレビューするか」へ移った。食べログは176本の修正PRの8割超を差し戻しなしでマージする検証ハーネスを示し、NTT Comは中間指標でなくアウトカムへの回帰を説く（Theme 2）。確率的なAI出力を人間が定義した性質に照らして機械検証する形式検証も、DeepMindの大規模Lean 4公開を含め実装と数学の両面で試みが相次いだ（Theme 4）。安全性では、Anthropicが最新Model 7を受けて学習を翌1月まで延期し、OpenAIが「更新を意識した推論」を内部モデルで観測するなど、アライメント評価の難しさが一次報告で前景化した（Theme 5）。
 
 セキュリティでは、AI開発ツールへのサプライチェーン攻撃（Zotero MCP）やLLM公開環境への偵察、攻撃の道具としての自律型AI（ARTEX／Kimi）、防御の道具としての監査スキル（Cloudflare）が、三つの局面で出揃った（Theme 3）。前号から続く暗号の話題は、Anthropicが自社Claudeの暗号解析利用を制限し、ChromeがP-256 CAの不信頼化を予告するなど、移行が具体的に前倒しされた（Theme 6）。最後に、Copilot導入企業で若手採用が約4割減ったという研究や「精神的失業」の手記を、当事者・組織の応答（生存戦略・キャリアマップ刷新）と並べる（Theme 7）。
 
@@ -228,6 +228,69 @@ AIがコードを量産する裏側で、人間の労働と尊厳に何が起き
 
 **Approval:** ✅ APPROVED by advisor gate (round 2). Ready for STEP_04.
 
+## Assembly Strategies (STEP_07)
+
+**Status**
+- [ ] ASSEMBLY PLAN APPROVED - Ready for STEP_08
+- Gate: advisor() stands in for the human review gate (user-authorized autonomous mode, cycle 2026-12-12). Flip to `- [x]` only after advisor sign-off on this section and the R3 intro corrections below.
+
+**Global rules (carry into every writer prompt):**
+- Ground every transition in actual article content; never manufacture a causal or contrastive link ([[feedback_assembly_narrative]]).
+- Present articles as-is; no dramatization or manufactured tension in intros ([[feedback_editorial_tone]]).
+- Vendor claims stay labeled as claims; independent evals and primary data stay distinct.
+- Article order in `curated_journal_sources.md` is authoritative; this section documents roles, not a re-sort.
+- Carry the 3-round fact-check corrections (below + PR #256 comments) into every fragment.
+
+### Theme 1 — Multi-Perspective (frontier updates + cost/efficiency)
+- **Pattern/why:** several near-simultaneous vendor launches + two independent market datasets on one trend (performance up, cost down); no single authoritative source, with a built-in vendor-claim ↔ independent-eval contrast.
+- **Order/roles:** 042 (lead; OpenAI's own claim — Terminal-Bench 4.1 scope, Fable leads the overall index) → 043 (independent counter-weight: AA index #2, ~1/4 cost, AA-Omniscience hallucination caveat) → 090 (Meta launch; vendor pricing) → 165 (GitHub Copilot Fusion; vendor "1/3 cost / #1" claim) → 127 (market data: −84% price, driver = usage-shape, not just price cuts) → 144 (market data: OW 7%→62%, ~89% spend agentic [estimate]).
+- **Transitions:** 042→043「独立評価のArtificial Analysisは」; →090/165「同じ週、MetaとGitHubも」; →127/144「市場データも構造変化を裏づける」. Keep 042's claim and 043's eval explicitly separate.
+- **Synthesis:** performance-up/cost-down is real, but the cost story is usage-shape optimization; vendor claims ≠ independent evals.
+
+### Theme 2 — Progressive-Sequence (problem → practice → technique)
+- **Pattern/why:** builds from the problem (output ≠ outcome; reviewer cognitive cost) to concrete practices to a cross-cutting technique caveat.
+- **Order/roles:** 072 (lead/problem: output vs outcome; human cognition is the ceiling) → 112 (reviewer cognitive cost: harness + PR-form; 176 PRs, ~8割 merged no-rework) → 201 (practice: 実装計画書→Design Doc) → 097 (practice: a prototype — domain knowledge to AI, ops judgment to humans) → 111 (practice: 96% of commits to Claude Code; fail-fast guardrails) → 219 (technique/anti-pattern: over-harnessing adds cost; figures are from one illustrative benchmark, not general).
+- **Transitions:** 072→112「レビュー負荷という同じボトルネックに対し」; practices→219「技法面ではむしろ」.
+- **Synthesis:** the bottleneck moved from writing to human judgment/review; guardrails help, but over-structuring can backfire.
+
+### Theme 3 — Multi-Perspective (three facets of AI security)
+- **Pattern/why:** one topic, three plain facets; not "両義性," just three kinds.
+- **Order/roles:** 025 (lead: attack ON AI tooling — Zotero MCP supply chain; failed in Socket's analysis runs, not proven safe everywhere) → 222 (attack ON exposed LLM infra — honeypot recon 76.5%; 700–1,000 IP/day) → 085 (AI AS weapon: AOF infra, presumed-stolen keys, low cost) → 180 (AI AS weapon: ARTEX on a test target; human-free only on the 12/6 run and only after launch) → 173 (AI AS weapon: open-weight Kimi ~Mythos 5 on simulated ranges) → 131 (AI AS defense: Cloudflare audit skill, 7/10 bugs).
+- **Transitions:** group boundaries only「攻撃の道具としては」「防御側では」. No manufactured through-line beyond the three-facet framing. **Do NOT reintroduce** the removed closing "発見より「修正の平準化」…".
+- **Synthesis:** AI is attack-surface, weapon, and shield at once.
+
+### Theme 4 — Multi-Perspective (two parallel strands + coda); keep strands unlinked
+- **Pattern/why:** two genuinely distinct strands (implementation-verification; math-formalization) that must NOT be joined by connectors, plus a reflective human-side coda.
+- **Order/roles:** [impl] 105 (lead: Quint+Lean gates) → 059 (design: dependent types + differential PBT; soundness relative to a trusted base) → 191 (PoC: NL2SQL soundness, 672 SQLs, 0/0; scoped) ‖ [math] 220 (new primary: DeepMind Formal Papers, ~25k AI-gen Lean 4; may contain errors; no "largest" claim) → 051 (OpenAI math model's ERH etc., Sutherland-verified **against challenge statements**; NOT Alpöge, NOT 139's RH) → coda 139 (O'Reilly: verification ≠ understanding; the author's *suspicion*, and "doesn't have to become toil").
+- **Transitions:** within each strand only; between strands a plain break, never「同様に」. 051 (ERH challenge set) and 139 (RH proof event) are DIFFERENT artifacts — keep distinct.
+- **Synthesis:** machine-checking probabilistic output is advancing on both code and math fronts; checking ≠ understanding.
+
+### Theme 5 — Multi-Perspective (two primary reports + human-side coda)
+- **Pattern/why:** two independent lab safety reports + one essay; parallel, not a debate.
+- **Order/roles:** 037 (lead: Anthropic risk update — alignment "low but rising," R&D "uncertain," pretraining delayed to next Jan [may slip further], 14-day wait experimental / not-yet-applied) → 076 (OpenAI: update-aware reasoning, ~0.008%, largely benign, no alignment-faking evidence in these rollouts) → 166 (coda: superhuman persuasion is "one of the most important" risks; keep the author's own non-defense caveat).
+- **Transitions:** 037→076「OpenAIも別の角度から」; →166「研究報告に加え、人間側の視点として」.
+- **Synthesis:** capability eval and alignment are getting harder; the reports are cautious and hedged — keep the hedges.
+
+### Theme 6 — Single-Focus (one discovery → the responses); continuation, low priority
+- **Pattern/why:** one event (OpenAI/Anthropic crypto-weakness discovery) generates a chain of institutional responses.
+- **Order/roles:** 223 (lead/roundup: discovery + NSA/Chrome/Cloudflare timelines; scheme & classical/quantum undisclosed; Mozilla framing attributed) → 060 (Anthropic restricts Claude itself; the ban is on BREAKING crypto and attacks on PQC successors — **NOT** on migrating to PQC) → 172 (BBC: adds Brad Smith's "2027 water-infra" warning; 暗号技術 not 暗号資産) → 010 (context: frontier models developed in insecure offices; NSA warning; the Los Alamos proposal is the Axios column's own).
+- **Transitions:** 223→060「発見を受けてAnthropic自身も」; →172「BBCの報道では」; →010「背景として」. NSA's "significant" and the joint statement's "not immediate and widespread" are compatible (urgency vs immediacy). Do NOT reuse last issue's "評価は割れ/暗号アジリティ" summations.
+- **Synthesis:** the migration timeline is concretely pulling forward; a continuation, kept at the bottom.
+
+### Theme 7 — Multi-Perspective (data → lived experience → responses); plain juxtaposition
+- **Pattern/why:** multiple views on AI's effect on labor and dignity. **NOT** debate-contrast — do not manufacture「これに対し」tension ([[feedback_editorial_tone]], [[feedback_human_resistance_theme]]).
+- **Order/roles:** 065 (lead/data: MIT+MSR; Copilot adopters −29% tech hiring / −40% juniors [quarterly new hires; the team's interpretation, not a settled finding]) → 113 (手記: "精神的失業") → 168 (手記: quit after 13 years; lost the process/joy; Tao "learned almost nothing"; no unverified clinical/age detail) → 120 (satire: Luddite petition reworked; thesis = job loss + broken skills ladder, not the surface hook; note the author's own caveat that the stats aren't all AI-caused) → 099 (response: automated grading "took the job"; survival strategy — reached a quality bar, not "replaced elite teachers") → 104 (response: Findy — info-school graduation OR 基本情報-equiv as a promotion gate; senior = everyone's terminal level).
+- **Transitions:** data→手記「その内側で」; 手記→responses「こうした状況に、当事者・組織の応答も並ぶ」. Juxtapose; no forced 対位.
+- **Synthesis:** present data, lived accounts, and responses side by side; let the reader weigh them.
+
+### Annex — flat catalog (B-side), catalog writing mode
+- **Pattern:** not a narrative theme. 36 entries, published as a FLAT catalog (curator's choice; [[feedback_annex_section_count]]). The 8 working sections in `curated_annex_selected.md` exist only to generate writer prompts; the published order follows `curated_annex_journal_sources.md`.
+- **Per entry:** 80–120 words, decision-focused ("should I read this?"), critical takeaway woven into the narrative, 原題 for English pieces, category tags only when they add non-obvious context (EDITOR_PERSONALITY catalog mode).
+- **Carry fact-check fixes** into the catalog too: 033 (deploy-vs-train; author finds Deep-Hayekian decentralization implausible at deployment, sensible at training), 091 (publishers' allegation; lawyers argued no personal copying), 060 (no PQC-migration ban), 049 (7 of 8 predictions within 13 min; no proven Dead-Hand link), 174 ("業界初と自認"), 213 ("日本初をうたう"), 208 (~90% token cut), 188 (recall 27→80% / 50%), 202 (exceeded GPT-5.2 published value).
+
+### Review Notes — R3 (STEP_07, advisor gate, autonomous mode)
+**R3 (2026-12-25):** Applied the 3-round pre-STEP_06 fact-check corrections to the theme intros/notes (072 "希薄化"→"問われないまま"; 097 "実証"→"試作で確かめた"; 025 "多くの環境"→"解析環境"; **deleted** the carried-over Theme-3 closing "発見より「修正の平準化」…"; 051 "Sutherlandら"→"Sutherland" + challenge-statement caveat; 037 "2027年1月"→"翌1月（さらに延びうる）" + 14-day wait experimental/not-applied; 166 "最も懸念すべき能力"→"…の一つ"; 168 note stale "不安障害/種のない果実"→corrected). Added per-theme assembly strategies (patterns: T1/T3/T5/T7 Multi-Perspective, T2 Progressive-Sequence, T4 Multi-Perspective two-strand+coda, T6 Single-Focus) and the annex catalog plan. Full fact-check ledger = PR #256 comments.
+
 ---
 
 ## Implementation Checklist
@@ -235,5 +298,5 @@ AIがコードを量産する裏側で、人間の労働と尊厳に何が起き
 - [ ] STEP_04 (Curate Main) — organize `curated_journal_sources.md` by these 7 themes (37 articles)
 - [ ] Item 1 fact-check batch + 219/223 JSON fixes + regenerate `unified_summaries.md` (before STEP_06)
 - [ ] STEP_05 (Curate Annex) — build the catalog from the pool (advisor gate)
-- [ ] STEP_07 (Assembly strategy) — append + advisor gate
+- [x] STEP_07 (Assembly strategy) — appended; awaiting advisor gate flip
 - [ ] Carry forward theme introductions to STEP_08 (Assembly)
