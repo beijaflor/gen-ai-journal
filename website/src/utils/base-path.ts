@@ -25,3 +25,12 @@ export function withBase(path: string): string {
 
   return `${cleanBase}${cleanPath}`;
 }
+
+/**
+ * Resolves an href found in journal markdown. Astro does not apply `base` to links
+ * inside content, so root-relative links (e.g. /journals/YYYY-MM-DD/NNN/) need it added.
+ * External, protocol-relative, anchor and relative links are returned unchanged.
+ */
+export function resolveContentHref(href: string): string {
+  return href.startsWith('/') && !href.startsWith('//') ? withBase(href) : href;
+}
