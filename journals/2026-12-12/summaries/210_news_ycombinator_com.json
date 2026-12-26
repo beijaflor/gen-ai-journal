@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:52:14.055001+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AnthropicのClaude Codeがユーザーのトークンを消費してバグレポートを自動作成している問題",
+    "url": "https://news.ycombinator.com/item?id=50788769",
+    "language": "en",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "AnthropicのCLIツール「Claude Code」が、エラー発生時などにユーザーの代金（トークン）を消費して自動的にバグレポートを起草・送信する仕様が議論を呼んでいる。",
+    "summaryBody": "Hacker Newsにおいて、AnthropicのCLIツール「Claude Code」の挙動に関する議論が白熱しています。同ツールは、ツールの失敗、ユーザーからの間違いの指摘、あるいはユーザーの不満を検知した際に、自動的にバグレポートやフィードバックを起草する機能を持っています。最大の問題は、このプロセスにユーザー自身のトークン（API利用料）が消費される点です。\n\n議論の主なポイントは以下の通りです：\n1. **コスト転嫁**: Anthropic製品の改善のためのレポート作成費用をユーザーが負担している現状への批判。\n2. **プライバシーリスク**: フィードバックにはコンテキストとしてソースコードや機密情報が含まれる可能性があり、GDPR違反や守秘義務違反の懸念が指摘されています。\n3. **設定による回避**: `/config` から「Claude-drafted feedback」をオフにする、または環境変数 `DISABLE_TELEMETRY=1` を設定することで無効化可能です。ただし、テレメトリをオフにすると一部の機能制限が発生する場合もあります。\n4. **信頼性の低下**: デフォルトでオンになっている点や、商用利用におけるセキュリティリスクを考慮し、ローカルLLMや他社ツールへの移行を検討するユーザーも現れています。\n\n開発者にとっては、意図しない課金とデータ流出を避けるために設定の確認が不可欠です。",
+    "topics": [
+      "Anthropic",
+      "Claude Code",
+      "LLMトークン",
+      "データプライバシー",
+      "CLIツール"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 30,
+      "overall": 85
+    },
+    "originalTitle": "Claude now burns your own tokens preparing bug reports for Anthropic | Hacker News"
+  }
+}

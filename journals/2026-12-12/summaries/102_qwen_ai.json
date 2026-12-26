@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:17:26.013994+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Qwen-SVG: コード表現による画像・言語・音声の統一的な生成",
+    "url": "https://qwen.ai/blog?id=qwen-svg",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Qwen-SVGは、画像・動画・言語・音声を、単一のSVGコード表現に統合して生成する、解釈性と制御性の高い新しいマルチモーダルAIモデルです。",
+    "summaryBody": "AlibabaのQwenチームが発表した「Qwen-SVG」は、マルチモーダル生成における革新的なアプローチを提案しています。従来のAIがピクセルや波形といった暗黙的な潜在空間の信号を生成するのに対し、本モデルはSVG（Scalable Vector Graphics）を中心とした「純粋なコード」を出力します。画像や動画はパス、グラデーション、アニメーションタグで構成され、言語は編集可能なテキストや書道のストロークデータとして表現されます。特筆すべきは音声の扱いで、周波数成分やエネルギー値をXML要素（&lt;cosine&gt;, &lt;band&gt;）として記述し、ブラウザ上のJavaScriptデコーダーで波形を動的合成します。これにより、単一のコードファイルでマルチメディア体験を完結させ、人間による直接編集や既存ツールによる精密な制御が可能になります。ブラックボックス的なサンプリングから、構造化された「記述」による生成への転換を目指す野心的な研究です。",
+    "topics": [
+      "Qwen-SVG",
+      "マルチモーダルAI",
+      "SVG生成",
+      "AI音声合成",
+      "コード表現学習"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+  }
+}

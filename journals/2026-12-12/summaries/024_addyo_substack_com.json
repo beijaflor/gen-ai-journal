@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:36:10.477299+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIコーディングエージェント設定ファイルの監査：CLAUDE.mdやスキルの肥大化を防ぐ実践ガイド",
+    "url": "https://addyo.substack.com/p/audit-your-agent-files",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIコーディングエージェントの設定ファイルやスキルの肥大化を防ぎ、モデルの性能向上に合わせて構成を定期的に刷新・監査するための実践的な手法を解説するガイド。",
+    "summaryBody": "Addy Osmani氏による、AIコーディングエージェント（Claude Code等）の設定最適化に関する解説。CLAUDE.mdやカスタムスキルなどの設定ファイルは、時間の経過とともに冗長なルールや古い指示が蓄積する「構成の腐敗（Configuration Rot）」を引き起こし、トークン消費の増大や精度の低下を招く。最新の研究では、パーソナライズされたスキルよりも汎用的なベストプラクティスの方が効果的な場合が多く、Anthropicもシステムプロンプトの8割を削減しても性能を維持できることを示している。記事では、`/doctor`コマンドによる定期的な監査、コードから推測できないプロジェクト固有の制約（高コストなコマンドや設計境界など）への記述の限定、そして「一度設定を削除してモデル自体の能力を再評価する」重要性を説いている。",
+    "topics": [
+      "AI Coding Agents",
+      "Claude Code",
+      "Context Engineering",
+      "Developer Experience",
+      "LLM Optimization"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "Audit your Agent files"
+  }
+}

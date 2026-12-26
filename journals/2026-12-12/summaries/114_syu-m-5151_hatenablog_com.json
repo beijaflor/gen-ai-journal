@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:14:40.981160+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Rexで複数のエージェントを見守りながら、自分の作業も止めない",
+    "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントとの協働に特化したターミナル環境「Rex」を活用し、複数エージェントの状態を把握しながら自身の開発作業を阻害しない効率的なワークフローを解説する。",
+    "summaryBody": "本記事は、AIエージェントとの協働ツール「Herdr」から、Superlogical社が開発する「Rex」へと移行した著者の知見をまとめたものです。RexのActivityサイドバーやコマンドパレット、ペインの履歴往復機能を用いることで、エージェントが「承認待ち（blocked）」か「作業中（working）」かを瞬時に識別し、文脈を失わずに作業を切り替える手法を紹介しています。特に「Program Status Protocol」によるエージェントの状態通知を重視しており、Claude Code等のツールと組み合わせることで、画面推測に頼らない確実なマルチエージェント管理を実現しています。また、自作の移行ツール「herdr-drover」やLuaによるアクション拡張についても触れ、AI時代において「外から操作・調査できるツール」の重要性を説いています。",
+    "topics": [
+      "Rex",
+      "AI Agent",
+      "Claude Code",
+      "Developer Workflow",
+      "Superlogical"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 30,
+      "overall": 88
+    }
+  }
+}

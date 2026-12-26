@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:26:17.151421+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "仕様書のいらない、AI時代の新開発フロー作ってみた #ClaudeCode",
+    "url": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AI（Claude Code）を活用し、仕様書作成という「中継地点」を廃止して受け入れ条件を唯一の真実源（SSoT）とする、AI時代の高効率な開発フローの提案。",
+    "summaryBody": "従来の開発フローでは、仕様書、デザイン、受け入れ条件の間で情報の同期コスト（仕様のための仕事）が膨大だった。筆者はこの課題を解決するため、旧コードとFigmaをソースとし、AIに受け入れ条件の9割を自動生成させるフローを構築。仕様書は開発中には作成せず、エピック完了時にAIで事後生成することで、人間は「意思決定（スコープ定義と要確認事項の判断）」に集中できる環境を実現した。Jiraのストーリーを唯一の真実源と定義し、実装中の変更は「決定ログ」を通じてAIが自動反映する仕組みとなっている。これにより、情報の不一致を解消し、レビュー負荷を大幅に削減している。",
+    "topics": [
+      "Claude Code",
+      "AI駆動開発",
+      "開発プロセス",
+      "アジャイル開発",
+      "SSoT"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

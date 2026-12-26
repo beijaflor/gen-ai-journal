@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:56:49.831424+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Code と Agent Skills で AWS 環境の構築と動作確認を半自動化してみた",
+    "url": "https://qiita.com/YuNagura/items/84519e1f414d32a6fcfd",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claude Code の Agent Skills を活用し、人間がコマンド実行、AIが資材準備や検証スクリプト作成・ログ判定を担う AWS 環境構築の半自動化手法の紹介。",
+    "summaryBody": "この記事では、Claude Code の Agent Skills (SKILL.md) を用いて、AWS 環境の構築と動作確認を効率化する「半自動化」の仕組みについて解説しています。セキュリティや確実性を考慮し、Terraform などの変更操作は人間が実行し、AI は資材の準備、パラメータの補完、検証用スクリプトの作成、実行結果のログ判定を担当するという明確な役割分担を定義しています。特定のコマンド（/kit-verification）で起動する Skill を作成することで、検証作業のたびに発生する定型的な付帯作業を標準化し、構築前後の認知的負荷を大幅に削減した事例を紹介しています。",
+    "topics": [
+      "Claude Code",
+      "Agent Skills",
+      "AWS",
+      "IaC",
+      "自動化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 20,
+      "overall": 88
+    }
+  }
+}

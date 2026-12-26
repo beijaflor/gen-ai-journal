@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:27:24.383194+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由",
+    "url": "https://developers.gmo.jp/technology/88354/",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Claude Opus 5.5・Sonnet 5.5が旧世代モデルと比較してトークン消費量を大幅に削減できた理由を、Claude Codeを用いた独自の実験とログ解析によって解明した技術レポート。",
+    "summaryBody": "この記事は、Claude Opus 5.5およびSonnet 5.5が、旧世代モデル（Opus 5, Sonnet 5）と比較してなぜトークン効率が良いのかを、ターミナル型AIエージェント「Claude Code」を用いた実験で検証しています。実験ではPython-Markdownのリポジトリを対象にバグ修正等の課題を与え、APIログやOpenTelemetryのデータを収集・分析しました。結果として、5.5世代は「モデルへの問い合わせ回数（往復）の削減」「修正と確認を1コマンドにまとめる効率的な作業手順」「システムプロンプトの軽量化」「（Sonnetにおいては）思考プロセスの出力削減」といった複合的な要因により、入力トークンをOpusで約53%・Sonnetで約82%削減しつつ、40ランすべてで高い正答率を維持したことが示されました。単なる単価の下落だけでなく、モデル自体の「振る舞いの進化」がコスト効率に大きく寄与している点を定量的に明らかにしています。",
+    "topics": [
+      "Claude Code",
+      "Claude 3.5 Sonnet/Opus",
+      "トークン効率",
+      "AIエージェント",
+      "LLMコスト最適化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 20,
+      "overall": 92
+    }
+  }
+}

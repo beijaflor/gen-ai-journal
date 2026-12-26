@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:15:50.977806+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI のためにレガシーな UIKit をなくす ― 食べログオーダー iOS で SwiftUI 移行に向けて整えた UI 検証の仕組み",
+    "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261210",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "食べログオーダー iOS アプリにおいて、AI がコードを生成しやすい環境を作るため、UIKit から SwiftUI への移行を支える堅牢な UI 検証基盤を構築した事例。",
+    "summaryBody": "食べログオーダー iOS アプリの開発において、少人数体制でも AI（Claude Code 等）を最大限活用できるよう、レガシーな UIKit から SwiftUI への移行を推進する取り組みを紹介しています。AI が古いコードに引きずられない「迷わず書ける環境」を目指し、以下の 4 つのステップで UI 検証基盤を整備しました。\n\n1. **ビルドで気づける仕組み**: ビルド警告の解消に加え、RemoteConfig による切り戻しフラグの書き忘れを IndexStoreDB で検出する独自チェッカーを導入。\n2. **スナップショットと Preview**: Prefire を用いて #Preview を自動画像化。AI に 400 以上の Preview を量産させ、PR 上で変更前後を視覚的に比較可能にしました。\n3. **Maestro による UI テスト**: API 通信の録画リプレイや Firebase Local Emulator を活用し、外部環境に依存しない安定した E2E テスト環境を構築。\n4. **段階的な移行**: UIKit 側も Preview 可能にすることで、移行前後の見た目や動画での挙動比較を容易にし、安全なリプレイスを実現しています。\n\nこの基盤により、品質を担保しながら AI による効率的な SwiftUI 移行を可能にしています。",
+    "topics": [
+      "iOS",
+      "SwiftUI",
+      "AI 開発効率化",
+      "自動テスト",
+      "UI 検証"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 40,
+      "overall": 92
+    }
+  }
+}

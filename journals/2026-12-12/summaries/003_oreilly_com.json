@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T08:28:29.661033+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "リアルワールドの生成AI：Neal FordとMark Richardsが語る「GenAIによるArchitecture as Code」",
+    "url": "https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-neal-ford-and-mark-richards-on-architecture-as-code-with-genai/",
+    "language": "en",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "AIエージェントが生成するコードに対し、スケーラビリティやセキュリティといったアーキテクチャ上の制約を「Architecture as Code」と「フィットネス関数」でいかに制御すべきかを専門家が解説する。",
+    "summaryBody": "ソフトウェアアーキテクチャの権威であるNeal Ford氏とMark Richards氏が、AIエージェントを活用した開発におけるアーキテクチャの重要性について議論しています。主な論点は、AIは「動作するコード」を生成するのは得意だが、スケーラビリティやセキュリティ、応答性といった「非機能要件（-ilities）」を考慮した設計は人間による意図的な介入が必要であるという点です。彼らは、擬似コードを用いてアーキテクチャの制約を定義し、それをAIに読み込ませる「Architecture as Code」の有効性を強調しています。さらに、CI/CDパイプライン内で動作する「フィットネス関数（自動チェック）」を利用して、AIが生成したコードが設計原則を逸脱していないかを検証する手法を提案しています。最後に、AIがコードをブラックボックス化するリスクに触れ、複雑なトレードオフの判断を行うアーキテクトの重要性は今後さらに高まると結論付けています。",
+    "topics": [
+      "Software Architecture",
+      "Generative AI",
+      "AI Agents",
+      "Architecture as Code",
+      "Fitness Functions"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    },
+    "originalTitle": "Generative AI in the Real World: Neal Ford and Mark Richards on Architecture as Code with GenAI – O’Reilly"
+  }
+}

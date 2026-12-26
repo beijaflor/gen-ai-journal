@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:51:59.385309+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "VRAM不足でも動作可能に。StrataとMayaが最新AIモデル「Qwen4-35B-A3B」に対応",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2162685.html",
+    "language": "ja",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "ローカルLLM推論エンジンのStrataとProject MayaがQwen4-35B-A3Bに対応し、VRAM不足のGPUでもメインメモリを活用して動作可能となった。",
+    "summaryBody": "オープンソースのLLM推論エンジン「Strata」および「Project Maya」が、Alibabaの最新AIモデル「Qwen4-35B-A3B」をサポートしました。最大の特徴は、モデルの重みがVRAM容量を上回る場合でも、システムメモリ（RAM）やストレージを併用して動作させるオフロード機能です。これにより、RTX 5070（12GB）などのミドルクラスGPUでも大規模な35Bモデルの実行が可能になります。Strataは専用エンジン「strata-q4-lite」による高速化を実現し、MayaはIntel Arcへの対応や複数GPUへのレイヤー分割機能を強化しています。ローカル環境でのAI実行におけるハードウェア制約を大幅に緩和するアップデートです。",
+    "topics": [
+      "Qwen4",
+      "Strata",
+      "Project Maya",
+      "LLM",
+      "推論エンジン"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 20,
+      "overall": 85
+    }
+  }
+}

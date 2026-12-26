@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T09:48:51.947797+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Qwen-SVG: コード表現による画像・言語・音声の統合生成フレームワーク",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Qwen-SVGは、SVGコードを共通表現として用い、画像、動画、テキスト、さらには音声までも単一のファイル内で生成・制御可能にする画期的なマルチモーダル統合アプローチです。",
+    "summaryBody": "アリババのQwenチームが公開したQwen-SVGは、画像・動画・言語・音声を「純粋なコード（SVG）」で表現・生成する新しいパラダイムを提案します。従来のAIがピクセルや波形などの暗黙的な信号を生成するのに対し、本プロジェクトではSVGのタグを活用して世界を記述します。\n\n- **視覚と動き**: `&lt;path&gt;`や`&lt;linearGradient&gt;`で形状と色を、`&lt;animateTransform&gt;`でアニメーションを表現します。\n- **言語**: 多言語のテキストレイアウトに加え、文字の「書き順」をパスとして保持可能です。\n- **音声**: 画期的な手法として、`&lt;cosine&gt;`要素にコサイン係数を、`&lt;band&gt;`にノイズ情報を格納。付属のJavaScriptデコーダーを用いてブラウザ上で直接音声を合成します。\n\nこの手法により、生成されたコンテンツは人間が読みやすく、編集可能で、推論やツール利用と結びつきやすい「構造化された記述」となります。ブラックボックスなサンプリングから、制御可能な創造への転換を目指す研究プロジェクトです。",
+    "topics": [
+      "Qwen",
+      "Multimodal AI",
+      "SVG",
+      "Audio Generation",
+      "Generative Code"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 90
+    },
+    "originalTitle": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+  }
+}

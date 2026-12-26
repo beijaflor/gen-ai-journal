@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:29:34.766172+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました",
+    "url": "https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Parakeet社が、CPUでの高速推論と高い書き起こし精度を両立し、特に読み飛ばしを改善した日本語音声認識モデル「Kanaria v1.0」をオープンウェイトで公開。",
+    "summaryBody": "Parakeet株式会社は、CPU上で効率的に動作する日本語音声認識（ASR）モデル「Kanaria v1.0」を公開した。本モデルはZipformer由来のエンコーダにModernBERT-Jaを統合したアーキテクチャを採用しており、ONNX RuntimeでのCPU推論に最適化されている。学習にはReazonSpeechやYODASなど約4.4万時間のデータを独自にクリーニングして使用。従来の軽量モデルで課題だった「音声の読み飛ばし」を大幅に改善し、ベンチマークではHaas-ja-v1.0に匹敵する精度と、ReazonSpeech k2-v2と同等の推論速度を両立している。多機能音声認識アプリ「Parapper」やブラウザデモを通じて即座に利用可能。",
+    "topics": [
+      "音声認識 (ASR)",
+      "深層学習",
+      "CPU推論",
+      "ONNX",
+      "オープンウェイト"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

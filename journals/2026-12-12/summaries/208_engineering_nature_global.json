@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:52:45.778643+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Codeで作ったMac翻訳アプリ｜⌘Cを2回押すだけで翻訳",
+    "url": "https://engineering.nature.global/entry/claude-code-mac-translator",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Claude Code CLIをバックエンドに活用し、⌘Cの2回押しでApple純正とClaudeの翻訳結果を並列表示するMacアプリ「Emebal」の実装詳解。",
+    "summaryBody": "ソフトウェアエンジニアのArnaud Derosin氏による、個人開発アプリ「Emebal」の技術解説記事です。このアプリは、APIを直接叩くのではなく、端末にインストールされたClaude Code CLIを非対話モード（`claude -p`）で呼び出すというユニークなアプローチを採っています。\n\n### 技術的ハイライト\n- **CLIの最適化**: 不要なツールやセッション永続化を無効化する特定のフラグ（`--tools \"\"` 等）を組み合わせることで、トークン使用量を約90%削減。\n- **待機プロセスの事前起動**: 起動時間の遅延を解消するため、標準入力で待機するプロセスを事前に用意し、翻訳開始まで1秒を切る高速レスポンス（Sonnet・5回計測の中央値0.7秒、0.6〜0.9秒）を実現。\n- **高度な言語判定**: コードブロックやキャメルケースなどを除去してから判定する独自ロジックにより、エンジニア特有の英語混じりの日本語も正確に識別。\n- **SwiftUI + NSEvent**: グローバルなキーイベント監視による「ダブルコピー（⌘C C）」の検知と、Translationフレームワークによるオンデバイス翻訳との並列表示を実装。\n\n既存のサブスクリプション資産を最大限に活かしつつ、開発フローの摩擦を最小限にするための実践的な工夫が凝縮されています。",
+    "topics": [
+      "Claude Code",
+      "SwiftUI",
+      "macOS開発",
+      "LLM",
+      "個人開発"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 5,
+      "overall": 92
+    }
+  }
+}

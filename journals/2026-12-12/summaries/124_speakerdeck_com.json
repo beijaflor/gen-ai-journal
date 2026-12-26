@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:12:13.110573+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+    "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claude Code等のAIエージェントによる大量のPR作成に対し、人間が「ミートプロキシ」化せず効率的に理解・レビューするための具体的なワークフローと自作ツール群の活用術を紹介した資料。",
+    "summaryBody": "AIエージェントが1日に数十本のプルリクエスト（PR）を生成する時代において、開発者が内容を検証せずに承認する「ミートプロキシ（生身のプロキシ）」化を防ぐための実践的な手法が解説されています。\n\n主な解決策として以下の5つのアプローチが提示されています：\n1. **概要の動画化**: `explainer-video`によりSlackやNotionの背景情報を音声付き動画で素早く把握する。\n2. **PRの細分化**: `gh stack`を活用してPRを関心事ごとに数珠つなぎ（Stack）にし、1本あたりのレビュー負荷を下げる。\n3. **自動ガードレール**: 繰り返しの指摘をAIへの指示ではなくESLint等の静的解析ルールに落とし込む。\n4. **記述の標準化と可視化**: 「Why/What/Scope」等の型（poteto mode）でのPR作成や、`gh pr create --attach`によるUIキャプチャの自動添付。\n5. **コンテキストの集約**: Claude Projectsを中心に据え、サブエージェントやworktreeを統合したAIネイティブな開発環境への移行。\n\n最後にはAI特有の日本語表現を推敲する`yomiyasu`にも触れ、AIの出力を「人間が読みやすい形」へ整える重要性を強調しています。",
+    "topics": [
+      "Claude Code",
+      "AIエージェント",
+      "プルリクエスト",
+      "GitHub CLI",
+      "開発効率化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 94
+    }
+  }
+}

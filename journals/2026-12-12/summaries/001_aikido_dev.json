@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T08:29:01.450973+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントが生成したコードのプルリクエストで行うべき8つのチェック",
+    "url": "https://www.aikido.dev/blog/pr-checks-for-ai-generated-code",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントによる開発の加速に伴い、人間が読み切れない膨大なコードの品質と安全性を自動で担保するための8つの必須プルリクエスト（PR）チェックを解説しています。",
+    "summaryBody": "AIエージェントはコード生成を劇的に高速化させますが、人間がすべての変更をレビューするのは非現実的になりつつあります。AI生成コードは一見コンパイルが通りテストに合格しても、深いネストや空のcatchブロック、ロジックの不備などの品質問題や、セキュリティ脆弱性を含んでいる可能性が高いです。本記事では、これらを防ぐためにCI/CDで自動化すべき8つのチェック項目を提案しています。\n\n1. **エージェント型レビュー**: コード全体の文脈を読み、ロジックや権限チェックの不備を特定する。\n2. **コード品質ルール**: ベストプラクティスへの準拠を確認する。\n3. **SAST (静的解析)**: ソースコード内の脆弱性を検知する。\n4. **機密情報検知**: 認証情報が混入していないか確認する。\n5. **IaCスキャン**: 設定ミスによるインフラの露出を防ぐ。\n6. **依存関係の脆弱性**: 既知の脆弱性を含むパッケージの混入を防ぐ。\n7. **ライセンスポリシー**: 許容されないライセンスの利用を阻止する。\n8. **悪意のあるパッケージ**: サプライチェーン攻撃を防ぐ。\n\nこれらを単一の重大度しきい値で運用し、誤検知を最小限に抑えつつ、修正案をPRに直接提示することで、開発速度を落とさずに安全性を確保する手法を推奨しています。",
+    "topics": [
+      "AI Coding Agents",
+      "Code Review",
+      "DevSecOps",
+      "Software Supply Chain Security",
+      "Static Analysis"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "What checks your pull request must do when agents write the code"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:06:55.236085+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "DESIGN.md：AIコーディングエージェントにデザインシステムを導入する方法",
+    "url": "https://voltagent.dev/blog/design-md/",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントによるUI生成の一貫性を確保するため、設計ルールやトークンをMarkdown形式で記述した「DESIGN.md」を導入する手法とその実例の紹介。",
+    "summaryBody": "AIコーディングエージェント（Claude CodeやCursorなど）にUIを生成させると、指示のたびにスタイルが微妙に異なる「汎用的なデザイン」になりがちです。この記事では、プロジェクトのルートに『DESIGN.md』というMarkdownファイルを配置し、デザインシステムとしてエージェントに読み込ませる手法を解説しています。\n\n主なポイントは以下の通りです：\n- **2層構造の記述**: 具体的なカラーやフォントの「トークン」と、いつ・どのように使うかを定義する「散文（Prose）」の組み合わせ。\n- **具体的指示の重要性**: 「モダンな感じ」といった曖昧な表現を避け、「ドロップシャドウ禁止」「角丸は0px」など、エージェントのデフォルトの癖を上書きする明確なルールを設定する。\n- **継続的な更新**: レビュー時に見つかった修正点は、プロンプトで直すだけでなく『DESIGN.md』にフィードバックすることで、次回の生成から同様のミスを防げるようになります。\n\nVoltAgentのサイト再構築では、この手法によりReactページ、Docusaurus、ブログの3つの異なるコンポーネント間で統一感のあるUIを実現しました。既存のサイトから設計を書き出すためのリソース集『getdesign.md』も公開されています。",
+    "topics": [
+      "AI Coding Agents",
+      "Design Systems",
+      "UI/UX Design",
+      "Prompt Engineering",
+      "Frontend Development"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 90
+    },
+    "originalTitle": "DESIGN.md: Giving AI Coding Agents a Design System | VoltAgent"
+  }
+}

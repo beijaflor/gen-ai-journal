@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:17:50.393629+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+    "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "機密性の高い環境でのSRE自律化（ARE）を目指し、ローカルLLMによるシステム障害の一次対応と証拠収集の自動化を検証した、実機実験に基づく詳細な技術レポート。",
+    "summaryBody": "持ち出し制約のある現場での活用を想定し、VRAM 16GBのGPU環境で動作するローカルLLM（Gemma 4）を用いて、システム内部での障害検知・証拠収集・レポート生成の自動化を検証した記事です。検証の結果、異常の有無の検知や収集データ量の制御には高い実効性が確認された一方、根本原因の絞り込みには誤推定などの課題が残ることが明らかになりました。記事では、内部のローカルLLMが作成した「証拠パック」を人間が承認し、外部の高性能AI（Claude Opus 5.5）で詳細解析を行うハイブリッドな運用フロー（境界設計）を提案しており、実用的なARE（Agentic Reliability Engineering）の構築に向けた具体的な設計指針と改善策を提示しています。",
+    "topics": [
+      "ローカルLLM",
+      "SRE",
+      "AIエージェント",
+      "Gemma 4",
+      "OpenTelemetry"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

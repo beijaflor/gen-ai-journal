@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:31:54.078987+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "vLLMのスリープ機能が進化：GPUメモリ使用量をわずか3 MiBまで削減し、学習プロセスへのリソース提供を最大化",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "vLLMがRL学習のロールアウト間にGPUメモリをほぼ完全に解放するスリープ機能を導入し、DeepSeek-V4.1等の大規模モデル学習におけるリソース効率を劇的に向上させた。",
+    "summaryBody": "本記事では、vLLM、NVIDIA、Alibaba Cloudの共同開発により、vLLMのスリープモード時にGPUメモリ使用量をわずか3 MiBまで削減することに成功した技術的成果が報告されています。従来のレベル1スリープでは約16.7 GiBのメモリが残存していましたが、CUDAプロセスのチェックポイント機能（CUDACheckpointExecutor）、ホストメモリへの重み退避、NUMAバインディングの最適化、NCCLのサスペンド機能を組み合わせることで、GPUリソースをほぼ完全にトレーナー（学習器）へ返却可能になりました。具体的には、GB300ノード上のDeepSeek-V4.1-Flashを用いた検証において、スリープ/ウェイクのサイクルを数秒程度で完了しつつ、精度の低下なしに学習効率を改善しています。また、NVIDIA Graceアーキテクチャ特有のページテーブル管理に起因するメモリ残存問題（128 MiBの残差）や「低速な初回ウェイク」問題への技術的深掘りとその解決策（ピン留めメモリの使用やメモリスワップの無効化など）も詳述されており、実運用に即した高度な最適化手法が提示されています。",
+    "topics": [
+      "vLLM",
+      "GPUメモリ最適化",
+      "強化学習 (RL)",
+      "NVIDIA Grace Hopper",
+      "CUDA Checkpoint"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 95
+    },
+    "originalTitle": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB"
+  }
+}

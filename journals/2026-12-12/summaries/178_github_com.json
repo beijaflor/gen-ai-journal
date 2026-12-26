@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:59:30.068587+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ユニバーサル・ブレイン・モデル：EEG、fMRIなど5種類の脳計測データを統合する初の脳基盤モデル",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Metaが開発した、EEG、MEG、iEEG、fMRI、fNIRSといった異なるモダリティの脳信号を一貫して処理し、74の評価タスク全てで最高性能を記録した統合脳基盤モデル。",
+    "summaryBody": "Meta（Facebook Research）が公開した「Universal Brain Model (UBM)」は、脳波（EEG）や磁気共鳴機能画像法（fMRI）など、5種類の異なる計測デバイスから得られる脳活動データを単一のアーキテクチャで扱う世界初の基盤モデルです。11.3万時間に及ぶ膨大な記録データを用い、マスクされた信号の再構成や、脳が見ている刺激（テキスト、音声、画像、動画）の予測タスクを通じて事前学習が行われました。NeuralBenchにおける74の全タスクで既存の60モデルを上回るSOTAを達成しており、モデル規模に応じた性能向上が確認されています。xtinyからbaseまでのチェックポイントがHugging Faceで公開されており、pip installで手軽に利用可能です。",
+    "topics": [
+      "Foundation Models",
+      "Neuroscience",
+      "Brain-Computer Interface",
+      "Deep Learning",
+      "Meta AI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 94
+    },
+    "originalTitle": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+  }
+}

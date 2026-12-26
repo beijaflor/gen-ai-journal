@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:57:37.095778+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude CodeのArtifactsで、チームで印を付けられるAWSサポート終了カレンダーを作る",
+    "url": "https://qiita.com/Kintaro_Candy/items/76c7b18659a314308f73",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Claude CodeのArtifacts機能とデータベース連携を活用し、AWS各サービスのサポート終了期限を可視化しつつ、チーム内で利用状況を同期・管理できるカスタムツールを構築する手法の紹介。",
+    "summaryBody": "この記事では、Claude CodeのArtifacts機能を使用して、EKS、RDS、LambdaなどのAWSサービスのサポート終了日を一元管理するインタラクティブなカレンダーを作成する方法を解説しています。主な特徴として、Claude CodeがAWS公式ドキュメントから最新の期限データを自動取得し、標準サポートと延長サポートの期間をタイムライン形式で可視化します。\n\n特に注目すべき点は、Artifactsのデータベース機能（`window.claude.use('db')`）を利用していることです。これにより、特定のバージョンに対して「使用中」「対応済み」といったステータスをチームメンバーが記録し、その情報をリアルタイムで共有することが可能になります。AIエージェントによるコード生成にとどまらず、動的なデータ永続化を組み合わせることで、実用的なチーム運用ツールとしてArtifactsを活用する具体的なユースケースを提示しています。",
+    "topics": [
+      "Claude Code",
+      "Artifacts",
+      "AWS",
+      "エンジニアリングマネジメント",
+      "サポートライフサイクル"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

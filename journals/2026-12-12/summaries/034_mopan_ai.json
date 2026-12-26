@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:34:07.860044+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIで本物のドット絵ゲームを作る方法",
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AI特有の「スロップ（質の低い生成物）」を避け、伝統的なドット絵の規則に従って高品質なAIネイティブゲームを制作するための詳細なガイド。",
+    "summaryBody": "AIで生成したドット絵が不自然に見える原因は、グリッドの不一致や色の多さにあります。本ガイドでは、AIエージェントに適切な指示を与え、プロ品質のドット絵ゲームを構築するための8つの原則を解説しています。\n\n1. **グリッドの統一**: 640x360などの解像度を固定し、異なるサイズのピクセルが混在する「ミクセル」を排除する。\n2. **スケーリング**: 整数倍での拡大（Nearest Neighbor）を徹底し、ぼやけを防ぐ。\n3. **カラーパレット**: 16〜64色の固定パレットを使用し、色相シフトを活用した影作りを行う。\n4. **ライティング**: 光源方向を統一し、グラデーションを避けてフラットな色面（クラスター）で表現する。\n5. **レイヤー構造**: パララックス効果で奥行きを出し、プレイ領域の視認性を確保する。\n6. **ピクセル単位の動作**: 画像の回転や伸縮を避け、フレーム単位のアニメーションを基本とする。\n7. **後処理の自動化**: 生成画像をグリッドにスナップし、減色処理を行うツールやスキルの活用。\n8. **具体的指示**: 抽象的な形容詞ではなく、解像度や色数などの「数値」でプロンプトを構成する。\n\nこれらを実装するためのAgent Skills（codixel, pixelcoreなど）やMopanプラットフォームでの実践方法についても紹介されています。",
+    "topics": [
+      "ドット絵",
+      "AIゲーム開発",
+      "プロンプトエンジニアリング",
+      "ゲームデザイン",
+      "Mopan"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 70,
+      "overall": 92
+    },
+    "originalTitle": "How to Make Real Pixel Art Games with AI"
+  }
+}

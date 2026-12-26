@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:16:08.496831+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」",
+    "url": "https://techtekt.persol-career.co.jp/entry/tech/261207_01",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "GitHub Copilotを活用したコードレビュー自動化の試行を通じ、AIに任せる前に人間側で行うべきルールの具体化と、変更に強い階層的なシステム構成の重要性を解説した記事。",
+    "summaryBody": "パーソルキャリアによる、GitHub Copilotを用いたコードレビュー支援の仕組みづくりの実践記録です。実務経験20年のブランクがある筆者が、AIをプロセスに組み込む過程で直面した課題と解決策を詳述しています。主な知見として、AIが迷わないよう「正常条件」「指摘禁止条件」まで含めてルールを具体的に分解・構造化することの重要性を強調しています。また、AIクレジットの消費管理と品質のバランス、そして「instructions」から「Rule」に至る5段階の階層構造（instructions/AGENTS/Router/Review Skill/Rule）を採用することで、将来の拡張性と保守性を確保する設計手法を提案しています。AIに丸投げするのではなく、AIが安定して判断できる『土台』を人間が設計することが成功の鍵であると説いています。",
+    "topics": [
+      "GitHub Copilot",
+      "コードレビュー",
+      "AI駆動開発",
+      "プロンプトエンジニアリング",
+      "生産性向上"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

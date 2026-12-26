@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:37:39.766887+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+    "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "TypeSafe AIの判断特化型モデル「Jev」を使用し、画像認識や靴下のペアリングといった日常的な「判断」タスクにおける速度と精度を検証した技術記事です。",
+    "summaryBody": "TypeSafe AIが提唱する「System One Model」である「Jev」の検証記録です。Jevは一般的なLLMとは異なり、文章を生成せず「選択（Choice）」「真偽（Noul）」「スコア（Score）」といった型定義された判断のみを高速かつ低コストで返却します。記事ではPlaygroundでの基本動作確認に加え、TypeScript SDKを用いた「キャベツとレタスの見分け」や「黒い靴下のペア作成」実験を実施。結果として、Jevは画像サイズに依存するものの、Claude 3.5等のモデルと比較して圧倒的な高速性（数百ms単位）を示しました。一方で、判断の確信度が低い場合でも全体の整合性で正解を導き出す特性など、AIエージェントのコンポーネントとしての実用性と課題についても深く考察されています。",
+    "topics": [
+      "Jev",
+      "TypeSafe AI",
+      "LLM",
+      "画像認識",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 35,
+      "overall": 88
+    }
+  }
+}
