@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import { withBase } from '@/utils/base-path';
+import { resolveContentHref, withBase } from '@/utils/base-path';
 import { getAllJournalDates, parseJournalByDate } from '@/utils/content-parser';
 import '@/styles/global.css';
 
@@ -47,7 +47,10 @@ const htmlContent = journal.content
   .replace(/^# (.+)$/gm, '<h1>$1</h1>')
   .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
   .replace(/\*(.+?)\*/g, '<em>$1</em>')
-  .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2">$1</a>')
+  .replace(
+    /\[(.+?)\]\((.+?)\)/g,
+    (_match: string, text: string, href: string) => `<a href="${resolveContentHref(href)}">${text}</a>`
+  )
   .replace(/^---$/gm, '<hr>')
   .replace(/\n\n/g, '</p><p>')
   .replace(/^(.+)$/gm, '<p>$1</p>')
