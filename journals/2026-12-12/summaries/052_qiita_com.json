@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:30:03.075810+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "弱いローカル LLM に障害対応を任せてみたら、仕組みのバグが次々に見つかった",
+    "url": "https://qiita.com/yangzaiqi/items/5027c3f6f1a34cdd077c",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "高性能なAI（Claude）では見過ごされていたシステムの設計上の不備を、あえて性能の低いローカルLLMを用いることで炙り出し、障害対応の自動化精度を向上させた実験の記録。",
+    "summaryBody": "障害対応（アラート検知から原因特定、PR作成、効果検証まで）の自動化において、Claude Sonnetのような高性能モデルでは、システム側の欠陥（不適切な数値丸め、プロンプトの不備、コンテキスト不足など）をAI側の推論能力で補完してしまい、潜在的なバグが露呈しにくいという課題があった。そこで著者は、あえて自宅のGPUで動作するQwen 3.6（35B）（ローカルLLM）を使用して試験を実施。当初は低い正答率であったが、失敗の原因を「仕組み側の不備」として1つずつ修正した結果、弱いモデルでも正解数を最大約2倍（多数決では16/21）に向上させることに成功した。また、AIの誤判断による二次被害を防ぐための「5つの安全装置」や、継続的な評価用環境「fault zoo」の構築についても詳しく解説しており、実験に使用したプラットフォーム `remedy-platform` はOSSとして公開されている。",
+    "topics": [
+      "ローカルLLM",
+      "SRE",
+      "障害対応",
+      "生成AI",
+      "Ollama"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    }
+  }
+}

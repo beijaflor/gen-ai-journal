@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:50:14.793082+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェントの「足かせ」を外す：Claude 5世代に適したハーネス設計のベストプラクティス",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claudeのモデル性能向上に伴い、かつての「再確認の指示」や「固定された手順」が逆にコスト増と効率低下を招くアンチパターンとなっていることを指摘し、自律性を引き出す最適化手法を解説している。",
+    "summaryBody": "Claude Opus 5以降の高度なモデルにおいて、開発者が良かれと思って追加した「構造化（ハーネス）」が、かえってエージェントの性能を制限（hobbling）している現状を解説。具体的には、ある支援デスク風のベンチマーク（著者は例示的な結果と位置づけ、各自の環境での計測を促す）で、冗長な検証儀式（約23%）、全ツール呼び出しごとのレビュー（約89%）、専門家への委譲強制（約55%）、「特に慎重に」といった指示（約11%）がそれぞれコストを押し上げる実態を示しました。なお、検証儀式とツール呼び出しごとのレビューについては、コスト増が精度改善につながらないことも確認されています。また「IMPORTANT」「MUST」などの強調は、いまや較正されていない曖昧な努力シグナルにすぎないと指摘します。解決策として、手順ではなく「目標と完了条件」を提示し、モデルにリアルタイムのトークン予算や経過時間を可視化することで自律的な計画を促すアプローチを推奨。また、既存の指示を自動監査する`prompt-audit`や`harness-audit`といったツールの活用方法も紹介されています。",
+    "topics": [
+      "LLM Agents",
+      "Prompt Engineering",
+      "Claude 5",
+      "Cost Optimization",
+      "Agentic Workflows"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 25,
+      "overall": 98
+    },
+    "originalTitle": "Unhobbling agent harnesses"
+  }
+}

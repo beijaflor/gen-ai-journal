@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:05:30.386387+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIを活用したCSS移行の分析：CSS ModulesからStyleXへの移行実践",
+    "url": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントを活用してCSS ModulesからStyleXへコードベースを移行する際の、具体的なワークフロー、アーキテクチャ、コスト、および検証方法に関する実践的考察。",
+    "summaryBody": "AI（CursorとFable 5.1モデル）を利用して、CSS ModulesからStyleXへとReactプロジェクトを移行したプロセスが詳述されています。成功の鍵として、AIへの指示を明文化する「AGENT.md」の活用や、AIに初期スペックを作成させて意図との乖離を埋めるプロセスが強調されています。作業効率化のために複数のエージェントを並列稼働させる「エージェント・アーキテクチャ」の設計や、AI特有の課題である「コンテキスト汚染（Context Poisoning）」を防ぐためのハンドオフ手順も紹介。技術的には、StyleXの原子クラス結合によるメディアクエリの優先順位問題や、AIの確率的性質による検証の重要性（Visual Regression Testの活用）が示されており、8日間で794ファイルを変更、約612ドルのコストがかかったという実体験に基づいたデータが提供されています。",
+    "topics": [
+      "AI Coding Agents",
+      "CSS Modules",
+      "StyleX",
+      "Refactoring",
+      "LLM Context Management"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "CSS migration using AI"
+  }
+}

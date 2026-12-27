@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:23:17.509363+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "pstack 完全ガイド — 「速く進みたければ、まず深く」。AIエージェントに自分の仕事を証明させるスキル集の中身と使い方",
+    "url": "https://singularitysociety.org/articles/tech-blog/2026-11-26-pstack-guide/",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントに「量」ではなく「検証可能な質」を追求させるためのスキル集「pstack」の設計思想、構造、導入・活用法を網羅した詳細解説。",
+    "summaryBody": "pstackは、CursorやClaude Codeなどのコーディングエージェントに、厳密な作業手順と検証責任を持たせるためのオープンソース（MITライセンス）のスキル集です。ReactコアチームのLauren Tan氏が開発したこのツール群は、「速く進みたければ、まず深く」という理念に基づき、エージェントによる「雑なコードの量産（slop）」を防ぎ、人間が信頼できる「証拠」を伴う成果物を出すことに特化しています。\n\nシステムは5層構造（入口、手順書、スキル、原則、下請け）で構成されており、特に22個の「手順書（プレイブック）」が、バグ修正や機能追加、リファクタリングといったタスクごとに最適なフローを提供します。最大の特徴は、エージェント自身に「検証スキル」を作成・実行させ、実際の動作結果や差分を証明させる点にあります。これにより、人間が手動で行っていた確認作業のボトルネックを解消し、信頼に足る自律的な並列開発を実現します。本記事では、モデル設定から、夜間にエージェントを回すための「契約」プロンプトの書き方まで、実務に直結する知見が詳説されています。",
+    "topics": [
+      "pstack",
+      "AIエージェント",
+      "Cursor",
+      "Claude Code",
+      "AI駆動開発"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    }
+  }
+}

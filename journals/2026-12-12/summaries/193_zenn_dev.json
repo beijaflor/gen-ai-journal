@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T06:55:59.430940+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+    "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+    "language": "ja",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "個人開発のOSS「ExStruct」が、OpenAIのプライバシー保護に関する最新研究において、モデルの知識カットオフ以降に登場した「未知の知識」の学習能力を評価する実験対象として引用された体験記。",
+    "summaryBody": "著者が個人開発したExcelデータ構造化ツール「ExStruct」が、OpenAIの研究論文『Surprise Masking: Private Data Filtering with Model Likelihoods』に実験用ライブラリとして採用された経緯と、その研究内容を解説した記事です。\n\n主なポイントは以下の通りです：\n- **研究の概要**: OpenAIの研究チームは、LLMの学習時に「既存の知識」と「プライバシー情報」を区別し、機密情報の記憶を抑制しつつ有益な情報のみを学習させる手法（Surprise Masking）を提案。\n- **採用された理由**: ExStructはモデルの知識カットオフ以降に公開されたため、モデルが事前に学習していない「新しい知識」として、学習効果を測定するのに最適なベンチマーク対象となった。\n- **研究結果**: Surprise Maskingを適用することで、機密情報の抽出成功率を大幅に下げつつ、ExStructを用いたコーディングタスクの性能を維持できることが実証された。\n\n著者は、身近な課題解決のために公開したOSSが、数字（スター数等）を超えて予期せぬ形で世界の先端研究に貢献する面白さと、OSSを公開し続ける意義を強調しています。",
+    "topics": [
+      "OSS",
+      "OpenAI",
+      "プライバシー保護",
+      "LLM",
+      "ExStruct"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 3,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

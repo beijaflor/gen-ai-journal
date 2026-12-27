@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:36:49.396710+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
+    "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "複雑な改定が頻繁に発生する出張精算規程を題材に、検索型RAGと事前にMarkdown形式で構造化する「LLM Wiki」の回答精度・コスト・速度を実証比較した。",
+    "summaryBody": "本記事では、社内規程のような改定履歴が複雑なドキュメントに対するAI回答精度を向上させる手法として、一般的な「原資料検索型RAG」と、資料入手時に内容を整理・集約する「LLM Wiki」方式を比較検証しています。架空の出張精算規程（計120件の模擬資料）を用いた実験の結果、LLM Wikiは72問中70問で正解し、RAG（45問正解）を大きく上回る精度を示しました。特に、宿泊日によって適用金額が変わるような「時間の経過に伴うルールの遷移」や「例外条件の統合」においてLLM Wikiが優位でした。一方で、LLM Wikiは構築・更新時のコストが高く、回答のレイテンシも長い（RAGの11.46秒に対し17.79秒）というトレードオフも明らかになっており、用途に応じた使い分けが推奨されています。",
+    "topics": [
+      "RAG",
+      "LLM Wiki",
+      "生成AI",
+      "プロンプトエンジニアリング",
+      "技術検証"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 20,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:29:21.113637+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる",
+    "url": "https://zenn.dev/kauche/articles/1f9c1f993164ee",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントが自律的に開発を行う「Software Factory」を支えるため、通信境界を疑似化するIntegration Testを導入し、開発の安全性とAIによる自己完結的な動作確認を実現する手法。",
+    "summaryBody": "カウシェのモバイルチームによる、AI（Coding Agent）が開発の多くを担う「Software Factory」実現に向けたテスト戦略の紹介です。ユニットテストでは検知が困難なSwiftUIの表示競合や、E2Eでは再現しにくいサーバーエラー等のエッジケースを効率的に検証するため、アプリのプロセス外で動作する「Fake API Server」を用いたIntegration Testを導入しました。\n\n主な特徴は以下の通りです：\n1. **スキーマ駆動のFake実装**: protobufから生成された型を用いてレスポンスを定義することで、API変更時のコンパイルエラー検知を可能にし、スタブの乖離を防止。\n2. **AIエージェントの自律性向上**: サーバー状態の準備をテストコード内で完結させることで、AIが人の手を借りずに実装から動作確認までをループできる環境を構築。\n3. **保守性の向上**: テストの実行プロセス内でNetwork.frameworkを用いた軽量なHTTPサーバーを起動。アプリ側の変更を最小限に抑えつつ、通信の境界を完全に制御可能。\n\n今後はSwift TestingとXCUIAutomationの組み合わせにより、仕様に近い記述でさらなるテストの拡充を目指しています。",
+    "topics": [
+      "iOS",
+      "XCUITest",
+      "Software Factory",
+      "Swift Testing",
+      "AI開発"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 75,
+      "overall": 92
+    }
+  }
+}

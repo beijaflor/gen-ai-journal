@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:37:01.036635+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "仕様書なしのVue 2→3移行で、AIにリグレッションテストまで作ってもらった話",
+    "url": "https://zenn.dev/litalico/articles/5e5ee73ec2815d",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "仕様書が欠如したVue 2から3への大規模な移行作業において、AIを活用したコード変換とソースコードからのリグレッションテスト生成を実践した事例紹介。",
+    "summaryBody": "Vue 2からVue 3への段階的な移行において、AIを最大限に活用したプロセスを解説しています。共通部品がVue 2のまま残る制約に対し、Vue 2.6の`Vue.observable`を用いて新旧バージョンを橋渡しする構成を採用しました。AIへの指示を安定させるため、移行方針や手順をMarkdown化して共有する「AGENTS.md」の手法を導入。特筆すべきは、仕様書がない状況下でAIに実装コードから機能マトリクス、テスト観点、テストケースを順次生成させ、人のレビューと組み合わせて品質を担保した点です。日本語入力時の二重入力など、自動テストでは発見しにくい不具合を人の手動テストで補完し、その知見を再びAIにフィードバックする循環を構築することで、効率的な移行を実現しています。",
+    "topics": [
+      "Vue.js",
+      "Nuxt.js",
+      "AI活用",
+      "リグレッションテスト",
+      "リファクタリング"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 65,
+      "overall": 88
+    }
+  }
+}

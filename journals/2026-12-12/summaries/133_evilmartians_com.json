@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:09:59.866224+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Agent Visibility Check：ChatGPTやClaude Codeがサイトをどう読み取るかを診断する10項目スキャン",
+    "url": "https://evilmartians.com/chronicles/agent-visibility-check-a-free-10-point-scan-showing-how-chatgpt-and-claude-code-read-your-site",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントによるウェブサイトの読み取り能力を測定し、最適なSEO（GEO）設定をガイドする無料の診断ツール「Agent Visibility Check」がEvil Martiansより公開されました。",
+    "summaryBody": "Evil Martiansが公開した「Agent Visibility Check」は、ChatGPTやClaude CodeといったAIエージェントが、対象のウェブサイトを正しく「理解」できているかを10項目でスコアリングする無料ツールです。近年のAIエージェントはブラウザのようにJavaScriptを実行せず、サーバーが返す生のHTMLやMarkdownを直接読み取るという特性があります。本ツールは、robots.txtの設定、サーバーサイドレンダリングの有無、セマンティックなHTML構造、Markdownルート（.md）の提供、コンテンツ交渉（Accept: text/markdown）への対応などを検証します。また、各診断項目で不合格となった場合には、AIエージェントにそのまま指示できる「修正用プロンプト」も提供されるため、エンジニアは即座に対策を講じることが可能です。さらに、一般的に効果があると思われがちな「ai.txt」や「隠しコメント」といった手法が実際には効果がないことも指摘しています。",
+    "topics": [
+      "AIエージェント",
+      "LLM",
+      "GEO (Generative Engine Optimization)",
+      "Web開発",
+      "Markdown"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 94
+    },
+    "originalTitle": "Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site"
+  }
+}

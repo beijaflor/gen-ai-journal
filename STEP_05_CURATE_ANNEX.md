@@ -1,6 +1,6 @@
 # Step 5: Curate Annex Journal
 
-This step reviews and finalizes the annex journal candidate list that was pre-flagged during STEP_04. The annex is the "B-side" collection — articles with genuinely different perspectives, not overflow from main journal themes.
+This step reviews and finalizes the annex journal candidate list that was pre-flagged during STEP_04. The annex is the "B-side" collection — articles with genuinely different perspectives, a distinct treatment of a main theme, or strong work from a domain no main theme covered; not *pure overflow* from main journal themes.
 
 ## Objective
 
@@ -9,7 +9,7 @@ Review annex candidates flagged during STEP_04 main curation. These are articles
 - Are too odd or niche for the main journal's tone
 - Cover completely different topics from any main theme
 
-**Key principle:** If an article covers the same subject as a main journal theme, it does NOT belong in the annex. It should either be in the main journal or excluded entirely.
+**Key principle:** *Pure overflow* (the same angle on the same subject, dropped only because a theme was full) does NOT belong in the annex. But an article that touches a main theme's subject with a **distinct treatment** it lacks (a tool, a case study, a history, a concept-beyond, a reflective/satirical angle), OR that belongs to a **strong domain no main theme covered**, DOES belong — see `criteria/annex_curation_criteria.md` Principles 2 and 6.
 
 ## Input Files
 
@@ -49,18 +49,19 @@ uv run scripts/unite_summaries.py workdesk/non_main_sources.md workdesk/summarie
 The annex candidate list (`workdesk/curated_annex_journal_sources.md`) was already created during STEP_04 main curation. Review it and optionally supplement with Supabase flags.
 
 **Verify each candidate against these criteria:**
-- **Thematic independence:** Does NOT overlap with any main journal theme
+- **Thematic complementarity:** independent of the main themes, OR touches one with a distinct treatment it lacks (not pure overflow)
+- **Coverage rescue:** belongs to a strong content domain no approved main theme covered (Principle 6)?
 - **Originality:** Unique perspective or novel knowledge?
-- **Practical Value:** Actionable for experienced practitioners?
+- **Practical Value / Craft:** Actionable for experienced practitioners; concrete design/frontend/creative-coding work or usable OSS tools?
 - **Critical Thinking:** Challenges consensus or explores second-order effects?
 - **Niche Appeal:** Deep-dives into specialized topics?
 
 **Remove candidates that:**
-- Cover the same subject as a main journal theme (these should have been included in main or excluded entirely)
-- Are leftover content that didn't make the main journal due to quality, not due to being a different topic
+- Are **pure overflow** — the same angle on the same subject as a main theme, with no distinct treatment to add (these should have been in main or excluded)
+- Are leftover content that didn't make the main journal due to quality, not due to topic or coverage
 - Are basic tutorials or getting-started guides
 - Are pure speculation without substance
-- Are marketing material
+- Are marketing material (vendor product/model *announcements*; note a substantive OSS tool/skill/library release is NOT marketing material and may be kept)
 
 **Output format:**
 
@@ -73,7 +74,7 @@ The annex candidate list (`workdesk/curated_annex_journal_sources.md`) was alrea
 - [ ] APPROVED - Ready for STEP_06
 
 ---
-<!-- Review: check [x] to include, remove line to exclude. Target: ~25-35 articles. -->
+<!-- Review: check [x] to include, remove line to exclude. Target: ~25-35 typical, but NOT a cap — go higher when a coverage-gap rescue (Principle 6) warrants it; cycle 2026-12-12 ran to 49. -->
 
 - [ ] 050. https://...
   <!-- TerraformにClaude CodeとWezTerm + Hooksを組み合わせたインフラ自動化ワークフロー。Signals: annex_flag ⭐ standout_flag -->
@@ -100,7 +101,7 @@ Human review tasks:
 - [ ] Read each candidate and editorial comment
 - [ ] Check `[x]` on articles to include
 - [ ] Remove lines entirely for articles to exclude
-- [ ] Aim for ~25–35 final articles
+- [ ] Aim for ~25–35 final articles (typical, not a cap — run larger when a domain-coverage gap warrants, e.g. 49 in cycle 2026-12-12)
 - [ ] Check off "Human review completed" in Curation Status
 - [ ] Check off "APPROVED - Ready for STEP_06" in Curation Status
 

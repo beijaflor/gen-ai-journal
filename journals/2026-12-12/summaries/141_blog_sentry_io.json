@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:07:46.614231+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Sentryによる「ソフトウェア・ファクトリ」の管理：AIエージェント「Seer Agent」が正式リリース",
+    "url": "https://blog.sentry.io/babysitting-the-software-factory-with-sentry/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "SentryはAIエージェント「Seer Agent」の一般提供と、CLIの全面刷新を含む、ソフトウェア開発の自動化を支援する新機能を発表しました。",
+    "summaryBody": "Sentryは、AIが自律的にコードの修正やレビューを行う現代の「ソフトウェア・ファクトリ」において、適切なシグナルを選別し問題を解決するための新機能を発表しました。\n\n### Seer Agentの一般提供（GA）\n調査ツールとして始まったSeer Agentが、実行機能を備えて正式リリースされました。重複する問題の統合、古い問題のアーカイブ、ノイズの多いアラートの調整、所有権ルールの修正などを自動で行います。LinearやSupabase、Grafanaなどの外部ツールとの連携も強化され、より深いコンテキストに基づいた分析が可能です。\n\n### Sentry CLI v4への刷新\n従来の`sentry-cli`を`sentry`コマンドとしてゼロから再構築しました。TypeScriptによる書き直しが行われ、`sentry local`によるローカル開発環境でのSDKイベント確認や、深い動的補完、APIへの直接アクセス（sentry api）が可能になりました。\n\n### AIエージェントへの対応強化\nModel Context Protocol (MCP) サーバーの提供により、自前のAIエージェントがSentryのデータを活用してデバッグや修正を行える環境を整備しました。また、データの欠落や遅延をフラグ立てすることで、エージェントが誤った判断を下さないようテレメトリデータのコンテキストも強化されています。\n\n### 従量課金制の導入\nAI機能向けに「Seer Wallet」という従量課金システムを導入しました。各有料プランには毎月5ドルの無料クレジットが付与され、必要に応じて追加購入や使用量制限の設定が可能です。",
+    "topics": [
+      "Sentry",
+      "AIエージェント",
+      "オブザーバビリティ",
+      "デバッグ自動化",
+      "MCP"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 3,
+      "mainJournal": 90,
+      "annexPotential": 60,
+      "overall": 88
+    },
+    "originalTitle": "Babysitting the Software Factory with Sentry"
+  }
+}

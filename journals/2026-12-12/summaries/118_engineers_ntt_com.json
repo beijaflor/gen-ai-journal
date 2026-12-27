@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:13:44.121468+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "チームメンバーのAIエージェント利活用を安全に加速させるには？",
+    "url": "https://engineers.ntt.com/entry/202612-adventcalender-day11/entry",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Docker Sandboxes (sbx) と Agent Package Manager (APM) を活用し、MicroVMによる安全な隔離環境とチーム共通の開発ルールを両立させたAIエージェント導入手法を解説します。",
+    "summaryBody": "Claude CodeなどのAIエージェントを安全かつ効率的にチームへ導入するためのツールスタックと運用設計を紹介しています。\n\n- **Docker Sandboxes (sbx) による隔離**: MicroVM技術を用いてエージェントをホストから隔離し、ファイルアクセスや通信、認証情報の露出を厳密に制御します。\n- **kit を活用した環境の標準化**: OSテンプレートとツール類を workload と mixin に分離して定義することで、宣言的かつ再利用性の高いエージェント実行環境を構築します。これにより、必要な権限やツールを柔軟に組み合わせることが可能です。\n- **APM によるナレッジ共有**: Agent Package Manager (APM) を使い、チーム独自の Skills や Instructions をパッケージ管理します。これを sandbox 起動時に展開することで、全メンバーが同じバージョンの「チームの流儀」に基づいたエージェントを利用できるようになります。\n\nこの構成により、セキュリティリスクを抑えつつ、新人でも即座に最適化されたエージェントを活用できる開発体制を実現しています。",
+    "topics": [
+      "AIエージェント",
+      "Docker Sandboxes",
+      "APM",
+      "プラットフォームエンジニアリング",
+      "セキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

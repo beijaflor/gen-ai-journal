@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:27:36.837137+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか",
+    "url": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AnthropicやOpenAIらが提唱する、大量のAIエージェントが外部サービスとセキュアに連携するための新しい認可プロトコル「WAG」の仕組みと利点を解説する記事。",
+    "summaryBody": "Anthropicが発表した「Workload Authorization Grant (WAG)」は、AIエージェント（ワークロード）が外部のSaaSやMCPサーバーを利用する際の認可を簡素化・標準化する仕様です。従来のAPIキー方式やOAuth 2LOでは、エージェント数が増えるほど管理が煩雑になる課題がありました。WAGは、実行基盤が発行する短命のJWT（JSON Web Token）を用いてアクセストークンを取得する仕組みを採用しており、個別のエージェント登録を不要にしながら、接続先側でエージェントごとの細かな権限管理や個別の無効化を可能にします。クラウド固有の実装になりがちだった従来のWorkload Identity Federation (WIF)とは異なり、IETFへのドラフト提出を通じてベンダーを跨いだ相互運用性を目指している点が最大の特徴です。現在、Slackで動く「Claude Tag」のパブリックベータやDatadogのMCPサーバーなどで既に導入が始まっています。",
+    "topics": [
+      "Anthropic",
+      "WAG",
+      "AIエージェント",
+      "OAuth",
+      "サイバーセキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

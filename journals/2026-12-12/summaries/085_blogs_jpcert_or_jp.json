@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:21:49.037787+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI悪用攻撃インフラの追跡から見えた長期的対処の課題について",
+    "url": "https://blogs.jpcert.or.jp/ja/2026/12/midterm_report_aof_attacks.html",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIペンテストツール（AOF）を悪用した攻撃インフラの追跡から、極めて短期間で非活性化する攻撃の現状と、従来の被害報告ベースの対処モデルが抱える限界について考察しています。",
+    "summaryBody": "JPCERT/CCは、AIペンテストツール（Agentic Offensive Framework: AOF）を悪用した攻撃インフラの追跡・分析結果を公開しました。主な知見は以下の通りです：\n\n- **攻撃の自動化と柔軟性**: Artex等のツールにより、標的組織ごとに最適なアタックベクターをAIが探索し、認証不備やNデイ脆弱性を突く高テンポな攻撃が実行されています。\n- **インフラの短命化**: 攻撃サーバーは稼働から数日で攻撃を終え非活性化するため、被害報告を受けてからの対応では間に合わない現状があります。また、プロキシやVPNの併用、ワイルドカードDNSの利用も特徴的です。\n- **リソースの不正利用**: LLMジャッキング等で窃取されたAPIキーやクラウドリソースがAOFの基盤として悪用されているとみられ、攻撃をかなりの低コストで実行できるようになっています。\n- **防御のパラダイムシフト**: IoC共有やテイクダウンといった従来手法の効果が限定的になっており、攻撃者と防御側の「コストの非対称性」を意識した、通信経路での阻害やAI悪用防止策などの根本的な対処能力強化が求められています。",
+    "topics": [
+      "AIセキュリティ",
+      "AOF (Agentic Offensive Framework)",
+      "Artex",
+      "インシデント対応",
+      "JPCERT/CC"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 94
+    }
+  }
+}

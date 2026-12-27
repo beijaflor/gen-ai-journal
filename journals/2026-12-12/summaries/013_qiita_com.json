@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-24T07:54:19.366596+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "BigQueryの行アクセスポリシーで作るAI Readyなデータ基盤｜5つの機能を検証",
+    "url": "https://qiita.com/s-kato-iret/items/c507a7ac71cf39eb12b8",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "BigQueryの行アクセスポリシーやポリシータグを活用し、AIエージェントが利用者の権限に応じて適切なデータにのみ安全にアクセスできるデータ基盤の構築手法を5つの観点で検証した解説記事。",
+    "summaryBody": "AIエージェントに社内データを利用させる際、AI側で個別に制限をかけるのではなく、BigQuery側でガバナンスを一元管理する「AI Readyなデータ基盤」の構築手法を解説しています。主な検証内容は以下の5点です。(1)行アクセスポリシーによる部署単位の行フィルタリング、(2)ポリシータグ（列レベルセキュリティ）による個人情報保護、(3)承認済みビューを用いた元データ隠蔽、(4)データセット単位のIAM制御、(5)Knowledge Catalogによるメタデータ管理と自然言語検索。具体的には、利用者本人のOAuth認証でクエリを実行する構成を前提とし、SESSION_USER()関数を用いた動的なアクセス制御や、実装時につまずきやすいポイント（ポリシー未該当者の挙動、bqコマンドの仕様など）について、コード例とコンソール画面を交えて詳しく説明しています。",
+    "topics": [
+      "BigQuery",
+      "Google Cloud",
+      "データガバナンス",
+      "行レベルセキュリティ",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 25,
+      "overall": 92
+    }
+  }
+}
