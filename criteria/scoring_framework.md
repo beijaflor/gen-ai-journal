@@ -150,13 +150,14 @@ Simple average of all 5 dimensions × 20
 - **50-69**: Possible annex inclusion - Consider for annex if main journal rejected
 - **0-49**: Low annex-potential score — but NOT an automatic exclusion (see caveat)
 
-> **Caveat (v5, 2026-12-28):** `annexPotential` is a weak signal and must NOT be
-> used as a hard gate. A low score does not disqualify an article the main journal
-> has no thematic home for: cycle 2026-12-12 promoted 13 articles to the annex
-> whose `annexPotential` was mostly 8–20 (the model rated them main-journal
-> material; their shared signal was high `uniqueness`). Editorial judgment of
-> coverage and craft overrides the score — see
-> `criteria/annex_curation_criteria.md` Principles 2 & 6 and Pillar 4.
+> **Caveat (v5, 2026-12-28):** `annexPotential` must be **consulted but is NOT a
+> hard gate in either direction**. In cycle 2026-12-12 the annex pool ignored it
+> both ways: it dropped 030 (score 95), 034 (70) and 115 (65) — strong annex
+> candidates by this table — into omitted, while ~10 articles that were correctly
+> annex-worthy scored low (8–20; the model rated them main-journal material). So
+> sweep the **high-score omitted tail** back in, AND do not let a **low** score
+> veto a coverage/craft pick. See `criteria/annex_curation_criteria.md`
+> Principles 2 & 6 and Pillar 4.
 
 ### Quality Assurance Guidelines
 

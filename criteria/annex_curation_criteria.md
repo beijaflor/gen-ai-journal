@@ -29,12 +29,23 @@ The Annex Journal is a curated collection for readers seeking unique, non-obviou
     - **Why it's in the Annex:** To surface valuable knowledge from the long tail, giving readers access to ideas they wouldn't encounter in mainstream sources.
 
 4.  **Craft, Design & Creative Coding:**
-    - **What it is:** Frontend/UI and design-system work, generative and visual/creative coding, typography, game and art tooling, and "anti-slop" craftsmanship — including concrete OSS tools, skills, libraries, and hands-on how-tos a practitioner can actually use.
-    - **Why it's in the Annex:** This is high-craft, high-uniqueness work that the main journal's themes often don't house, and it is exactly the kind of "worth a look" catalog item the annex exists for. The **Zero-Hype Policy still applies** — a vendor *marketing* launch (a model/product announcement such as 164/094/092) is not a craft piece — but a substantive OSS tool, skill, or library release IS in scope (e.g. Crush 040, pixelcore 221, Valibot 128, the Qwen-SVG repo 007).
+    - **What it is:** *Concrete, usable artifacts and first-hand build logs* in frontend/UI, design systems, generative/visual/creative coding, typography, and game/art tooling — a repo, a skill, a font, a library, a release, or a hands-on case study with real numbers. The test is "can a practitioner use or learn from **this specific thing**," not merely "is it about design."
+    - **Why it's in the Annex:** This is high-craft, high-uniqueness work the main journal's themes often don't house, and it is exactly the "worth a look" catalog item the annex exists for.
+    - **Guards (so this pillar doesn't over-admit):** (i) a domain-*commentary* / opinion essay ("craftsmanship matters in the AI era") is **not** auto-admitted by this pillar — it must still earn its place under Pillar 1/2 (insight/critique); (ii) the **Zero-Hype Policy** still excludes vendor *marketing* launches (model/product announcements such as 164/094/092). In scope (2026-12-12): Crush 040, pixelcore 221, Valibot 128, the Qwen-SVG repo 007, the CSS-migration build log 152, the freee case study 064.
 
 ## Note on the AI `annexPotential` score
 
-A low `annexPotential` score does **not** preclude annex inclusion. Several of the 2026-12-12 additions scored low on it (the model rated them main-journal material: mainJournal 85–92 / annexPotential 8–20); their shared signal was high `uniqueness` (5) and belonging to a domain no main theme covered. Editorial judgment of coverage and craft (Principles 2 and 6 and Pillar 4) overrides a low `annexPotential`. See `criteria/scoring_framework.md` for the score definitions.
+The `annexPotential` score must be **consulted, but it is not a hard gate in either direction.** In cycle 2026-12-12 the candidate pool ignored it both ways:
+- It **dropped** 030 (`annexPotential` 95), 034 (70) and 115 (65) — articles this score flags as *strong* annex candidates — into omitted.
+- Most of the other additions scored *low* (8–20; the model rated them main-journal material, `mainJournal` 85–92). Their shared signal was high `uniqueness` (median 5, though five of the 13 scored 4) plus belonging to a domain no main theme covered.
+
+So: (a) always sweep the **high-`annexPotential` tail** of the omitted pool back in; (b) a **low** `annexPotential` does not preclude inclusion when coverage/craft applies (Principles 2, 6, Pillar 4). See `criteria/scoring_framework.md` for the score definitions.
+
+## Note on the 2026-12-12 cohort (the 13 are not one rule)
+
+The 13 articles added that cycle split into two groups, admitted by different principles — do not force them into one:
+- **Nine** (007/221/034/030/152/064/048/128/040) are the **coverage-gap craft rescue** above (Principle 6 + Pillar 4): concrete, usable artifacts/build-logs in a domain the themes left uncovered.
+- **Four** were admitted under existing principles: 071 and 088 as main-theme **complements** (Principle 2 — a concept-beyond, a history), and 078 and 115 as **reflective/niche** pieces (Pillar 3 / the satirical-framing rule). These are one-offs, not evidence for a broad rule.
 
 ---
 
