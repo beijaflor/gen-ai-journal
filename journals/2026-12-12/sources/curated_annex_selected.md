@@ -5,8 +5,9 @@
 > The PUBLISHED annex is a flat catalog (curator's choice; see curated_annex_journal_sources.md);
 > these sections are a working grouping for writer prompts and are finalized at the STEP_07/08 gate.
 > 2026-12-28: sections 7-9 (13 articles: 007/221/034/030/152/064/048/128/040/071/088/078/115) added
-> to the annex on human direction (user-supplied list). Rationale: rescue a strong content domain the
-> week's main themes left uncovered (frontend/design/creative-coding) plus adjacent/reflective pieces.
+> to the annex on human direction (user-supplied list). Inferred rationale (Claude's, not the user's
+> stated words): rescue a strong content domain the week's main themes left uncovered
+> (frontend/design/creative-coding) plus adjacent/reflective pieces.
 > See criteria/annex_curation_criteria.md (coverage-gap principle).
 
 ## 1. トークン効率と生産性指標

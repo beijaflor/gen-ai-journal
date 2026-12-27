@@ -303,3 +303,7 @@ AIがコードを量産する裏側で、人間の労働と尊厳に何が起き
 - [ ] STEP_05 (Curate Annex) — build the catalog from the pool (advisor gate)
 - [x] STEP_07 (Assembly strategy) — appended; awaiting advisor gate flip
 - [ ] Carry forward theme introductions to STEP_08 (Assembly)
+
+---
+
+**ADDENDUM (2026-12-28, post-approval, human-directed — does not alter the approved plan above).** On human direction, 13 articles were promoted omitted→annex (annex 36→49, omit 149→136; main 37 / total 222 unchanged): 007/221/034/030/152/064/048/128/040 + 071/088/078/115. This supersedes two earlier plan notes: the Qwen-SVG dedup (line ~190: 007 is now kept alongside 102, differentiated) and restores 088 (noted annex-bound at line ~60 but dropped when the executed 36-entry pool was built). Annex criteria updated v4→v5 (coverage-gap rescue + craft pillar + complementarity). See PR #256 and `criteria/annex_curation_criteria.md`.

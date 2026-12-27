@@ -89,9 +89,10 @@
 
 ## Added 2026-12-28 on human direction (+13)
 
-Rescue of a strong content domain the week's seven main themes left uncovered
-(frontend / design / creative-coding) plus adjacent (software-factory) and
-reflective/satirical pieces. User-supplied list; see
+User-supplied list of 13 URLs to add. **Inferred rationale** (Claude's, not the
+user's stated words): rescue a strong content domain the week's seven main themes
+left uncovered (frontend / design / creative-coding) plus adjacent
+(software-factory) and reflective/satirical pieces. See
 criteria/annex_curation_criteria.md (coverage-gap principle).
 
 - [x] 007. https://github.com/QwenLM/Qwen-SVG
