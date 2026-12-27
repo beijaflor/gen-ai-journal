@@ -1,9 +1,13 @@
 # Curated Annex Journal Sources (Selected) - 2026-12-12
 
 > Final annex selection approved at STEP_05 gate (advisor, autonomous mode, cycle 2026-12-12).
-> 36 articles / 8 working sections. Downstream source of truth for annex (partition, STEP_06/08/09/10).
+> 49 articles / 11 working sections. Downstream source of truth for annex (partition, STEP_06/08/09/10).
 > The PUBLISHED annex is a flat catalog (curator's choice; see curated_annex_journal_sources.md);
 > these sections are a working grouping for writer prompts and are finalized at the STEP_07/08 gate.
+> 2026-12-28: sections 7-9 (13 articles: 007/221/034/030/152/064/048/128/040/071/088/078/115) added
+> to the annex on human direction (user-supplied list). Rationale: rescue a strong content domain the
+> week's main themes left uncovered (frontend/design/creative-coding) plus adjacent/reflective pieces.
+> See criteria/annex_curation_criteria.md (coverage-gap principle).
 
 ## 1. トークン効率と生産性指標
 
@@ -47,7 +51,29 @@
 - [ ] 209. https://blog.ja.dev/entry/blog/2026/12/08/claude-code-video-editing
 - [ ] 102. https://qwen.ai/blog?id=qwen-svg
 
-## 7. 著作権・経済・環境をめぐるデータ
+## 7. クリエイティブコーディングとビジュアル表現
+
+- [ ] 007. https://github.com/QwenLM/Qwen-SVG
+- [ ] 221. https://github.com/xikhar/pixelcore
+- [ ] 034. https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
+- [ ] 030. https://www.mixfont.com/experiments/slop-sans
+
+## 8. フロントエンド実装・デザインシステム・開発ツール
+
+- [ ] 152. https://garden.bradwoods.io/notes/ai/css-migration-using-ai
+- [ ] 064. https://developers.freee.co.jp/entry/design-system-claude-code-skills
+- [ ] 048. https://no-slop-ui.dev/
+- [ ] 128. https://valibot.dev/blog/how-valibot-schemas-are-finding-their-way-into-ai-and-developer-tooling/
+- [ ] 040. https://github.com/charmbracelet/crush/releases/tag/v1.0.0
+
+## 9. ソフトウェア開発の拡張と内省
+
+- [ ] 071. https://zenn.dev/nrs/articles/59993f1865031b
+- [ ] 088. https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory
+- [ ] 078. https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+- [ ] 115. https://25ch.jp/thread/2314
+
+## 10. 著作権・経済・環境をめぐるデータ
 
 - [ ] 091. https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/
 - [ ] 156. https://ai-circular-economy.com/
@@ -56,7 +82,7 @@
 - [ ] 174. https://openai.com/ja-JP/index/how-much-water-and-electricity-does-ai-use/
 - [ ] 110. https://blog.ja.dev/entry/news/2026/12/10/ai-osusume-survey-2026-11
 
-## 8. AIと社会・自由・個人の視点
+## 11. AIと社会・自由・個人の視点
 
 - [ ] 032. https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html
 - [ ] 087. https://teleport.jp/dataiscity/feature-meta-muse/

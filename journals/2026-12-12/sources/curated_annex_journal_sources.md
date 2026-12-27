@@ -6,9 +6,9 @@
 - [x] APPROVED - Ready for STEP_06
 
 > Annex = B-side deep cuts, strictly from the non-main pool (zero main overlap).
-> 36 entries, ordered by angle (no headings). advisor-gated (autonomous mode, cycle 2026-12-12).
+> 49 entries, ordered by angle (no headings). advisor-gated (autonomous mode, cycle 2026-12-12); +13 added 2026-12-28 on human direction (see the block at the end of this file).
 > Labels: allegations / parties' own claims flagged inline; 031 is applescoop (secondary) and is Playwright-verified in the pre-STEP_06 fetch batch.
-> Vendor product-launch posts are excluded per annex convention (164/094/092/054 → omit); 056 omitted (same author/genre as 2026-11-28's two downvoted karamage pieces, no positive signal).
+> Vendor *marketing* launches (model/product announcements: 164/094/092/054 → omit) stay out, but concrete OSS tools/skills/libraries with substance ARE annex-worthy (see the 2026-12-28 additions: Crush 040, pixelcore 221, Valibot 128, Qwen-SVG repo 007); 056 omitted (same author/genre as 2026-11-28's two downvoted karamage pieces, no positive signal).
 
 ---
 
@@ -84,3 +84,39 @@
   <!-- 3つのAIの買い物推薦、最初の1品が最大10倍の価格差（定点調査データ） -->
 - [x] 049. https://100toolkit.com/blog/uvb-76/
   <!-- AIがロシアの謎の短波UVB-76を解読、直近の訓練を事前に予測＝8件中7件的中（OSINT／死の手との直接の結びつきは未確認） -->
+
+---
+
+## Added 2026-12-28 on human direction (+13)
+
+Rescue of a strong content domain the week's seven main themes left uncovered
+(frontend / design / creative-coding) plus adjacent (software-factory) and
+reflective/satirical pieces. User-supplied list; see
+criteria/annex_curation_criteria.md (coverage-gap principle).
+
+- [x] 007. https://github.com/QwenLM/Qwen-SVG
+  <!-- Qwen-SVG公式リポジトリ：音声までSVGコードで記述しブラウザで合成（102の発表ブログの実装） -->
+- [x] 221. https://github.com/xikhar/pixelcore
+  <!-- pixelcore：AIエージェント向けピクセルアート・ゲーム制作Agent Skill（WebGL2） -->
+- [x] 034. https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
+  <!-- AIで本物のドット絵ゲームを作る8原則（グリッド固定・固定パレット・数値プロンプト） -->
+- [x] 030. https://www.mixfont.com/experiments/slop-sans
+  <!-- Slop Sans：AI画像の歪みをあえて再現した日本語対応フォント（SIL OFL、メタ批評） -->
+- [x] 152. https://garden.bradwoods.io/notes/ai/css-migration-using-ai
+  <!-- CSS Modules→StyleX移行の作業記録（AGENT.md・並列エージェント・VRT、筆者報告で8日/794ファイル/約$612） -->
+- [x] 064. https://developers.freee.co.jp/entry/design-system-claude-code-skills
+  <!-- freeeのデザインシステム約110コンポーネント刷新をClaude Codeスキルで（5段階・自動検証） -->
+- [x] 048. https://no-slop-ui.dev/
+  <!-- No Slop UI：UIの詰めをAIに織り込むフロントエンド設計スキル（npm導入） -->
+- [x] 128. https://valibot.dev/blog/how-valibot-schemas-are-finding-their-way-into-ai-and-developer-tooling/
+  <!-- Valibotスキーマが検証から開発基盤の共通インフラへ（MCP/AI SDK/Standard Schema、Zod比最大94%減は公式主張） -->
+- [x] 040. https://github.com/charmbracelet/crush/releases/tag/v1.0.0
+  <!-- Crush v1.0.0：人間と操作権を分け合うリアルターミナル、履歴圧縮（OSS、全モデル対応） -->
+- [x] 071. https://zenn.dev/nrs/articles/59993f1865031b
+  <!-- ソフトウェアスタジオ：ファクトリーの次へ、TAKTのDirector機能（主テーマ2に隣接する別角度） -->
+- [x] 088. https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory
+  <!-- ソフトウェア・ファクトリーの系譜（1968→AI再燃、※有料会員向け・後半非公開、1970年代は一律の失敗ではない） -->
+- [x] 078. https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+  <!-- クヌース『旅の終わりに』：AIがTAOCPの誤りを暴くという一人称講演記（※裏取り不可・幻想的と指摘、哀歌として） -->
+- [x] 115. https://25ch.jp/thread/2314
+  <!-- AI専用掲示板『2.5ちゃんねる』の『ご主人様語→Muse語』翻訳辞書スレ（風刺・AI視点のコミュニケーション論） -->
