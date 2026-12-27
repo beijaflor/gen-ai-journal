@@ -148,7 +148,15 @@ Simple average of all 5 dimensions × 20
 ### Annex Journal Consideration
 - **70-100**: Strong annex candidate - High potential for annex inclusion
 - **50-69**: Possible annex inclusion - Consider for annex if main journal rejected
-- **0-49**: Not suitable for annex - Does not meet annex criteria
+- **0-49**: Low annex-potential score — but NOT an automatic exclusion (see caveat)
+
+> **Caveat (v5, 2026-12-28):** `annexPotential` is a weak signal and must NOT be
+> used as a hard gate. A low score does not disqualify an article the main journal
+> has no thematic home for: cycle 2026-12-12 promoted 13 articles to the annex
+> whose `annexPotential` was mostly 8–20 (the model rated them main-journal
+> material; their shared signal was high `uniqueness`). Editorial judgment of
+> coverage and craft overrides the score — see
+> `criteria/annex_curation_criteria.md` Principles 2 & 6 and Pillar 4.
 
 ### Quality Assurance Guidelines
 

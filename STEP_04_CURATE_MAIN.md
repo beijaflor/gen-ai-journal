@@ -150,8 +150,10 @@ While reviewing and excluding articles from the main journal, also flag articles
 - Have an **extremely different point of view** from the main themes — too divergent to fit, but valuable as a contrarian or niche perspective
 - Are **too odd or unconventional** for the main journal's tone, but offer genuine insight
 - Cover a **completely different topic** from any main theme — not overflow from existing themes
+- Belong to a **strong content domain that no approved main theme covers** — e.g. a week whose themes are all backend/safety/infra leaves frontend/design/creative-coding work with no home. These high-signal, high-uniqueness pieces are *prime* annex candidates, not omit fodder (see `criteria/annex_curation_criteria.md` Principle 6). **Do a deliberate sweep:** list the domains the approved themes cover, then flag the best work sitting outside them.
+- **Complement** a main theme with a distinct treatment it lacks — a concrete tool/implementation, a hands-on case study with real data, a history/genealogy, a concept that extends the theme, or a reflective/satirical angle. (This includes substantive OSS tool/skill/library releases; it does *not* include vendor marketing launches.)
 
-**Important:** If an article covers the same subject as a main journal theme, it should either be included in the main journal or excluded entirely. It should NOT be flagged as an annex candidate. The annex is for genuinely independent topics, not for theme overflow.
+**Important:** Do **not** flag *pure overflow* — the same angle on the same subject as a main theme, left over only because the theme was full (that should be in main or excluded). But an article that merely *touches* a main theme's subject is still annex-worthy when it adds a treatment the theme lacks (Principle 2, Thematic Complementarity). The line to hold is overflow-vs-complement, not topic-overlap-vs-independence.
 
 Create `workdesk/curated_annex_journal_sources.md` with flagged candidates:
 
