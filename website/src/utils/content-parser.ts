@@ -313,6 +313,29 @@ export function getAllJournalDates(): string[] {
   }
 }
 
+/**
+ * Reads the ID-to-URL pairs from a journal's archived source lists, most trusted first.
+ * These are the original submitted URLs; the URL inside a generated summary can differ.
+ */
+export function getJournalSources(date: string): Array<{ id: string; url: string }> {
+  const read = (name: string) => {
+    const path = join(getJournalsPath(), date, 'sources', name);
+    if (!existsSync(path)) return [];
+    const entries = readFileSync(path, 'utf-8').matchAll(
+      /^\s*-\s*\[[ xX]\]\s*(\d+)\.\s*(https?:\/\/\S+)/gm
+    );
+    return [...entries].map(([, id, url]) => ({ id: id.padStart(3, '0'), url }));
+  };
+
+  const all = read('sources.md');
+  const curated = read('curated_annex_journal_sources.md');
+  const known = new Set(all.map(({ id, url }) => `${id} ${url}`));
+
+  // If an article was submitted twice, prefer the curated ID, but only when sources.md
+  // confirms it: some curated lists contain wrong IDs (e.g. 2026-01-20).
+  return [...curated.filter(({ id, url }) => known.has(`${id} ${url}`)), ...all, ...curated];
+}
+
 export function parseJournalByDate(date: string): JournalArchive | null {
   const journalsPath = getJournalsPath();
   const journalDir = join(journalsPath, date);

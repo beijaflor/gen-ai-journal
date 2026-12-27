@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import { linkAnnexTitles } from '@/utils/annex-links';
 import { resolveContentHref, withBase } from '@/utils/base-path';
-import { getAllJournalDates, parseJournalByDate } from '@/utils/content-parser';
+import { getAllJournalDates, getJournalSources, parseJournalByDate } from '@/utils/content-parser';
 import '@/styles/global.css';
 
 export async function getStaticPaths() {
@@ -41,7 +42,12 @@ const displayDate = new Date(date).toLocaleDateString('ja-JP', {
 });
 
 // Convert markdown to HTML (simple conversion for now)
-const htmlContent = journal.content
+const htmlContent = linkAnnexTitles(
+  journal.content,
+  journalData.summaries,
+  getJournalSources(date),
+  (id) => withBase(`/journals/${date}/${id}/`)
+)
   .replace(/^### (.+)$/gm, '<h3>$1</h3>')
   .replace(/^## (.+)$/gm, '<h2>$1</h2>')
   .replace(/^# (.+)$/gm, '<h1>$1</h1>')
