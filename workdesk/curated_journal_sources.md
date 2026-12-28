@@ -63,7 +63,7 @@ Theme-driven selection per the APPROVED editorial plan (workdesk/editorial_plan_
 - [ ] 001. https://www.anthropic.com/research/economic-index-december-2026-report
 - [ ] 222. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5842084
 
-## Theme 8: Gemini Helium・OpenAI Skydive・Claude Duetの投入と、Gemini agentの実機検証
+## Theme 8: Gemini Helium・OpenAI Skydive・Claude Duetが示すフロンティア製品の投入とGemini agentの二つの顔
 
 - [ ] 036. https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
 - [ ] 047. https://openai.com/ja-JP/index/meet-skydive/
