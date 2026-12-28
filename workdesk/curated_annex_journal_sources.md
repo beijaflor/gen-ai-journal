@@ -134,6 +134,9 @@ is set by the rule, not a target.
   <!-- E2EをAIに丸投げする前に型とリントでテスト層を自動検証。保守性の担保。ap=35 uq=5 mj=92 -->
 - [x] 083. https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/
   <!-- 確率的なAI出力を決定論的コード(不変条件)で検証・制限する「インバリアント・エンジニアリング」。堅牢化を概念面から補完。ap=15 uq=5 mj=92 -->
+- [x] 111. https://modulovalue.com/blog/bugs-in-a-verified-parser/
+  <!-- Anthropicの検証済みパーサー「Rattle」(main 037)に潜む3つのバグを第三者が指摘。"形式検証済み"の主張へのリアリティチェック=037の直接的な批判的補完(Principle 2)。 -->
+
 - [x] 038. https://engineers.ntt.com/entry/202612-cognium-world-model/entry
   <!-- NTTドコモビジネスの世界モデルCognium=決定論的計算でエージェントの「知ったかぶり」を排除。信頼性研究。ap=35 uq=5 mj=92 -->
 - [x] 026. https://agentic.tracebit.com/agents-play-games/

@@ -135,7 +135,6 @@
 - [x] 115. https://docs.cloud.google.com/gemini/platform/models/gemini/helium
 - [x] 114. https://news.ycombinator.com/item?id=50954030
 - [x] 113. https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc
-- [x] 111. https://modulovalue.com/blog/bugs-in-a-verified-parser/
 - [x] 110. https://dev.meta.ai/models/muse-video
 - [x] 109. https://www.anthropic.com/news/expanding-safeguards-ai-research
 - [x] 108. https://tech.layerx.co.jp/entry/hosting-fde-workshop-fy26

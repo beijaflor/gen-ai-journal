@@ -1,6 +1,6 @@
 # Curated Annex Journal Sources (Selected) - 2026-12-19
 
-<!-- 53 selected across 10 coverage-gap sections; see curated_annex_journal_sources.md for per-entry rationale. Curation gate: advisor stand-in 2026-12-19. -->
+<!-- 54 selected across 10 coverage-gap sections; see curated_annex_journal_sources.md for per-entry rationale. Curation gate: advisor stand-in 2026-12-19; 111 added at STEP_07 gate (promised annex complement of main 037). -->
 
 
 ## 1. フロントエンド・デザイン・UXの現在地
@@ -65,6 +65,7 @@
 - [x] 249. https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice
 - [x] 256. https://zenn.dev/levtech/articles/c022b2c9d5c019
 - [x] 083. https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/
+- [x] 111. https://modulovalue.com/blog/bugs-in-a-verified-parser/
 - [x] 038. https://engineers.ntt.com/entry/202612-cognium-world-model/entry
 - [x] 026. https://agentic.tracebit.com/agents-play-games/
 

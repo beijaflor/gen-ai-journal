@@ -15,7 +15,7 @@
 
 ## Identified Themes
 
-**8 main themes, 43 articles.** Titles follow `[2–3 named anchors]・[single verb][substantive topic phrase]`. Intros are flat and factual (no manufactured narrative; banned connectors avoided). Source-type is labelled where a piece is reporting / opinion / allegation / vendor-claim rather than primary.
+**8 main themes, 45 articles** (T3 and T7 each gained one at the STEP_04 curation gate — 235, 222; see Review Notes). Titles follow `[2–3 named anchors]・[single verb][substantive topic phrase]`. Intros are flat and factual (no manufactured narrative; banned connectors avoided). Source-type is labelled where a piece is reporting / opinion / allegation / vendor-claim rather than primary.
 
 ### Theme 1: kickflow・NTTデータ・Diniiが実践するチームスケールのAI駆動開発と「使われないスキル」問題
 
@@ -52,18 +52,18 @@ AIエージェントを個人の補助ではなくチームの開発プロセス
 
 ### Theme 3: abc予想のLean検証・Anthropic Rattle・Meta code-proofが進める形式検証と数学証明
 
-**Articles (IDs):** 150, 037, 066, 219, 271
+**Articles (IDs):** 150, 235, 037, 066, 219, 271
 
 **Theme Introduction (Japanese):**
-AIが関与した証明やコードを、人手の信頼ではなく機械的な形式検証で裏づける取り組みを扱う。数論の難問（ABC・モーデル・ファルティングス等）のLean 4形式化証明の独立検証ファイル（150、MIT・Sutherland教授が1,400万行超を精査）、Anthropicの検証済みシステム言語Rattle（037）、MetaのLeanによるC言語形式証明ツールcode-proof（066）、現場での形式手法の実践（219）、スウォーム開発にLean検証を組み込む試み（271）を並べる。
+AIが関与した証明やコードを、人手の信頼ではなく機械的な形式検証で裏づける取り組みを扱う。数論の難問（ABC・モーデル・ファルティングス等）のLean 4形式化証明の独立検証ファイル（150、MIT・Sutherland教授による、Alpöge・Anonymous・Claude帰属の41命題）と、それとは別個に公表されたOpenAI帰属のabc予想証明（11定理）の検証状況（235）という二つの異なる証明努力を並置する。あわせて、Anthropicの検証済みシステム言語Rattle（037）、MetaのLeanによるC言語形式証明ツールcode-proof（066）、現場での形式手法の実践（219）、スウォーム開発にLean検証を組み込む試み（271）を並べる。
 
 **Editorial Notes:**
 - 150: MIT公開の検証ファイル。Alpöge・Anonymous・Claudeによる41命題（＋追加62定理）のLean証明を複数カーネルで独立検証完了（一次・検証成果）。リード候補。
 - 037: Anthropic「Rattle」。Rustの操作性とバイナリレベルの形式検証を両立する研究用言語（ベンダー発表／研究）。パーサーのバグ指摘（111）はannexで補完。
-- 066: Meta「Leanified Hoare Logic」とcode-proofツール群（研究発表）。別記事053（同プロジェクトの公開告知）とは重複のため053はannex/omit。
+- 235: note解説（加藤文元）。**OpenAI帰属**のabc予想Lean証明（古典3＋有効6＋追加2＝11定理）のSutherland検証状況（一次解説）。150とは別個の証明努力。STEP_08注意：要約は「すべて通過」とするが、Sutherlandのページ（12/12時点）は MinimalFourTermException で**2件不合格**を示す→執筆時に補正。150と235の相互関係には触れない（両ページとも相手に言及していない）。
+- 066: Meta「Leanified Hoare Logic」とcode-proofツール群（研究発表）。GitHubリポジトリ053は066が公開する同一成果物のためomit（annexにも入れない）。
 - 219: kuniwak。Claude Code＋形式手法（CSP／モデル検査）でテスト設計工数を削減した実践（一次）。
 - 271: Google Cloud。Antigravityのスウォーム開発にLean 4形式検証を導入する手法（一次検証）。
-- **(除外)** 235（note解説「OpenAIによるabc予想の証明の検証」, ov98）は、150（Alpöge・Anonymous・Claude帰属）と同じSutherland検証を扱いつつ帰属を「OpenAI」とし、定理数も11 vs 41と食い違う。帰属が要約だけでは解消できないため**mainから除外**。annex化するなら原典確認で帰属を一本化してから（[[feedback_assembly_narrative]]）。
 
 ---
 
@@ -118,17 +118,18 @@ AIが次世代AIの開発を加速する局面での安全性とガバナンス�
 
 ### Theme 7: fast.ai・28卒就職氷河期・カイザー看護師ストライキに見るAI時代の労働・雇用と人間性
 
-**Articles (IDs):** 024, 238, 160, 257, 001
+**Articles (IDs):** 024, 238, 160, 257, 001, 222
 
 **Theme Introduction (Japanese):**
-AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄せずに記録する。自己決定理論から開発の方向性に警鐘を鳴らすfast.aiの論考（024）、AIが新人業務を代替し採用構造が変わると説く論考（238）、未検証AIの導入に抗議してストライキを計画するカイザー看護師（160）、効率化がかえって疲弊を生む逆説を社会的加速論で読む記事（257）、そしてAI露出職の失業・賃金低下は現時点では確認されないとするAnthropicの経済指標レポート（001）を扱う。
+AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄せずに記録する。自己決定理論から開発の方向性に警鐘を鳴らすfast.aiの論考（024）、AIが新人業務を代替し採用構造が変わると説く論考（238）、未検証AIの導入に抗議してストライキを計画するカイザー看護師（160）、効率化がかえって疲弊を生む逆説を社会的加速論で読む記事（257）を扱う。賃金については、集計指標ではAI露出職の失業・賃金低下は現時点では未確認とするAnthropicの経済指標レポート（001）と、新規採用の初任給に限れば露出職で最大9%の相対的低下が観測されるとする実証研究（222）を、測る対象が異なるものとして並べて示す。
 
 **Editorial Notes:**
 - 024: fast.ai。自己決定理論（有能感・自律性・関係性）からAI開発の方向性に警鐘を鳴らす論考（専門分析）。リード候補。
 - 238: 日経COMEMO。AIが新人業務を代替し28卒以降の採用が激変すると説く（**オピニオン／論考**）。
 - 160: Fox40。カリフォルニアのカイザー看護師が未検証AI導入に抗議しストライキを計画（**計画段階の報道**。実施済みではない）。
 - 257: 社会学者ハルトムート・ローザの「社会的加速」でAI時代の疲弊を分析する論考。
-- 001: Anthropic経済指標レポート（**一次データ**）。AI露出産業で生産性が加速する一方、失業・賃金低下は現時点では未確認、CS専攻の入学は約20%減。日本の採用に関する論考238（オピニオン）と、米国の一次データである001を並べ、「今後激変する」側と「まだ主要指標には表れていない」側の双方を示す（対象地域・情報種別が異なる点に留意）。
+- 001: Anthropic経済指標レポート（**一次データ**、米国・集計指標）。AI露出産業で生産性が加速する一方、失業・賃金低下は現時点では未確認、CS専攻の入学は約20%減。238（日本・採用オピニオン）と並べ「今後激変する／まだ主要指標に表れていない」の双方を示す（対象地域・情報種別が異なる点に留意）。
+- 222: SSRN実証研究「The Wage Effects of Generative AI」（**一次データ／学術**）。ChatGPT登場後、AI露出職の**新規採用の相対初任給**が約6%→2026年初頭に9%低下。企業の導入前から（将来代替の予見・外部選択肢悪化・モノプソニー）生じる点が肝。001（集計指標）とは測る対象が異なるので「矛盾」ではなく別レイヤーとして並置。STEP_08で数値を原典確認。
 
 ---
 
@@ -152,11 +153,11 @@ AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄
 ## Highlight Draft ("今週のハイライト")
 
 **今週の主な話題:**
-この週のジャーナルは、AIエージェントが個人の道具からチームの開発プロセスへと組み込まれた実践報告を中心に置く。kickflow・NTTデータ・Diniiらの事例は、ループエンジニアリングやプロセス再設計が自社の計測値とともに語られる段階に入ったことを示す。まつもとゆきひろ氏が自らを開発ループから外す極端な事例（067）を扱うほか、共有スキルがなぜ使われないのかという構造的な異論（041）も併置する。
+この週のジャーナルは、AIエージェントが個人の道具からチームの開発プロセスへと組み込まれた実践報告を中心に置く。kickflow・NTTデータ・Diniiらの事例は、ループエンジニアリングやプロセス再設計が実践段階に入ったことを示す（うちkickflow・Diniiは自社の計測値を伴う）。まつもとゆきひろ氏が自らを開発ループから外す極端な事例（067）を扱うほか、共有スキルがなぜ使われないのかという構造的な異論（041）も併置する。
 
-設計の面では、チャットの1ターンを使わず構造化された判定を返す「判定API／モデル」が、各社の具体例として現れた（217/063/072/297）。信頼性をめぐっては、公開ベンチマークへの懐疑（117/156）、AIエージェントのサプライチェーン・設定ファイル攻撃（203/163/058）、形式検証・数学証明による機械的な裏づけ（150/037/066）という異なる方向の動きを扱う。
+設計の面では、チャットの1ターンを使わず構造化された判定を返す「判定API／モデル」が、各社の具体例として現れた（217/063/072/297）。信頼性をめぐっては、公開ベンチマークへの懐疑（117/156）、サプライチェーン・設定ファイル・ベンダ出荷挙動といった新たな攻撃面（203/163/058）、形式検証・数学証明による機械的な裏づけ（別個の二つの証明検証150/235、検証言語・ツール037/066）という異なる方向の動きを扱う。
 
-ガバナンスの層では、事前学習データと不整合の研究（054）、エージェントのスケーリングの実証主張（169）、元社員の告発（131）という立場の異なる主張を、評価を加えずに並べる。社会の層では、労働・雇用・人間性への反応（024/238/160/257）と、まだ主要指標には表れていないとする一次データ（001）を対置する。フロンティアモデルの投入は、各社の発表に加えてGemini agentの発表（049）と実機検証（245）を対にして扱う。
+ガバナンスの層では、事前学習データと不整合の研究（054）、エージェントのスケーリングの実証主張（169）、元社員の告発（131）という立場の異なる主張を、評価を加えずに並べる。社会の層では、労働・雇用・人間性への反応（024/238/160/257）に加え、賃金を集計指標（001＝変動は未確認）と新規採用の初任給（222＝露出職で最大9%低下）という異なる対象で並べて示す。フロンティアモデルの投入（036/047/206/112）は横並びに置き、同名のGemini agentについては消費者向けの発表（049）と業務向けの実機記事（245）という二つの視点として示す。
 
 **Key Points to Cover:**
 1. チームスケールのAI駆動開発（計測付き実践）と、その死角（041 使われないスキル／067 人をループから外す極端）
@@ -199,11 +200,66 @@ AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄
 ---
 
 ## Theme Coverage Summary
-- Main Journal: **43 articles across 8 themes** — T1:6, T2:5, T3:5, T4:5, T5:6, T6:5, T7:5, T8:6. (Sizes follow merit; the pool is unusually large/strong — 29 pieces scored ≥95, so main runs to the upper end of the 30–40 target.)
-- Annex Journal: ~25–35 (finalized at STEP_05 from the coverage-gap table above).
-- Omitted: remainder (~230; near-duplicate vendor launches, low-uniqueness how-tos, overflow, off-topic 210).
+- Main Journal: **45 articles across 8 themes** — T1:6, T2:5, T3:6, T4:5, T5:6, T6:5, T7:6, T8:6. (Sizes follow merit; the pool is unusually large/strong — 29 pieces scored ≥95, so main runs to the upper end of the 30–40 target.)
+- Annex Journal: **53** across 10 coverage-gap sections (finalized at STEP_05; `curated_annex_selected.md`).
+- Omitted: **204** (near-duplicate vendor launches, low-uniqueness how-tos, overflow, off-topic 210). Partition: 45+53+204=302. ✓
 
 ---
+
+## ASSEMBLY STRATEGIES
+
+<!-- One ### block per main theme, in curated_journal_sources.md order (T1..T8). gen_writer_prompts.py pairs these to themes BY POSITION — keep 8 blocks in order. Patterns: patterns/assembly/. Grounded in the actual article bodies (no manufactured narrative; see [[feedback_assembly_narrative]] [[feedback_editorial_tone]]). -->
+
+**Global rules (carry into every writer prompt):**
+- すべての transition を実際の記事内容に根拠づける。因果・対比のリンクを捏造しない（[[feedback_assembly_narrative]]）。
+- 記事はありのままに提示。intro で誇張や作り話の緊張を作らない（[[feedback_editorial_tone]]）。
+- ベンダー主張は主張として明示。独立評価・一次データと区別する。
+- `curated_journal_sources.md` の並びが正。本節は並べ替えでなく"役割"を記述する。
+- STEP_08 の verify リスト（Review Notes内）の補正を各 fragment に反映する。
+
+### Theme 1 — Progressive-Sequence（チーム実践→設計論→極端例→懐疑）
+- **順序と役割:** 013（kickflow・毎朝のPR自動生成、Datadog APMで効果測定、半年190本＝計測付きチーム事例、リードに）→ 175（Dinii「Dino」公開初週で新規PRの約45%＝別のチーム事例・自社計測）→ 259（NTTデータ30人超・設計書127/決定293、"レビューのボトルネック化"という次の課題まで＝さらに別のチーム事例）→ 069（Devin中心の3層ループ設計論）→ 067（まつもとゆきひろ・1行も書かない極端な運用、1日最大520PRをゲートで捌く）→ 041（共有SKILL.mdがなぜ使われないかの構造分析）。
+- **つなぎ:** 共通軸は「AIの生成速度を前提に開発プロセス（特にレビュー・知識共有）を作り替える」。013・175・259は別々のチーム事例として「別のチームでは」で並べ、相互に裏打ちさせない。259→069で設計論に、069→067で個人の極端な運用に、067→041で"共有の難しさ"に移る。SKILL.mdは069（Git管理のSKILL.mdへ業務知識を分離）と041（共有SKILL.mdの腐敗）が各自で言及する点のみ接続し、それ以上の物語は足さない。
+- **エディター声:** 各事例の計測値（190本／45%／127・293）はそのまま引用し、誇張しない。
+
+### Theme 2 — Multi-Perspective（1つの概念・複数ベンダー、実利の1本を先頭に）
+- **順序と役割:** 217（kickflow・PR影響度判定をOpenAI Decisions APIへ置換しコスト約600分の1・26秒→1秒＝"なぜ効くか"の実利アンカー）→ 063（Google「Gemini Decision 2」）→ 072（NVIDIA「Nemotron 3.5 Decision」8B・18ms）→ 297（GitHub Copilot「Decision models」`--decision`）→ 282（Gemini Decisions APIで危険なツール呼び出しを確率判定して止める＝応用のもう一面）。
+- **つなぎ:** 「文章生成ではなく選択肢から直接確率を返す"判定器"」という共通の技術的性質で束ねる。217で実利を見せ、063/072/297で各社の出し方を並べ、282で"判定器を危険操作の安全弁に使う"応用に着地。各社の数値（レイテンシ・価格・出力トークン0）は各社の自己申告として併記し、優劣の順位づけはしない。
+
+### Theme 3 — Multi-Perspective（カスタム: 数学→ツール→現場のスコープ進行。150と235は非連結）
+- **順序と役割:** 150（MIT・Sutherlandによる、Alpöge・Anonymous・Claude帰属の41命題のLean検証）→ 235（それとは別個の、OpenAI帰属abc予想証明11定理の検証状況）→ 037（Anthropic「Rattle」＝検証済みシステム言語）→ 066（Meta「code-proof」＝LeanでC言語を形式証明）→ 219（コインチェックの形式手法実践・CSP/Isabelle）→ 271（AntigravityスウォームにLean spec checkを組込む）。
+- **つなぎ:** 「AIが関与した証明・コードを機械検証で裏づける」。150と235は"二つの独立した証明努力"として並べるだけに留め、相互関係は書かない（両ページとも相手に言及していない）。数学（150/235）→言語・ツール（037/066）→開発フロー（219/271）へと検証対象を降ろしていく。
+- **STEP_08注意:** 235は両方の事実を併記する（一方を訂正扱いにしない）。(a) 古典3＋有効6＋SharpHigherABC、およびMinimalFourTermExceptionの証明項を、各独立カーネル（nanoda/con-leche/con-ron）が受理＝「すべて通過」は妥当。(b) 別途、ComparatorがMinimalFourTermExceptionの補助命題で問題側/答案側の証明項不一致を検出し「2件不合格」＝カーネル結果とは別問題。出典: 加藤文元note（235）本文。
+
+### Theme 4 — Multi-Perspective（新しい攻撃面の複数facet＋報告統計の枠）
+- **順序と役割:** 203（PyPI `litellm`再侵害・`.pth`/`sitecustomize.py`で起動時自動実行、認証情報16カテゴリ窃取＝パッケージ経路）→ 163（AI Hulud・AIエージェントの設定ファイル(.claude/settings.json等)を汚染、約50アカウント385リポジトリ＝設定ファイル経路）→ 058（GitLab 19.2+がIssue等に`display:none`のAIコンテキストブロックをサイレント実装、既定無効化・削除方針＝**ベンダ出荷の挙動**であり"侵害"ではない）→ 015（AI前後の脆弱性**報告**を2万/4万件分析＝認証認可の発見率急増・不完全修正の多さ。**報告統計**であり被害規模ではない）→ 106（0day Rubbish/Plumb＝複数LLMで脆弱性を探索しFull Disclosure的に公開する**リサーチグループ**。攻撃"者"ではなく、精度・RESERVED止まりの限界も）。
+- **つなぎ:** 「AIエージェントが開発に入ったことで生じた攻撃面」を複数のfacetで見る（両義性でなく種類）。203→163→058は経路を変えて3種「別の経路としては」で並べる——ただし058はベンダ出荷の挙動であり"攻撃/侵害"と断定しない。015は「報告がどれだけ増えているかの統計」、106は「探索を自動化するリサーチ側（攻撃者ではない）」として置く。
+- **STEP_08注意:** 015の「2万件」(題)と「4万件サンプリング」(本文)を原典確認。203の侵害日付は2026/10/21と本文にあるので明記。
+
+### Theme 5 — Single-Focus（カスタム: 主張→複数ドメインの証拠→別種の信頼崩壊→処方箋）
+- **順序と役割:** 117（Hamel「嘘・大嘘・AIベンチマーク」＝公開ベンチマークの惨状という主張をリードに）→ 156（ReverseBench・13モデルの汚染/記憶をブラインド検証）→ 136（RadAIBench・放射線CTで最強でも81.4%に重大見落とし）→ 127（ArchEval・計算機アーキ設計、学習外の最新設計は超えられない）→ 048（検索の密輸＝AIが自説を通すためリサーチを歪める、別種の信頼崩壊）→ 125（ポストモーテムを自前Evalに＝前向きな処方箋で締める）。
+- **つなぎ:** 「公開スコアを鵜呑みにできない」を軸に、汚染（156）・ドメイン限界（136/127）・調査の自己汚染（048）と証拠を重ね、125の"自社タスクの評価系を作れ"で閉じる。各ベンチの数値はトレース根拠つきで扱う。
+- **STEP_08注意:** 156は要約に「13モデル・10研究機関」と「11社が0%」が併存。ReverseBenchリポジトリで内訳を確認してからモデル数/社数を書く。
+
+### Theme 6 — Debate-Contrast（カスタム: Anthropicの自己言明群↔元社員の批判。OpenAIの方針は独立に併置）
+- **順序と役割:** 【Anthropicの自己言明】054（事前学習データ由来の不整合＝安全研究）→ 240（AECIによる能力加速予測＝予測であって安全研究ではない）→ 169（43,000エージェント/コード変更90%超＝運用スケーリングの自社報告）→ 131（元Anthropic社員による同社のconductへの批判＝元社員の主張）。【別社】006（OpenAI・人間の理解を保つ3本柱＝別社の方針表明、独立に置く）。
+- **つなぎ:** 054/240/169をAnthropicの自己言明として続け、131を「同社に対する元社員の主張/批判」として当てる（006の反証ではない）。169・240は安全"研究"ではなく能力スケーリング/予測の自社報告として扱う。006は別社OpenAIの方針表明として独立に並べる。131は**主張（allegation）**と明示し断定しない。対立は評価を加えず残す。
+
+### Theme 7 — Progressive（心理→労働→データの対置）
+- **順序と役割:** 024（fast.ai・自己決定理論からAI設計への警鐘＝人間側の起点、リード候補）→ 257（効率化が逆に疲弊を生む＝社会的加速論）→ 238（28卒就職氷河期＝新人業務の消失・オピニオン）→ 160（カイザー看護師が未検証AIに抗議しスト計画＝現場の抵抗）→ 001（Anthropic経済指標・集計では失業/賃金低下は未確認）＋ 222（新規採用初任給は露出職で最大9%低下・実証研究）。
+- **つなぎ:** 個人の幸福（024/257）→労働構造と抵抗（238/160）→経済データ（001/222）へ降ろす。001と222は**測る対象が違う**（集計指標 vs 新規採用初任給）ので「矛盾」とせず別レイヤーとして並置。160は"計画段階"と明示。
+- **STEP_08注意:** 222の数値と「導入前から（予見）」の枠組みを原典確認。
+
+### Theme 8 — Multi-Perspective（投入の横並び→同名プロダクトの二視点で締め）
+- **順序と役割:** 036（Google「Gemini Helium」高速・低コスト）→ 047（OpenAI「Skydive」コンピュータ操作）→ 206（Anthropic「Claude Duet」正式提供）→ 112（Meta「Muse Glimmer 1.5」30Bオープン）＝今週の投入を横並びで（いずれもベンダー発表として扱う）→ 049（Geminiアプリの新エージェント＝消費者向け: 価格調査・電話・Google Pay、米/加/豪/韓）＋ 245（SoftBankによる同名Gemini agentのWorkspace統合・承認フロー・管理コンソールの実機記事＝業務向け）。
+- **つなぎ:** 「フロンティア各社の投入」を淡々と並べ、最後に049と245を"同名プロダクトの二つの視点（消費者向け発表と業務向け実機記事）"として置く——245は049の主張を検証しているのではなく、見ている機能が異なる点を明示する。クローン/ハンズオン（Skydive=011/118、Claude Duet=266、Muse=025/293、Rattle批判=111）はannexが担うと一言示す。発表の誇張はしない。
+
+## STEP_07 Assembly Plan Approval
+
+- [x] Phase 1: Pattern library read in full (`patterns/assembly/{single-focus,multi-perspective,progressive-sequence,debate-contrast}.md` + template + `feedback_assembly_narrative.md`; format precedent = `journals/2026-12-12/50_editorial_plan_2026_12_12.md`)
+- [x] Phase 2: Patterns selected/customized for all 8 themes (single patterns + "customized" notes, not slash-hybrids)
+- [x] Phase 3: Assembly strategies documented (8 `###` blocks above, position-matched to curated themes; `gen_writer_prompts.py` validated — 8 themes = 8 intros = 8 strategies, 8 main + 10 annex prompts, 0 missing summaries, 0 warnings)
+- [x] ASSEMBLY PLAN APPROVED - Ready for STEP_08
 
 ## Review Notes (advisor gate — autonomous mode)
 
@@ -234,11 +290,13 @@ AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄
 - **222 → T7** (生成AIの賃金影響, SSRN "The Wage Effects of Generative AI"). Body confirmed (not stale; 2022→early-2026 data). It measures **relative starting wages for new hires** (−6%→−9% via anticipation/monopsony), a *different quantity* than 001's aggregate indicators — place side by side, NOT as a contradiction. T7: 5→6.
 
 **STEP_08 live-verify list (writers see summaries, not source pages):**
-- **235**: the summary says the 11 theorems「検査をすべて通過」, but Sutherland's page (12/12 snapshot) shows「二件の不合格」— a comparator mismatch on MinimalFourTermException. Correct this when writing T3.
-- **222**: confirm the −6%/−9% figures and "before adoption / anticipation" framing against the paper; frame 001 vs 222 as different measures (aggregate vs new-hire starting wage).
+- **235** (state BOTH facts, not a correction; source = 加藤文元note本文, re-confirmed from the fetched copy): (a) all 11 theorems (古典3＋有効6＋SharpHigherABC＋MinimalFourTermExceptionの証明項) PASS the independent kernels nanoda/con-leche/con-ron → 「すべて通過」is accurate; (b) separately, the two Comparator runs stopped at MinimalFourTermException's auxiliary proposition (problem-side vs answer-side proof terms differ) = the「二件の不合格」, a different check that does not overturn the kernel pass. Sutherland's own abc page (math.mit.edu/~drew/abc/) was NOT fetched; attribute (b) to Kato's note.
+- **222**: posting date is inferred — fetch the SSRN page (abstract_id=5842084) and state the date in the text. Confirm the −6%/−9% figures and "before adoption / anticipation" framing; frame 001 vs 222 as different measures (aggregate vs new-hire starting wage).
 - **015**: title「2万件」vs body「4万件サンプリング」— confirm 原典.
 - **150**: summary's module/line counts (15 projects・100,327 modules) vs the page's own figures — confirm.
 - **160**: confirm the Kaiser nurses' 48h strike (12/21) actually went ahead.
+- **203**: body dates the compromise to 2026/10/21 — state the date.
+- **156**: summary says 13 models / 10 labs, then「11社」at 0% — check the ReverseBench repo before writing model/lab counts.
 
 **049/245 (T8)**: 049 = the Gemini **app** agent announcement (consumer, Agent tab); 245 = SoftBank's Workspace/admin-console hands-on of the same product line. Intro + notes corrected above.
 
