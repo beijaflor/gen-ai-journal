@@ -137,14 +137,14 @@ AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄
 **Articles (IDs):** 036, 047, 206, 112, 049, 245
 
 **Theme Introduction (Japanese):**
-主要各社のモデル・エージェント製品の投入を扱う。ベンダー発表は発表として扱う。Google「Gemini Helium」（036）、OpenAI「Skydive」（047）、Anthropic「Claude Duet」（206）、Metaのコーディング志向30Bオープンモデル「Muse Glimmer 1.5」（112）の各発表に加え、Google Workspace向け「Gemini agent」は発表（049）と、その自律実行・承認フローを検証した実機レポート（245）を対にして置く。他製品のクローン・ハンズオン（Skydive=011/118、Claude Duet=266、Muse=025/293）はannexで補完する。
+主要各社のモデル・エージェント製品の投入を扱う。ベンダー発表は発表として扱う。Google「Gemini Helium」（036）、OpenAI「Skydive」（047）、Anthropic「Claude Duet」（206）、Metaのコーディング志向30Bオープンモデル「Muse Glimmer 1.5」（112）の各発表に加え、Googleの新しい「Gemini エージェント」は、Geminiアプリでの発表（049＝Agentタブ、バックグラウンドでのWeb調査・購入等）と、Google Workspace／管理コンソール視点で自律実行・承認フローを検証した実機レポート（245）を対にして置く。他製品のクローン・ハンズオン（Skydive=011/118、Claude Duet=266、Muse=025/293）はannexで補完する。
 
 **Editorial Notes:**
 - 036: Google「Gemini Helium」。高速・低コスト・コーディング最適化の新モデル（ベンダー発表）。詳細ドキュメント（115）は重複。
 - 047: OpenAI「Skydive」。GPT-6搭載の高速コンピュータ操作インターフェース（ベンダー発表）。クローン続出（011/118）はannexで補完。
 - 206: Anthropic「Claude Duet」。メール・カレンダー連携のプロアクティブ型エージェント正式公開（ベンダー発表）。
 - 112: Meta「Muse Glimmer 1.5」。コンシューマーGPU/Macで動く30Bのエージェント・コーディング志向オープンモデル（ベンダー発表）。Museのハンズオン（025セキュリティ検証／293運用）はannexで補完。
-- 049: Google「Gemini エージェント」発表（ベンダー発表）。245と対で扱う。
+- 049: Geminiアプリの新「Gemini エージェント」発表（消費者向け、Agentタブ／バックグラウンド実行。ベンダー発表）。245とは同系統プロダクトを別視点で扱う。
 - 245: SoftBank。上記「Gemini agent」の自律実行・承認フロー・管理コンソールを実機検証（**一次検証**。発表に対する検証軸）。
 
 ---
@@ -222,6 +222,27 @@ AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄
 **Deferred to STEP_04 (before the curation gate):** read the remaining ~34 main bodies (dump to file) and reconcile intros; settle **150 vs 235** by fetching each page (the 12-12 notes record an OpenAI result verified by Sutherland "not Alpöge" — if these are two distinct proofs, 235 returns to T3 with its own attribution; membership change → curation gate); consider **222** (starting wages −9% in exposed occupations, contradicts 001's "no wage decline"; abstract-only) for T7 at the curation gate. Verify live at STEP_08: 015 件数(2万/4万), 160 strike実施状況.
 
 **Approval:** ✅ APPROVED by advisor gate (round 2). Ready for STEP_04.
+
+---
+
+### STEP_04 / Curation gate (2026-12-28, advisor stand-in)
+
+**Current authoritative main = 45 across 8 themes** (plan body above still reads 43 and its T3/T7 intros predate the two additions below; those intro bodies are reconciled at the STEP_07 gate per advisor). Counts: T1:6 T2:5 T3:6 T4:5 T5:6 T6:5 T7:6 T8:6.
+
+**Two deviations from the approved plan (ratified at the curation gate):**
+- **235 → T3** (abc予想のLean検証). The plan dropped 235 pending a check vs 150. A fetch of both source pages confirmed **two distinct proof efforts**: 150 = Alpöge–Anonymous–Claude (41 statements), 235 = OpenAI's abc proof (11 theorems). Distinct attribution/scope → complement, not duplicate. Describe them as separate efforts; neither page relates to the other. T3: 5→6.
+- **222 → T7** (生成AIの賃金影響, SSRN "The Wage Effects of Generative AI"). Body confirmed (not stale; 2022→early-2026 data). It measures **relative starting wages for new hires** (−6%→−9% via anticipation/monopsony), a *different quantity* than 001's aggregate indicators — place side by side, NOT as a contradiction. T7: 5→6.
+
+**STEP_08 live-verify list (writers see summaries, not source pages):**
+- **235**: the summary says the 11 theorems「検査をすべて通過」, but Sutherland's page (12/12 snapshot) shows「二件の不合格」— a comparator mismatch on MinimalFourTermException. Correct this when writing T3.
+- **222**: confirm the −6%/−9% figures and "before adoption / anticipation" framing against the paper; frame 001 vs 222 as different measures (aggregate vs new-hire starting wage).
+- **015**: title「2万件」vs body「4万件サンプリング」— confirm 原典.
+- **150**: summary's module/line counts (15 projects・100,327 modules) vs the page's own figures — confirm.
+- **160**: confirm the Kaiser nurses' 48h strike (12/21) actually went ahead.
+
+**049/245 (T8)**: 049 = the Gemini **app** agent announcement (consumer, Agent tab); 245 = SoftBank's Workspace/admin-console hands-on of the same product line. Intro + notes corrected above.
+
+**Annex**: 53 selected across 10 coverage-gap sections (`curated_annex_journal_sources.md`). Gate removed vendor launches (142/078/092/146/147) and the 066-duplicate 053; restored build-log/method/case pieces (011/083/186/076/062/031). Partition re-asserted before the STEP_05 approval flip.
 
 ---
 
