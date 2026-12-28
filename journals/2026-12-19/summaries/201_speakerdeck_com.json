@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:24:41.190947+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI駆動開発時代の品質保証",
+    "url": "https://speakerdeck.com/naonana777/aiqu-dong-kai-fa-shi-dai-pin-zhi-bao-zheng",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIによる開発加速で限界を迎える人間主体のレビュー体制を、専門AIエージェントによる多層評価と「ループエンジニアリング」による自己進化で再構築する次世代の品質保証戦略を提案する。",
+    "summaryBody": "本スライドは、AI駆動開発の進展に伴い、コード量とレビューコストが急増する課題への解決策を提示しています。主なポイントは以下の4点です。\n\n### レビューの限界とAIエージェントの導入\nAIによるコード生成が加速する一方、人間によるレビュー時間は倍増しており、これを解消するためにセキュリティ専門の「AWS Continum」や組織ルールを評価する「AWS DevOps Agent」といった専門AIの活用が必須となります。\n\n### 多層的な品質保証プロセス\n仕様を定義する「Kiro」、脆弱性を検知する「Security Agent」、リリース判定を行う「DevOps Agent」など、複数の役割特化型AIを連携させることで、人間が介在せずとも高度な品質担保が可能になります。\n\n### ループエンジニアリングによる自己進化\nAIが日中の利用ログから反省点を抽出し、オフライン環境で検証・改善を繰り返す「SkillOpt-Sleep」のような仕組みにより、AIエージェント自身が継続的に成長する「ループエンジニアリング」の重要性が説かれています。\n\n### 変化する人間の役割\n人間は一行ずつのコード確認（レビュー）から解放され、AIが評価するための「基準づくり（ポリシー、品質ゲートの設計）」や「フィードバックループの構築」へと役割がシフトしていきます。",
+    "topics": [
+      "AI駆動開発",
+      "品質保証 (QA)",
+      "ループエンジニアリング",
+      "コードレビュー",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 3,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 88
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:02:12.058273+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "【Gemini Computer use】画面の試験、スクショまで AI 任せにできる？",
+    "url": "https://qiita.com/TaichiYamasaki/items/39b9443b34e6751c0c70",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "GeminiのComputer use機能を活用し、Web画面の操作・証跡保存・テスト合否判定までをAIに一任する自動試験の可能性を実証したレポート。",
+    "summaryBody": "Google CloudのGemini 4 Hydrogenが持つ「Computer use」機能を用い、管理画面のUIテストを自律的に実行させる検証記事です。Playwright経由でブラウザ操作をモデルに委ね、画面のスクリーンショットを解析しながら「検索」「詳細表示」「ページ移動」などの試験項目を遂行させています。検証の結果、手順と期待値を与えるだけで、操作から判定、指定したタイミングでのエビデンス取得までが自動で行えることを確認しました。また、削除や保存といった破壊的操作においては、モデル自身の判断やプラットフォームの安全機能（require_confirmation）によって適切に停止・確認が求められる制御面も示されています。9項目（約4分）の試行で約0.5ドルというコスト感や、具体的なPythonコードも公開されています。",
+    "topics": [
+      "Gemini",
+      "Computer use",
+      "テスト自動化",
+      "Playwright",
+      "生成AI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:51:21.517015+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "インバリアント・エンジニアリング：AIと決定論的コードの境界を定義する",
+    "url": "https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "確率的なAIの出力を、決定論的なコード（不変条件）で検証・制限することで、ビジネスロジックの信頼性と安全性を担保する「インバリアント・エンジニアリング」の手法を解説する。",
+    "summaryBody": "AIを実務に組み込む際の最大のリスクは、モデルの出力が予測不可能で再現性がない点にある。本記事では、AI（確率的エンジン）と伝統的なソフトウェア（決定論的カーネル）の間に明確な境界を設ける「インバリアント・エンジニアリング」という設計思想を提唱している。主なポイントは以下の通り：\n\n1. **カオス圧縮と意図圧縮**: AIは複雑な非構造化データを構造化された「提案（Proposal）」へと圧縮し、一方で人間はビジネスルールを決定論的な「不変条件（Invariant）」として定義（意図圧縮）する。\n2. **エアロック・アーキテクチャ**: AIには直接的な実行権限を与えず、常に「決定論的カーネル」が不変条件に基づき提案を検証する。これにより、プロンプトインジェクション等の攻撃を受けても物理的な制限（支払い上限など）を突破させない仕組みを作る。\n3. **ライフサイクル管理**: AIがルールの下書きを行い人間が署名する「設計時のHITL（Human-in-the-Loop）」と、実行時に機械が自動で強制執行する「実行時のHOTL（Human-over-the-Loop）」を組み合わせる。\n\nこのアプローチにより、AIの柔軟性と伝統的コードの信頼性を両立させることが可能になる。",
+    "topics": [
+      "AI Engineering",
+      "Software Architecture",
+      "AI Governance",
+      "Reliable AI",
+      "Agentic Systems"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    },
+    "originalTitle": "Invariant Engineering: Fixing the Boundary Between AI and Deterministic Code"
+  }
+}

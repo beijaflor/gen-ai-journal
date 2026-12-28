@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:01:48.729106+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "DiscoverPhysics: 未知の物理法則を「発見」する能力を測定するLLMベンチマーク",
+    "url": "https://arxiv.org/abs/2605.26087",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "既存の知識の想起ではなく、シミュレーション空間での実験とデータ分析を通じて未知の物理法則をゼロから特定する能力を評価する新しいベンチマーク「DiscoverPhysics」が提案された。",
+    "summaryBody": "本研究は、大規模言語モデル（LLM）が単なる知識の丸暗記（リコール）ではなく、真の科学的推論を行えるかを検証するためのインタラクティブなベンチマーク「DiscoverPhysics」を導入した。このベンチマークは、現実とは異なる物理法則（分数乗の重力、隠れた暗黒物質、時間変動する相互作用など）を持つ22のシミュレーション環境で構成されている。LLMエージェントは実験の提案、軌道データの観察、物理法則の言語的説明、およびPythonによる実装のサイクルを繰り返し実行する。評価の結果、最先端モデルでも潜在的な構造（隠れた粒子など）の特定には苦戦しており、予測精度が高いモデルが必ずしも物理的な概念を正確に理解しているとは限らないことが明らかになった。また、オープンソースモデルと商用モデルの間には依然として科学的発見能力において大きな性能差が存在している。",
+    "topics": [
+      "LLMベンチマーク",
+      "AI for Science",
+      "科学的発見",
+      "物理シミュレーション",
+      "推論能力評価"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    },
+    "originalTitle": "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking"
+  }
+}

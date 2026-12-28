@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:09:04.569160+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
+    "url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "松尾研究所のエンジニアが、スライドや文章生成の品質向上のために12時間をかけて手動アノテーションを行い、独自の評価システム（Eval）を構築・検証した実践記録。",
+    "summaryBody": "LLMの評価システム（Eval）を実務に導入するための具体的なプロセスを解説した記事です。著者は「スライド生成」と「文章執筆」を題材に、自ら12時間を費やして1,120件のアノテーションを実施。収集したデータに基づき、改善箇所を指摘する「判定Skill」と出力を最適化する「生成Skill」を開発しました。技術的な工夫として、「単位苦労あたりの情報量」を最大化するために判定境界付近のデータを合成する手法や、専用のアノテーションUIの構築について触れています。検証の結果、Opus 5.5やGPT-6.2などの複数モデルで一定の改善が見られたものの、自動評価指標と人間の主観を完全に一致させることの難しさなど、実践的な知見が共有されています。",
+    "topics": [
+      "Eval",
+      "LLM",
+      "松尾研究所",
+      "アノテーション",
+      "スライド生成"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 18,
+      "overall": 94
+    }
+  }
+}

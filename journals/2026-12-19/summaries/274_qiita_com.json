@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:07:31.999006+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Code の使用量の上限に達しないために、検証してわかった節約の工夫",
+    "url": "https://qiita.com/ko-kawakami/items/a6b2cff27bc557f4e20c",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Claude Codeの利用上限（5時間/週制限）を回避するため、25種類の節約手法を実測検証し、コスト特性に基づいた具体的な運用・設定術を提案しています。",
+    "summaryBody": "Claude Codeの利用上限に達する主な要因が「会話の履歴の再送信」と「ツールの実行回数」にあることに着目し、コスト効率を最大化するための検証結果をまとめています。調査によると、上限の減少は単純なトークン数ではなく、モデルの価格（Sonnet vs Haiku）に依存するコストベースで計算されている可能性が高いことが判明しました。\n\n### 具体的で効果的な節約術\n- **タスクの集約**: 依頼を1回にまとめることでコストを約24%削減。\n- **モデルの使い分け**: 容易な作業にはHaikuを指定することでコストを89%削減可能。\n- **セッション管理**: 巨大なログを読み込ませた後は、`/compact`を利用するか新しいセッションに切り替える（コスト34〜56%減）。\n- **キャッシュの活用**: キャッシュの有効期限は1時間であり、長時間の休憩後はセッションの継続を慎重に判断する。\n- **設定の最適化**: `CLAUDE.md`の軽量化、`tool search`の維持、`.gitignore`による生成物の除外などが有効。\n\n一方で、「簡潔に答えて」などのプロンプトや、過度なパス指定、スクリーンショットの利用は期待ほどの効果がないか、逆にコストを増大させる結果となりました。",
+    "topics": [
+      "Claude Code",
+      "Anthropic",
+      "生産性向上",
+      "コスト最適化",
+      "AI開発ツール"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    }
+  }
+}

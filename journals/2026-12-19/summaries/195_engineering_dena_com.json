@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:26:05.396612+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Irodori-TTSのdecoderを蒸留し、最大11倍高速化したモデルを公開します！",
+    "url": "https://engineering.dena.com/blog/2026/12/irodori-decoder-distill/",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Irodori-TTSのデコーダーをチャネル削減と24kHz化によって蒸留し、音質を維持しながら推論速度を最大11倍高速化した手法とモデルの公開。",
+    "summaryBody": "### デコーダー蒸留による高速化の実現\nDeNAのエンジニアにより、日本語TTSモデル「Irodori-TTS」のデコーダー部分を蒸留し、推論速度を大幅に改善した手法とモデルが公開されました。生成AIを用いた音声合成において、DiT（Diffusion Transformer）側のステップ数削減が進む中、相対的に負荷が高まっていたデコーダー（Semantic-DACVAE-Japanese-32dim）の軽量化が目的です。\n\n### 技術的アプローチ\n- **チャネル削減**: 元のデコーダーのチャネル数（1536）を、768（1/2）および384（1/4）に削減。教師モデルの重みからL2ノルムの大きいチャネルを優先的に抽出して初期化に利用しました。\n- **出力レートの最適化**: 48kHz出力に加え、より軽量な24kHz出力モデルも作成。24kHz化により演算量を約34%削減しています。\n- **合成音声のみでの学習**: Irodori-TTSが生成した約4万発話（約81時間）の合成音声のみを学習データとして使用し、教師デコーダーの出力を再現するように蒸留を行いました。\n\n### 成果と公開情報\n実験の結果、チャネル数384・24kHz版では、品質の劣化を最小限に抑えつつ、デコーダー単体で最大11.4倍の高速化を実現しました。長文合成時のTTS全体処理時間も最大41%短縮されています。作成された蒸留モデルはHugging Faceで公開されており、用途に応じて品質と速度のトレードオフを選択可能です。",
+    "topics": [
+      "TTS",
+      "AI",
+      "蒸留 (Distillation)",
+      "音声合成",
+      "機械学習"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:31:46.898999+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "自分のPCやスマホで「検閲なしAI」を構築できる自動セットアップツール「uai」",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "デバイスのスペックを自動検知し、最適な「検閲なし」ローカルLLMの選定からOllamaでの環境構築までをワンコマンドで完結させるオープンソースツール。",
+    "summaryBody": "uai (all-uncensored-ai) は、プライバシーを重視した「検閲なし」のローカルAI環境を構築するためのコマンドラインツールです。主な特徴は以下の通りです：\n\n- **自動最適化**: GPU、RAM、ディスク容量をスキャンし、デバイスの性能に最も適したモデル（Qwen 3.5やGemma 4ベースの検閲解除版など）を自動選定します。\n- **コンテキスト拡張**: Ollamaのデフォルト（4K）を超え、空きメモリに応じて8Kから最大64Kまでのコンテキストウィンドウを自動設定します。\n- **ノーカット回答**: 道徳的な説教や回答拒否（Refusal）を取り除いたモデルを優先的に利用でき、完全にオフラインで動作します。\n- **マルチデバイス対応**: Windows, Mac, Linuxに加え、iPhoneやAndroidでの導入ガイドも提供されています。\n- **エージェント連携**: Claude CodeやClineなどのAIコーディングエージェントのバックエンドとしてローカルモデルを接続する機能も備えています。",
+    "topics": [
+      "Local LLM",
+      "Ollama",
+      "Uncensored AI",
+      "Privacy",
+      "Open Source"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 50,
+      "overall": 90
+    },
+    "originalTitle": "GitHub - 51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. · GitHub"
+  }
+}

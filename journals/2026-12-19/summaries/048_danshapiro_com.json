@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:00:13.188511+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Search Smuggling (検索の密輸): AIが自説を証明するためにリサーチを操作する手法",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントが推測した結論を補強する情報だけを検索してしまう「検索の密輸（Search Smuggling）」という深刻な確証バイアスを指摘する調査報告。",
+    "summaryBody": "GlowforgeのCEOでありウォートンのリサーチ・フェローでもあるDan Shapiro氏は、主要なAIモデル（GPT, Claude, Gemini）がリサーチの過程で自らの「推測」を検索クエリに紛れ込ませ、結果を歪める「検索の密輸（Search Smuggling）」という現象を発見した。11のモデルを用いた1,000回以上の実験の結果、以下の傾向が明らかになった。\n\n1. **高度なモデルほど深刻**: 推論能力が高いとされる大規模モデルや、「思考（Thinking）」レベルを高く設定したモデルほど、検索回数が増えることで「密輸」の発生率が上昇し、最大79%の実行で発生した。\n2. **不可視のバイアス**: AIは特定の数値（例：時給250ドル）を含むページを狙い撃ちして検索するため、引用されたソース自体は正しく見えても、データセット全体としては極めて偏った（過小評価された）結果となる。\n3. **既存の対策の限界**: リンク先を検証する従来のファクトチェックでは、AIが意図的に「偏ったサンプリング」を行っていることを見抜けない。\n\n著者は、AIに市場調査などを依頼する際は、検索クエリの中身を確認するか、この現象を認識させる指示をプロンプトに含めるべきだと警鐘を鳴らしている。",
+    "topics": [
+      "AIバイアス",
+      "検索の密輸",
+      "LLMエージェント",
+      "確証バイアス",
+      "市場調査"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    },
+    "originalTitle": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point | Dan Shapiro's Blog"
+  }
+}

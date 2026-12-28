@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:41:13.477264+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ポストモーテムこそが最良のエバルセット（評価データ）である",
+    "url": "https://www.lukasmarquardt.com/writing/your-postmortems-are-your-best-eval-set/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "公開ベンチマークが飽和する中、自社で実際に発生した障害履歴（ポストモーテム）や現場の修正フィードバックを、AIモデルやエージェントの真の性能を測る独自の評価セットとして活用すべきだと提唱している。",
+    "summaryBody": "AIモデルの進化により、MMLUやSWE-Bench Verifiedなどの公開ベンチマークは飽和しつつあり、自社固有のコードベースや運用環境における性能を予測できなくなっている。Vercelの事例では、公開タスクで100%近いスコアを出すモデルが、実際の製品欠陥に基づく非公開 Eval では数%まで急落した。筆者は、過去の障害報告（ポストモーテム）を「評価タスク」へ変換することを推奨する。具体的には、(1) 修正直前のリポジトリ環境、(2) 根本原因を伏せた初期の症状報告、(3) 期待される結果に基づく自動テスト、の3要素をパッケージ化する。これにより、既存のテストを潜り抜けた「現実の課題」に対してAIがどう振る舞うかを測定できる。また、運用中の人間による修正フィードバックを収集し続けることで、評価セットを継続的に強化できる。注意点として、git履歴からの解答リーク対策や、小規模なデータによる統計的ノイズへの理解が必要だが、運用で得た「古傷」を評価基盤に変えることこそが、次世代のエンジニアリングにおけるレバレッジとなる。",
+    "topics": [
+      "LLM Evaluation",
+      "AI Engineering",
+      "DevOps",
+      "Software Quality",
+      "Postmortems"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 94
+    },
+    "originalTitle": "Your Postmortems Are Your Best Eval Set"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:05:31.493790+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI Agent Platform Novaの紹介",
+    "url": "https://speakerdeck.com/yanolab/ai-agent-platform-nova-no-shoukai-remote-agent-battle-2026-12-15",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "メルカリが開発・運用するAIエージェント基盤「Nova」の、自律的なエージェント連携を支える設計思想と、セキュリティとスケーラビリティを両立するアーキテクチャの解説。",
+    "summaryBody": "本スライドは、メルカリ社内で活用されているAIエージェント実行基盤「Nova」の設計と戦略を詳説したものです。開発の背景には、ローカル環境でのエージェント実行における並列処理の限界や認証維持の困難さといった課題がありました。Novaはこれらを解決するため、1ジョブ1Podの隔離環境、ReBAC（関係ベースアクセス制御）による厳格な権限管理、およびEgress Gatewayでのトークン注入（Credential Injection）を採用し、エージェントに直接機密情報を渡さない安全な構成を実現しています。特筆すべきは「Agent Chaining」という設計思想で、エージェントの出力をイベントとして扱い、次のエージェントや人間の承認プロセスへ自律的に繋げる仕組みを構築しています。また、エージェント自身が利用統計やコストを分析して基盤を自己改善するサイクルについても言及されており、単なる実行環境を超えたプラットフォームとしての進化が示されています。",
+    "topics": [
+      "AI Agent",
+      "Platform Engineering",
+      "LLMOps",
+      "Security",
+      "Mercari"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

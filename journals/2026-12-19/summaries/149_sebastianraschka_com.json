@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:35:25.726347+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "LLMメモリ計算機 | Sebastian Raschka, PhD",
+    "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "Sebastian Raschka氏が開発した、LLMのアーキテクチャや量子化設定に基づいて推論に必要なGPUメモリ容量と生成速度を詳細にシミュレーションできる計算ツール。",
+    "summaryBody": "Sebastian Raschka氏による本ツールは、LLMの推論実行時に必要となるGPUメモリ量を、モデルの重み（Weights）とKVキャッシュの両面から正確に見積もることができます。Llama 3、Qwen 3、DeepSeek V3といった最新モデルのデータベースを備え、バッチサイズ、コンテキスト長、重みおよびKVキャッシュの精度（BF16/4-bit等）を調整することで、特定ハードウェアでの動作可否や生成速度（tokens/s）を算出可能です。特に、混合エキスパート（MoE）モデルにおけるアクティブパラメータ数と総パラメータ数のメモリ消費への影響や、Grouped-Query Attention (GQA) を考慮したKVキャッシュの計算式など、理論的背景も詳しく解説されており、実務的なGPU選定や運用設計に非常に有用なリソースです。",
+    "topics": [
+      "LLM",
+      "GPUメモリ",
+      "推論速度",
+      "量子化",
+      "KVキャッシュ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 30,
+      "overall": 95
+    },
+    "originalTitle": "LLM Memory Calculator | Sebastian Raschka, PhD"
+  }
+}

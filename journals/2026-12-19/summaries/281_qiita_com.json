@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:06:05.307014+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ADK で、ツールを自分で選ぶ AI エージェントを作る",
+    "url": "https://qiita.com/tkjaui/items/19084b14eaf5eb15dc2e",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "GoogleのAgent Development Kit (ADK) を活用し、Geminiが自律的にツールを選択・実行するAIエージェントの最小構成での実装方法を解説しています。",
+    "summaryBody": "GoogleのAgent Development Kit (ADK) を使用して、PythonでAIエージェントを構築する連載の第1回記事です。架空のパン屋のレビュー分析を題材に、単なるPython関数を「ツール」としてエージェントに登録し、Geminiがdocstringや型ヒントからツールの役割を理解して呼び出す仕組みを解説しています。ADKの利点として、関数の定義がそのままAIへの命令になる点や、組み込みのデバッグ用Web UI（adk web）による実行プロセスの可視化が挙げられています。また、AIに生の数値計算を任せず、集計処理はツール側で行うという設計の重要性についても、ダミーデータを用いた検証を通じて説明されています。",
+    "topics": [
+      "Python",
+      "ADK",
+      "AIエージェント",
+      "Gemini",
+      "Vertex AI"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 88
+    }
+  }
+}

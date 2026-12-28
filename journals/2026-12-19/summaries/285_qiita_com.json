@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:05:13.740876+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする #GitHub - Qiita",
+    "url": "https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "GitHub Copilotの新機能「PR artifacts」による検証エビデンスの管理と、レビュー指摘やCIエラーをAIが自動修正する「Agent Merge」の最新アップデート内容を網羅的に検証したレポート。",
+    "summaryBody": "2026年12月15日に発表されたGitHub Copilotの最新機能を実戦投入した検証記事です。主な内容は以下の2点に集約されます。\n\n1. **PR artifacts (Public Preview)**: PRに「Artifacts」タブを追加し、検証結果のMarkdownやHTMLレポート、スクリーンショットを直接添付できる機能です。GitHub CLI拡張(`gh pr-artifact`)やエージェント経由での公開手順、HTMLでのスクリプト実行制限、コミットが進んだ際の「Outdated」表示といった仕様上の注意点が詳しく解説されています。\n2. **Agent Merge**: CIの失敗やマージ競合に加え、人間のレビュー指摘やCode ScanningのアラートをCopilotが自動修正する機能です。実際にタイプミスによるCIエラーやレビューコメントへの反応を検証しており、修正が成功する場合と、意図が不明瞭でAIが修正を見送る場合の違い、消費されるAIクレジットの目安（1回15〜17クレジット程度）を明らかにしています。\n\n結論として、エージェントが作成したPRの確認コストを下げ、微細な修正をAIに任せることで、人間が本質的なレビューに集中できるワークフローの可能性を示唆しています。",
+    "topics": [
+      "GitHub Copilot",
+      "AIエージェント",
+      "コードレビュー",
+      "GitHub CLI",
+      "DevOps"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 5,
+      "overall": 94
+    }
+  }
+}

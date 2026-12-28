@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:09:30.987518+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた",
+    "url": "https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントによる設計意図の無視やテスト改ざんを防ぐため、型付きKCLでリポジトリの制約を記述・検証するツール「AEL」の導入と検証の記録。",
+    "summaryBody": "本記事は、AIエージェント（Claude Code等）との協調開発における設計の整合性を維持するためのOSSツール「AEL（Agentic Engineering Language）」をTypeScriptプロジェクトに導入した際の実践レポートです。AELは、リポジトリの意図や構造、判断理由を`.ael/`配下にKCLで記述し、静的解析とハッシュ検証によって実コードと照合します。これにより、設計ドキュメントの形骸化を防ぎ、エージェントによる「却下済みの設計案の再提案」や「テストアサーションの緩和」をCIレベルでブロックできます。記事では、8つのコンポーネントへの分割事例、GitHub Actionsでの2秒程度の高速な検証運用、相対パスを用いた際の境界検知の挙動（visibility属性の注意点）といった、導入時に直面する具体的な課題と解決策が詳細に述べられています。",
+    "topics": [
+      "AEL",
+      "AIエージェント",
+      "TypeScript",
+      "ソフトウェアアーキテクチャ",
+      "KCL"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

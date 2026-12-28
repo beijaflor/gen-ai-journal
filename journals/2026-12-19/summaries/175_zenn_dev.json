@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:29:45.246570+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "常時稼働エージェントを内製したら公開初週で PR 数が 2 倍になった",
+    "url": "https://zenn.dev/dinii/articles/labor-is-done",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "ダイニー社が開発した自律型AIエージェント「Dino」の導入により、エンジニアの認知負荷を下げつつ、週間PR数を2倍に増加させた技術構成と運用の全貌。",
+    "summaryBody": "ダイニー社は、全社員がプロジェクトを丸ごと任せられる社内用AIエージェント「Dino」を開発した。Dinoは単なるチャットインターフェースではなく、タスクの起票、進捗のHTML可視化、イベント駆動による自律実行などの高度な機能を備えている。\n\n主な技術的特徴は以下の通り：\n1. **UXの簡素化**: 窓口を1つに統合し、AI自身が判断・実行できることはユーザーに確認せず、実行後にレビューを行うことで意思決定の停滞を防ぐ。\n2. **動的トリガー**: AIが自身を呼び出すためのJavaScriptをサンドボックス内で生成し、特定のデプロイ完了などを検知してタスクを再開する仕組みを実現。\n3. **セキュリティ**: OAuth連携やサービスアカウントを使い分け、トークンの代わりにプレースホルダーを使用するプロキシ経由で認証情報を保護。\n\n公開初週には新規PRの約45%がDino経由となり、QAチームのテスト自動化などでも劇的な効率化を達成している。",
+    "topics": [
+      "AIエージェント",
+      "LLM",
+      "生産性向上",
+      "ソフトウェア開発",
+      "Dinii"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 96
+    }
+  }
+}

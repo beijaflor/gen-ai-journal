@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:15:31.129029+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
+    "url": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claude CodeとRemotionを組み合わせ、AIエージェントに動画制作・編集を任せることで、個人開発の負担となるリリース動画制作を自動化・効率化するワークフローの紹介。",
+    "summaryBody": "個人開発者TAKUYA氏（Inkdrop開発者）が実践する、AIを活用したアプリ紹介動画の自動生成プロセスについての解説です。これまでは手作業で行っていたリリース告知やマニュアル更新を、コードによる動画制作フレームワーク「Remotion」とAIエージェント「Claude Code」を組み合わせて効率化しています。\n\n主なワークフローは以下の通りです：\n1. **情報の集約**: MCPサーバー経由でInkdrop内の開発ノートをClaudeに読み込ませ、新機能の内容を把握させる。\n2. **プログラマブルな制作**: Remotionを用いてJS/TSで動画を記述し、複雑なアニメーションやマウス操作の描画をAIに書かせる。\n3. **アセットの再利用**: 過去の素材やマスコットキャラ「イヌさん」を活用。音声はGeminiのTTSモデルで生成し、ナレーションを自動化する。\n4. **AIによる編集**: 撮影した生素材のWhisperによる文字起こし、不要な空白のカット、背景合成などをエージェントに指示。 \n\n「センス以外は全部自動化する」を掲げ、フィードバックを繰り返すことでワークフロー自体を洗練させ、マーケティングの継続的なコストを下げる手法を提案しています。",
+    "topics": [
+      "Remotion",
+      "Claude Code",
+      "個人開発",
+      "AI動画生成",
+      "自動化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 95
+    }
+  }
+}

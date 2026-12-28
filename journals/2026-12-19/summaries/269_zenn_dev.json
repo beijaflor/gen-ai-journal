@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:08:35.978893+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+    "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Renovateと自作GitHub Actionの競合による無限ループが原因で、週末の25時間でVertex AIの利用料が15万円に達したトラブルの分析と対策の記録。",
+    "summaryBody": "TimeTreeのエンジニアによる、CIでのLLMコスト暴走に関するインシデントレポート。依存関係を更新するRenovateと、ライブラリを固定する自作のGitHub Actionが互いの変更を打ち消し合う形でforce-pushとCI実行の無限ループ（約1,600回）が発生した。この影響でテストに含まれていたLLM評価（Gemini）が約16.5万回実行され、約15万円の課金が発生。再発防止策として、`concurrency`による古いジョブの自動キャンセル、Bot作成のPRにおけるLLMテストのスキップ処理、Google Cloudの費用上限（spend cap）の設定など、多層的な防御策を導入した。LLMをCIに組み込む際のコスト管理と実行タイミングの設計の重要性を説いている。",
+    "topics": [
+      "GitHub Actions",
+      "LLM",
+      "Vertex AI",
+      "Renovate",
+      "コスト管理"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 5,
+      "overall": 94
+    }
+  }
+}

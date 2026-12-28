@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:29:32.346720+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントになぜAPIが必要なのか、そしてそれらをどのように接続すべきか",
+    "url": "https://www.apollographql.com/blog/why-ai-agents-need-your-apis",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "AIエージェントが実業務で成果を出すには、APIを単なるエンドポイントの集合ではなく、ガバナンスと型定義を備えた「グラフ層」として統合し、リアルタイムデータへの安全なアクセスを可能にすることが不可欠である。",
+    "summaryBody": "## AIエージェントのためのAPI管理戦略\nAIエージェントをデモレベルから実運用へ移行させるためには、ビジネスのリアルタイムデータを読み書きできるAPIとの連携が不可欠です。本記事では、既存のAPIを「AI対応（AI-ready）」にするための課題と、Apolloが提唱する「ガバナンスの効いたグラフ」による解決策を解説しています。\n\n### 既存アプローチの限界\n1. **ツールの乱立 (MCP Sprawl):** 個々のエンドポイントをツールとして公開すると、エージェントが適切なツールを選択できず、コンテキストを無駄に消費します。\n2. **手動構築の負担:** 特定タスク用にカスタムツールを都度作成すると開発が追いつかず、エージェント本来の柔軟性が失われます。\n\n### 統治されたグラフによる統合\nApolloは、既存のREST APIなどをグラフ層で統合し、単一の入り口を提供することを推奨しています。これにより、エージェントは自己記述的なスキーマを通じてAPIを理解し、必要なフィールドのみを効率的に取得できます。新機能「GraphOS Agent Services」は、ポリシー管理や監査機能を提供し、エンタープライズ環境での安全なエージェント運用を可能にします。",
+    "topics": [
+      "AIエージェント",
+      "API管理",
+      "GraphQL",
+      "MCP",
+      "Apollo GraphOS"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 3,
+      "mainJournal": 90,
+      "annexPotential": 70,
+      "overall": 88
+    },
+    "originalTitle": "Why AI Agents Need Your APIs, and How to Connect Them"
+  }
+}

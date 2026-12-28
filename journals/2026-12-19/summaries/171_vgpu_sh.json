@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:30:41.156751+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "vgpu: エージェント向けに設計されたWebGPUライブラリ",
+    "url": "https://vgpu.sh/",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "ブラウザとヘッドレスNode.jsの両方で動作し、TypeScriptのようにWGSLを扱えるエージェント向けWebGPUライブラリ。",
+    "summaryBody": "vgpuは、ブラウザとヘッドレスなNode.js環境の両方で一貫したレンダリングを可能にするWebGPUライブラリです。最大の特長は、WGSL（WebGPU Shading Language）をTypeScriptのようにモジュールとして扱い、依存関係の解決や未使用コードの削除、コードの軽量化をビルド時に自動で行う点にあります。これにより、同一のシェーダーを使用して、Web上でのインタラクティブな描画から、CI環境でのヘッドレスなレンダリングテスト、さらには高解像度の動画生成まで幅広く対応できます。また、AIエージェントによる利用を想定して設計されており、CLIツール、MCP（Model Context Protocol）サーバー、OpenAPI 3.1定義を提供しています。Vercelの「Agent Stack」の一部として、高度なグラフィックス機能をエージェントのスキルとして統合することを容易にします。",
+    "topics": [
+      "WebGPU",
+      "WGSL",
+      "Node.js",
+      "AIエージェント",
+      "Vercel"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "vgpu"
+  }
+}

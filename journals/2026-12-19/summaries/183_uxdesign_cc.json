@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:23:56.192093+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIによる会話の記録を誠実に保つ：ハルシネーションを防ぐためのUXデザイン原則",
+    "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "イェール大学のシンポジウム記録AI「Signal Archive」の開発を通じ、AIのハルシネーションを防ぎ発言の信頼性を担保するための「意図的な摩擦」を伴うUX設計の重要性を解説した記事。",
+    "summaryBody": "著者は、シンポジウムの複雑な対話内容を正確にアーカイブするため、安易なAI要約を避け、厳格な4つの設計原則に基づくシステム「Signal Archive」を構築しました。その核心は、AIに推論や「物語作り」をさせず、人間が判断すべき箇所にのみ「摩擦（負荷）」を設けることにあります。\n\n1. **資料と証拠の分離**: アップロードされただけでは検索対象にならず、人間の確認を経て初めて有効化される。\n2. **声と話者の厳格な特定**: AIによる話者推定を禁止。人間が実際に音声の一部を聴取しない限り、話者名を確定できないUIを実装。\n3. **計画と事実の区別**: 事前資料（アジェンダ）と実際の議論を混同させず、根拠がどこにあるかを明示する。\n4. **要約の抑制**: 「総意」や「称賛」などの形容をAIが捏造することを禁じ、逐語引用とソースへのリンクを強制する。\n\nこの記事は、「Human-in-the-loop」が単なる最終チェックではなく、AIが嘘をつきやすいポイントを特定し、そこを人間の判断なしでは進めないようにする「構造的なガードレール」であるべきだと主張しています。",
+    "topics": [
+      "AI倫理",
+      "UXデザイン",
+      "ハルシネーション",
+      "ヒューマン・イン・ザ・ループ",
+      "情報設計"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 90
+    },
+    "originalTitle": "Keeping a conversation honest"
+  }
+}

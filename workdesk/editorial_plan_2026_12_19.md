@@ -133,7 +133,7 @@ AIの加速に対する社会と現場の反応を、楽観にも悲観にも寄
 
 ---
 
-### Theme 8: Gemini Helium・OpenAI Skydive・Claude Duetが示すフロンティア製品の投入とGemini agentの二つの顔
+### Theme 8: Gemini Helium・OpenAI Skydive・Claude Duetに見るフロンティア製品の相次ぐ投入
 
 **Articles (IDs):** 036, 047, 206, 112, 049, 245
 

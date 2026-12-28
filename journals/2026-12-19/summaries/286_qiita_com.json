@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:05:01.067293+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "生成AIへの画像プロンプトインジェクションを、Google Cloud Model Armorで止められるか試してみた",
+    "url": "https://qiita.com/y-miyake/items/9f51d2dd1eb037b28863",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Google Cloud Model Armorの画像・PDFスクリーニング機能を使い、プロンプトインジェクションの検知精度、PDFの画像枚数制限、処理遅延などの実機検証結果をまとめた技術レポート。",
+    "summaryBody": "2026年11月にGAとなったGoogle Cloud Model Armorの画像・PDFスクリーニング機能を評価した記事です。検証の結果、肉眼では視認困難な低コントラスト文字や180度回転・反転された文字、さらには日本語のなりすまし指示も正確に検知できることが確認されました。一方で、PDF内の画像検査には「先頭5枚まで」という制限があり、上限を超えると検査がスキップされる仕様に注意が必要です。スキップ時もAPIは正常レスポンスを返すため、開発者が`invocationResult`等を確認して適切に処理を中断（Fail-Closed）する実装が不可欠です。また、テキストのみの場合と比較して、画像は約1.7倍、PDFは約4倍のレイテンシが発生することも示されており、実運用におけるタイムアウト設計の重要性を説いています。",
+    "topics": [
+      "Google Cloud",
+      "Model Armor",
+      "生成AI",
+      "セキュリティ",
+      "プロンプトインジェクション"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}
