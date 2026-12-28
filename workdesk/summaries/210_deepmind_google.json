@@ -1,32 +1,33 @@
 {
   "metadata": {
     "version": "1.0",
-    "generatedAt": "2026-12-27T22:22:28.521863+00:00",
+    "generatedAt": "2026-12-28T04:59:24.351915+00:00",
     "generatedBy": "gemini-3-flash-preview"
   },
   "content": {
-    "title": "解析不能なバイナリデータまたは破損したコンテンツの概要",
+    "title": "CANOS-PSTとCANOS-Switchによる電力網混雑の解消 — Google DeepMind",
     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "language": "other",
+    "language": "en",
     "contentType": "🔬 Research & Analysis (研究・分析)",
-    "oneSentenceSummary": "入力されたデータは意味のある情報を保持しないバイナリ形式または文字化けしたテキストストリームであり、解析不可能です。",
-    "summaryBody": "提供された『Article Content』セクションの内容を詳細に検証しましたが、有効な自然言語の文章や構造化された情報を抽出することはできませんでした。テキストの大部分は制御文字、特殊記号、およびエンコーディングエラー（文字化け）の集合体であり、特定の製品、技術、または論評といった文脈を特定するキーワードも存在しません。このデータは、実行ファイルや圧縮アーカイブをテキスト形式で強制的に読み込んだ結果、あるいは通信エラーにより破損したデータである可能性が高いと考えられます。したがって、標準的な要約や評価を行うための実質的なコンテンツは含まれていません。",
+    "oneSentenceSummary": "Google DeepMindは、物理制約を考慮した機械学習により、ミリ秒単位で送電網の混雑を解消し、再生可能エネルギーの効率的な統合を可能にする新モデルを発表した。",
+    "summaryBody": "電力需要の増大に伴い、送電線の容量不足による「混雑」が経済的損失と脱炭素化の妨げとなっている。従来の最適化手法は複雑な物理計算を伴うため処理が極めて遅く、実運用では高コストな発電調整に頼らざるを得なかった。DeepMindが開発した「CANOS-PST」と「CANOS-Switch」は、グラフニューラルネットワーク（GNN）と微分可能な潮流計算ソルバーを組み合わせることで、物理的整合性を保ちつつ、従来手法より2〜3桁速いミリ秒単位での最適化を実現した。シミュレーションでは、PST（位相調整変圧器）の制御やスイッチの切り替えにより、過負荷を大幅に削減できることを証明。この高速化により、リアルタイムの混雑緩和だけでなく、再生可能エネルギー導入時のより精密なシミュレーションが可能になる。今後は実運用に向けた複数機器の協調制御やドメイン専門家による厳格な検証が次のステップとなる。",
     "topics": [
-      "解析不能データ",
-      "データ破損",
-      "文字化け",
-      "バイナリダンプ"
+      "スマートグリッド",
+      "グラフニューラルネットワーク",
+      "再生可能エネルギー",
+      "Google DeepMind",
+      "電力システム最適化"
     ],
     "scores": {
-      "signal": 0,
-      "depth": 0,
-      "uniqueness": 0,
-      "practical": 0,
-      "antiHype": 5,
-      "mainJournal": 0,
-      "annexPotential": 0,
-      "overall": 0
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 35,
+      "overall": 90
     },
-    "originalTitle": "Corrupted Binary Data Stream / Unreadable Input"
+    "originalTitle": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch — Google DeepMind"
   }
 }
