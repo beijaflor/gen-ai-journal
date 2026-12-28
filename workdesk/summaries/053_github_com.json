@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:58:44.347471+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Meta Research、Lean 4を活用したバグ検出とC言語の形式的証明ツール「code-proof」を公開",
+    "url": "https://github.com/facebookresearch/code-proof",
+    "language": "en",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントがLean 4を用いてプログラムのバグを特定し、CompCertの形式セマンティクスに基づきC言語の安全性を厳密に証明するための高機能スキル。",
+    "summaryBody": "Meta (Facebook Research) が開発した「code-proof」は、AIコーディングエージェントに高度な形式的検証能力を付与するツールセットです。このプロジェクトは3つの「レーン」で構成されており、数分でバグを特定する軽量な『breeze』、多くの言語に対応し機械的変換を行う『flight』、そしてCompCert Cのセマンティクスを用いて未定義動作の不在を数学的に証明する『cert』を提供します。C、C++、Rust、Python、Goなど15の主要言語をサポートしており、エージェント自身が言語仕様（セマンティクス）をオンデマンドで拡張できる設計が特徴です。Claude CodeやGitHub Copilot、Cursorなどの主要なエージェント基盤にプラグインとして統合可能です。",
+    "topics": [
+      "Lean 4",
+      "形式的検証",
+      "CompCert",
+      "AIエージェント",
+      "ソフトウェアテスト"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 96
+    },
+    "originalTitle": "GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C"
+  }
+}

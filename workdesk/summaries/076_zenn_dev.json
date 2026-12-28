@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:53:12.426273+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+    "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Ollamaを用いたローカルLLMアプリ開発において、信頼性を担保するためのLLM Gatewayの導入、自動検証、エージェントループの設計など、実運用を見据えた設計プラクティスを詳述した技術解説記事。",
+    "summaryBody": "Ollamaを利用したローカルLLMカレンダーアプリの構築プロセスと、その過程で得られた知見をまとめた実践記です。主な技術スタックにElectron、FastAPI、Next.jsを採用。単にLLMを呼び出すだけでなく、プログラマティックな「出力の検証」、LLMの処理を抽象化する「LLM Gateway」、実行前に人の承認を挟む「Human-in-the-loop」なエージェント設計、評価用データを用いた精度の数値化など、AIアプリを『実際に使える形』にするための具体的な設計手法が解説されています。また、ローカル環境特有のメモリ管理や同期・非同期の選択、プロンプトに日付計算を任せずコード側で補完する重要性など、開発者の試行錯誤に基づいた実利的なアドバイスが凝縮されています。",
+    "topics": [
+      "Ollama",
+      "ローカルLLM",
+      "FastAPI",
+      "AIエージェント",
+      "Electron"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:14:22.894022+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "センサーデータをAIエージェントに見てもらおう",
+    "url": "https://eng-blog.iij.ad.jp/archives/39589",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "IoTセンサー（温湿度・CO2）の測定データを、JSON数値とグラフ画像の両面からAIエージェントに解析させ、自然な日本語の日次レポートを自動生成する試み。",
+    "summaryBody": "IIJのエンジニアが、IoTセンサーから得られる膨大な環境データをAIエージェントに要約させる実験を行いました。SwitchBotで取得した温度・湿度・CO2データをRaspberry PiとHome Assistantで収集し、JSON形式の統計データと可視化したグラフ画像をAI（Codex等）に提供。独自の指示書（SKILL.md）を用いることで、「19時頃の一時的な温度低下」や「CO2濃度上昇から推測される室内利用状況」など、数値の背後にある文脈を汲み取ったレポート生成に成功しました。記事ではモデルごとの推論結果の差異やAPIコストの概算、ローカルLLM活用の可能性についても触れており、閾値監視だけでは見落とされがちなデータの価値を再発見する手法として提案されています。",
+    "topics": [
+      "IoT",
+      "AIエージェント",
+      "LLM",
+      "Raspberry Pi",
+      "データ分析"
+    ],
+    "scores": {
+      "signal": 4,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 30,
+      "overall": 82
+    }
+  }
+}

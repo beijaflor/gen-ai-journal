@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:10:09.162229+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "音声合成のモデルを直接制御する手法「SpeechSplice」の開発",
+    "url": "https://zenn.dev/mkj/articles/b706cbd972e44c",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Encoder-Decoder型TTSの中間表現を部分的に差し替えることで、モデルの再学習なしに単語の読みを精密に制御する手法「SpeechSplice」を提案。",
+    "summaryBody": "松尾研究所の研究員が、LLMベースの音声合成（TTS）モデルにおける読みの制御手法「SpeechSplice」を開発し、EACL 2027に採択された。本手法は、自然言語処理の解析手法である「Activation Patching」をTTSに応用したもので、エンコーダが出力する中間表現の一部を、別の入力文（補助文）から得た中間表現に差し替えることで、特定の単語の読みを修正・制御する。実験では、英語・日本語・中国語の各言語で98%以上の高い制御成功率を達成しつつ、音声の自然性を維持できることを示した。特に、デコーダがエンコーダを参照するEncoder-Decoder型モデル特有の効果として、Decoder-onlyモデルよりも高い制御性能を発揮することが判明した。今後はピッチや感情など、音響的特徴の制御への応用が期待される。",
+    "topics": [
+      "音声合成 (TTS)",
+      "SpeechSplice",
+      "Activation Patching",
+      "松尾研究所",
+      "EACL"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 95
+    }
+  }
+}

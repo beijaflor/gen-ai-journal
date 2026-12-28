@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:08:10.296767+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
+    "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントのスウォーム開発における仕様の抜け穴を、定理証明言語Lean 4を用いた形式検証によって機械的に検出・修正する手法の提案と実践。",
+    "summaryBody": "自然言語で記述された仕様書は、AIエージェントによる誤った解釈や勝手な仕様補完を招き、バグの原因となります。本記事では、Google CloudのDeveloper Advocateが、Antigravityのスウォーム開発環境にLean 4を導入し、仕様を数式モデルとして検証する仕組み（spec check）を紹介しています。エージェントが仕様をLeanに翻訳し、「仕様に矛盾がないか」「一意に定まるか」を証明させ、証明不可能な箇所を「仕様の抜け穴」として特定します。実際に並行処理における「仕事のダブルブッキング」バグをモデル化によって発見し、Git refを用いたアトミックな制御への改善と再検証に成功しました。AIの証明における不正（sorryやaxiomの使用）を防ぐための採点スクリプトや、モデルが仕様を正しく反映しているかを確認する「妥当性確認」の重要性についても詳しく解説されています。",
+    "topics": [
+      "Lean 4",
+      "形式検証",
+      "AIエージェント",
+      "Antigravity",
+      "Google Cloud"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 95
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:07:58.986248+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "個人契約のClaudeトークンを自動消費させる仕組みの構築",
+    "url": "https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "個人契約のClaudeで余りがちなトークンを有効活用するため、自宅サーバー上でClaude Codeを自動起動し、自律的にタスクをこなさせる仕組みの構築事例。",
+    "summaryBody": "個人でサブスクリプション契約しているClaudeの利用枠を使い切るため、エンジニアが不在の間もAIが自律的に動く環境を構築した記録です。具体的には、自宅のUbuntuサーバーでClaude Codeを常時稼働させ、systemd timerを用いて10分おきにトークンの余裕状況を判定。余裕がある場合はGitHubのIssue処理やプロトタイプ開発をAIに指示する仕組みです。外出先からはTailscale経由のSSHやDiscord、Claude CodeのRemote Control機能を通じてアクセス可能にしており、「話しかけるハードルを下げる」と「話しかけなくても動く」の両面から活用の最大化を図っています。結果としてトークン消費が進み、プランをアップグレードするほどの成果が得られたと述べています。",
+    "topics": [
+      "Claude Code",
+      "LLM",
+      "自動化",
+      "自宅サーバー",
+      "GitHub"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

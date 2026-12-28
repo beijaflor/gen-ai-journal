@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:57:56.882551+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話",
+    "url": "https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Claudeの新機能「Projects」が、従来の手動セッション管理（Agent View）に比べ、自動スレッド生成やコンテキスト共有の面でいかに開発効率を向上させるかを実事例に基づき解説しています。",
+    "summaryBody": "### Claude Projects への移行メリットと活用術\n本資料は、VS Code 上での `Agent View` による開発から、刷新された `Claude Projects` へ移行した実体験に基づく技術解説です。\n\n**1. 従来手法（Agent View）との比較**\n- **自動化された管理:** 手動でセッションを作成・切り替える手間がなくなり、メインセッションで依頼するだけで関連スレッドが自動生成されます。\n- **コンテキストの統合:** 各スレッド間でメモリやファイルを共有し、AIがプロジェクト全体を把握しやすくなっています。\n- **持続的な実行:** クラウド上で動作するため、PCを閉じてもバックグラウンドで処理が継続可能です。\n\n**2. 開発現場での実績**\n3週間のサブシステム刷新プロジェクトにおいて、要件定義からUI設計、27件のプルリクエスト作成、150パターン以上のテストケース抽出までを完結。Artifactsを活用したドキュメント作成も含め、開発工程の大部分をClaude上で管理した事例が紹介されています。\n\n**3. セキュリティ対策**\nAIにAWS操作を依頼する際のセキュリティリスクを軽減するため、`GetScopedCredentials` を用いて認証情報のスコープを最小限に絞る具体的な手法を提示しています。",
+    "topics": [
+      "Claude",
+      "Claude Projects",
+      "LLM",
+      "AWS",
+      "AIエージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

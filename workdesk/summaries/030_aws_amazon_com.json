@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:04:53.151548+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AWS WAF がエージェンティック攻撃フレームワークインフラストラクチャの検出に対応",
+    "url": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "AWS WAF は、AI を利用して攻撃を自動化するエージェンティック攻撃フレームワーク (AOF) の IP アドレスを検出し、遮断する機能をマネージドルールに追加しました。",
+    "summaryBody": "AWS WAF は、IP レピュテーションリストのマネージドルールグループを更新し、ARTEX、CyberStrike、PentAGI などのエージェンティック攻撃フレームワーク (AOF) に関連付けられたインフラストラクチャの検出に対応しました。脅威アクターが AI エージェントを使用して偵察や脆弱性特定を大規模に自動化する動きに対抗するため、Amazon の脅威インテリジェンス「MadPot」を活用して動的に IP リストを更新します。既に AWSManagedIPReputationList を使用しているユーザーは追加の操作なしで保護が適用されますが、攻撃者が送信元を頻繁に切り替える性質上、レートベースのルールや Bot Control との併用が強く推奨されています。",
+    "topics": [
+      "AWS WAF",
+      "エージェンティック攻撃",
+      "サイバーセキュリティ",
+      "AI脅威",
+      "脅威インテリジェンス"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 88
+    }
+  }
+}

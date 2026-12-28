@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:12:55.494552+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIにAWSを触らせるなら、先に権限と課金を設計しろ。無料アカウントではGPUが立たなかった実践記録",
+    "url": "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントにAWS操作を委託する際の、IAMのDenyポリシーによるガードレール設計と、ラッパーを介した踏み台環境による安全な権限管理の実践ガイド。",
+    "summaryBody": "AIエージェント「Muse」にAWSのGPUインスタンス操作を代行させるための、セキュリティとコスト管理に焦点を当てた実践記録です。主な内容は以下の4点：\n1. **IAMガードレールの構築**: `AmazonEC2FullAccess`を付与した上で、特定リージョン、許可外のインスタンスタイプ、ディスク拡張、リザーブドインスタンス購入などを`Deny`で明示的に拒否する多層防御設計。\n2. **踏み台環境と認証の分離**: AIにアクセスキーを直接渡さず、Tailscaleで隔離された踏み台PC上で、特定のコマンドのみを実行できるラッパースクリプトと専用ユーザーを用いた「足場」の構築法。\n3. **課金の罠とクォータ**: 無料クレジットがあってもGPU利用には有料アカウント移行が必須である点や、サービスクォータ（vCPU制限）の交渉・申請という「人間の仕事」の重要性。\n4. **実機検証**: 設計したガードレールが`--dry-run`で正しく動作することを確認し、g5.xlarge/2xlargeでのQwen3-32Bベンチマークによるコストと性能の相関を分析。\nAIにクラウド操作を任せるほど、人間は「設計と判断」という上流工程に注力する必要があることを説いています。",
+    "topics": [
+      "AWS",
+      "IAM",
+      "AIエージェント",
+      "EC2",
+      "セキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 50,
+      "overall": 95
+    }
+  }
+}

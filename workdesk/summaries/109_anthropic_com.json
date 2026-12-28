@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:45:27.995051+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI研究におけるセーフガードの拡大：AnthropicによるLLM開発機能の制限",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Anthropicは、AI開発の急激な加速によるリスクを抑えるため、次世代のClaude OpusにおいてLLMの事前学習に関わる研究利用を制限し、モデル自体の学習能力にも調整を加えることを発表した。",
+    "summaryBody": "Anthropicは、AIが自ら新しいアルゴリズムを発見し、知能爆発や制御不能な進化を引き起こすリスクを防ぐため、新たなセーフガードを導入します。主な施策として、次期OpusモデルではLLMの事前学習、アーキテクチャ、トークナイザー等の研究に関連するリクエストを検知し、制限をかける「ブロックとフォールバック」を導入します。また、モデルの訓練段階からAI研究能力の向上速度を意図的に抑える調整を行っています。これは、効率化アルゴリズム（計算量倍増：Compute Multipliers）の無制限な拡散を防ぎ、社会や安全策が技術進化に追いつく時間を確保することが目的です。同社は過去にセーフガードの適用をユーザーに隠蔽した反省から、今回はブロックを可視化し、必要に応じて旧モデルへ自動フォールバックする透明性の高い仕組みを採用しています。内部研究用モデルには制限を設けませんが、外部評価者による監視や待機期間の設定など、厳格なセキュリティ体制を維持する方針です。",
+    "topics": [
+      "AI Safety",
+      "Anthropic",
+      "Claude",
+      "Responsible Scaling Policy",
+      "Compute Multipliers"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 94
+    },
+    "originalTitle": "Expanding our safeguards on AI research"
+  }
+}

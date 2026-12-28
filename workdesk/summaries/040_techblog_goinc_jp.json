@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:02:12.279352+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する",
+    "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "iOSアプリ自体をMCPサーバー化することで、AIエージェントがデバッグメニューを介さずに直接位置情報やモック設定を操作できる効率的な開発・検証環境の構築手法。",
+    "summaryBody": "タクシーアプリ『GO』の開発チームが、AIエージェントによる動作確認を効率化するために実施したMCP（Model Context Protocol）の活用事例です。iOSアプリ内にAppleのNetworkフレームワークを用いたHTTPサーバーを構築し、アプリ自身がMCPサーバーとして機能する仕組みを解説しています。これにより、AIエージェントがツールの呼び出しを通じて、座標の変更やAPIレスポンスのモック切り替えを直接実行可能になります。記事では、JSON-RPCを用いた実装の詳細から、本番ビルドでの無効化、操作対象を特定するinstance_idの導入、UI編集中の操作拒否といった安全性の確保策まで、実務的なTipsが網羅されています。",
+    "topics": [
+      "MCP (Model Context Protocol)",
+      "iOS開発",
+      "AIエージェント",
+      "デバッグ効率化",
+      "Swift"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

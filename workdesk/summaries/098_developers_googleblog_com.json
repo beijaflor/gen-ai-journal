@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:48:05.846704+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェントのドメインに合わせた評価指標のチューニング",
+    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Gemini Evaluation Serviceを活用し、汎用的なAutoRaterからビジネス固有の制約やワークフローを正確に評価するドメイン特化型指標へ移行するための実践的ガイド。",
+    "summaryBody": "AIエージェントの改善サイクルにおいて、汎用的な評価指標（Eval）だけでは不十分であり、ドメイン固有の「良い振る舞い」を定義・測定することが重要です。本記事では、GoogleのGemini Evaluation Serviceを用いた評価指標のカスタマイズ方法を詳説しています。Pythonでロジックを直接チェックする`CodeExecutionMetric`と、LLMを判定役とする`StepBasedLLMMetric`を使い分け、人間の専門家によるラベル付けを基準に指標をキャリブレーションする4つの原則（初期スペックからの進化、最小限のグレーダー、人間との比較、共有リソース化）を提案しています。旅行コンシェルジュの事例を通じ、既存のAutoRaterでは検知が難しい「ビジネス上の制約」や「特定のエッジケース」を、1ステップまたは2ステップのカスタム判定パイプラインを構築することで、いかに精度高く自動評価できるかを解説しています。また、開発から本番運用までの品質管理を支えるツール（eval-flywheel、AQuA等）との連携についても紹介されています。",
+    "topics": [
+      "AIエージェント",
+      "LLM評価",
+      "Gemini",
+      "MLOps",
+      "Google Cloud"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 65,
+      "overall": 88
+    },
+    "originalTitle": "Tuning evaluation metrics to your agent's domain"
+  }
+}

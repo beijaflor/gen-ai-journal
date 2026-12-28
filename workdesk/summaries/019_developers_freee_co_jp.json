@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:07:38.721559+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "コードレビューSkillsを作った話",
+    "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "freeeが開発した、過去の障害知見やテスト観点を活用し、GitHub PRをAIが自動分析してバグをシフトレフトさせるコードレビュー基盤の事例。",
+    "summaryBody": "## 概要\nfreee申告のQAチームが、開発工程でのバグ検出（シフトレフト）を実現するために開発したAIエージェント「qa-review」の実践事例。複雑な税務計算において、1円のミスも許されない高品質な開発を支える仕組みを解説しています。\n\n## 背景とアプローチ\nバグ件数とテスト工数の強い相関に着目し、開発工程での品質向上（静的テスト）を重視。AIを活用しつつ、以下の「既存の資産」をレビュー観点として流用しています：\n- **リスク情報・テスト観点**: テストプロセスから得られる知見を開発段階へ還元。\n- **ドメインルール**: 過去の障害を「事実・原因・対策」で分析し、AIが理解可能な形式で蓄積。\n\n## 仕組みと成果\nエンジニアがGitHubでPRを作成した際、AIがマイルストーンや差分を分析。重要度付きの指摘レポートをMarkdown形式で出力します。導入の結果、PRあたりのバグ発生率が低下し、手戻りコストの削減と品質向上の両立に成功しました。AIによる指摘を人間が最終判断する「協働」の形を重視しています。",
+    "topics": [
+      "QA",
+      "シフトレフト",
+      "AIエージェント",
+      "コードレビュー",
+      "freee"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 88
+    }
+  }
+}

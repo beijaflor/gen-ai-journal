@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:57:12.614544+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Sonnetで成果を出す設計と実践",
+    "url": "https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "KINTOテクノロジーズが実施した、ClaudeのモデルをOpusからSonnetへ移行する検証実験の結果と、モデルの性能差を補い品質を維持するための設計プラクティスをまとめた資料。",
+    "summaryBody": "KINTOテクノロジーズにおけるClaudeの利用最適化に関する実践的な報告です。契約形態がシートベースから使用量ベースへ移行することを受け、コスト管理（トークンマネジメント）の重要性が増した背景から、既定モデルをOpusからSonnetへ移行する「Sonnetウィーク」検証を実施しました。検証の結果、利用料金を約47%削減しつつ、86%のユーザーがSonnetの既定化を容認できるという知見が得られました。モデルの賢さに依存せず品質を保つため、①完了条件を先に決める仕様駆動開発、②hooksやCIによる機械的な判定（ハーネスエンジニアリング）、③改善ループを回しチームの資産としてSkillやルールを整備する、という3つの設計アプローチを提唱しています。また、将来的なAIゲートウェイによる統合管理の構想についても触れられています。",
+    "topics": [
+      "Claude",
+      "コスト最適化",
+      "AIエンジニアリング",
+      "KINTO",
+      "プロンプトエンジニアリング"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

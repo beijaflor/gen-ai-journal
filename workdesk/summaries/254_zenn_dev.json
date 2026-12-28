@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:11:51.175268+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+    "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Cloudflareの統合版MCPサーバーをClaudeやChatGPTと連携させ、自然言語による問いかけだけでセキュリティイベントの高度な分析や調査を自動化する方法を解説しています。",
+    "summaryBody": "Cloudflareが公式に提供する統合版MCPサーバー（https://mcp.cloudflare.com/mcp）をClaudeやChatGPTに導入し、不正アクセス調査を効率化する手順を詳述したガイドです。従来、ダッシュボードの複数の画面を行き来して手動で行っていたWAFログやDNSの集計・分析が、自然言語での質問一つで完結します。記事内では、2,500以上のAPIエンドポイントを効率的に扱う「Code Mode」の仕組みや、読み取り専用権限（Read only）での安全な運用方法、さらに新世代CLIツール「cf」との比較まで網羅しています。AIがGraphQL Analytics APIを自律的に組み立ててクエリを実行し、WAFの誤検知や設定ミス（Webhookの誤ブロック等）を発見する具体的な使用例は、実務における高い有用性を示しています。変更作業はTerraformで行い、調査はMCPで行うという「運用の分離」についても推奨されています。",
+    "topics": [
+      "Cloudflare",
+      "MCP (Model Context Protocol)",
+      "Claude",
+      "セキュリティ",
+      "WAF"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 20,
+      "overall": 92
+    }
+  }
+}

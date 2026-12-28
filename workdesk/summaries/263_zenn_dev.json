@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:09:56.873339+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "画像モデルのバックボーンを選ぶときに考えていること",
+    "url": "https://zenn.dev/ca_kagglers/articles/image-backbone-selection",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Kaggleや実務における画像バックボーン選定を、目的別のフェーズ管理、timm等のツール活用、推論速度や扱いやすさといった多角的な視点から体系化した実践ガイド。",
+    "summaryBody": "Kaggle Advent Calendar 2026の一環として、画像認識タスクにおけるバックボーン選定の思考プロセスを整理した解説記事です。主な選定目的を「ベースライン作成（軽量モデル優先）」「単体スコア改善（DINOv2/v3等への移行）」「アンサンブル多様性（アーキテクチャや学習手法の差異）」の3段階に分け、効率的な実験サイクルを回すための戦略を提示しています。ライブラリ`timm`の活用術として、公式ドキュメントやCSV結果表の読み方、モデル名の構成から事前学習条件を読み取る方法などを詳しく紹介。さらに、「大規模・最新モデルが常に正解ではない」という実戦的な教訓に触れ、ConvNeXt V1とV2の推論スループット比較や、DINOv3における学習戦略の難易度など、公開ベンチマークの数字だけでは見えない、実務やコンペ終盤で重要となる評価軸を解説しています。",
+    "topics": [
+      "Kaggle",
+      "Computer Vision",
+      "timm",
+      "PyTorch",
+      "深層学習"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

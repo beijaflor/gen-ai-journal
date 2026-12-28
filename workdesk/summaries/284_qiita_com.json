@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:05:25.330785+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Copilot Cowork から Copilot Studio のエージェントをYAMLで評価ループを回してみた",
+    "url": "https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Microsoft Copilot Studio のエージェント開発において、Copilot Cowork を介して YAML 定義ファイルの編集、テスト、評価のサイクルを回す手法とその検証結果を詳細に解説しています。",
+    "summaryBody": "この記事では、Copilot Studio の「Frontier（プレビュー）」機能を使用し、Copilot Cowork 経由で AI エージェントの定義を YAML ファイルとして管理・評価するワークフローを検証しています。具体的には、社内 IT ヘルプデスクを模したエージェントを作成し、「修正・テスト・評価」のサイクルを YAML ベースで実行した際の挙動を報告しています。\n\n主な知見として、まず定義ファイルとポータル画面での同時編集において Git のような自動マージや競合検知が機能し、先祖返りを防げる点を確認しました。次に、回帰テストと AI による自動評価の特性を比較し、「全般的な品質」と「意味の比較」という 2 つの採点手法では、特に『回答を拒絶すべきケース』において判定が大きく分かれることを指摘しています。結論として、FAQ 対応のような回答重視のケースと、ガードレール等の拒絶重視のケースで評価セットを分ける運用の有効性を提唱しています。",
+    "topics": [
+      "Copilot Studio",
+      "Copilot Cowork",
+      "AIエージェント",
+      "YAML",
+      "LLM評価"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 35,
+      "overall": 88
+    }
+  }
+}

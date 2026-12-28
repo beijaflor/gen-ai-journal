@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:06:37.642367+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Anthropic、Claudeプラットフォームで企業向け「ゼロデータ保持（ZDR）」機能の提供を開始",
+    "url": "https://claude.com/ja/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Anthropicは、Claudeプラットフォームを利用する企業が自社顧客に対して、データの保持を伴わない「ゼロデータ保持（ZDR）」を提供できるEnterprise Frontier Safeguards（EFS）のパブリックベータ版を公開しました。",
+    "summaryBody": "Anthropicは、Claudeプラットフォーム上でサービスを構築する企業向けに、高度な機密性を維持しつつ最先端モデルを利用可能にする「Enterprise Frontier Safeguards (EFS)」のパブリックベータを開始しました。この機能により、金融や法務など厳しい規制環境にある顧客に対し「ゼロデータ保持（ZDR）」を保証したサービスの提供が可能になります。\n\n主な特徴と仕組みは以下の通りです：\n- **自動安全モニタリング**: Anthropicがデータを保持する代わりに、企業または顧客が管理するクラウドインフラ（Amazon S3/Google Cloud Storage）上で安全性を監視する仕組みを導入。Anthropic側には一切のデータが残りません。\n- **人間によるレビューの排除**: 入出力データへのアクセスは自動化されたモニタリングとストレージ所有者のみに限定され、Anthropicやクラウドプロバイダーのスタッフが閲覧することはありません。\n- **学習への利用禁止**: ユーザーのデータがClaudeのモデルや分類器のトレーニングに使用されることは一切ありません。\n- **ユーザープロファイルによる制御**: 顧客ごとにIDを付与することで、不正利用が検知された際も組織全体ではなく、特定の顧客のみを制限できる細粒度の管理が可能です。\n\nすでにFortune 100の4分の1を含む100社以上の顧客と開発が進められており、法務AIのHarveyや金融分析ツールなどの事例で活用されています。",
+    "topics": [
+      "Anthropic",
+      "Claude",
+      "Enterprise Frontier Safeguards",
+      "Zero Data Retention",
+      "AI Security"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 15,
+      "overall": 92
+    },
+    "originalTitle": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers"
+  }
+}

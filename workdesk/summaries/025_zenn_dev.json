@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:06:09.652502+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Museの限界（主にセキュリティ） 12/27更新",
+    "url": "https://zenn.dev/altiveil/articles/bb2c8ab5a2922b",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "MetaのAIエージェント「Muse」のWindows版における、OS権限やサンドボックスの構造的限界、および59項目に及ぶ詳細なセキュリティ脅威と防衛策をまとめた備忘録。",
+    "summaryBody": "MetaのパーソナルAIエージェント「Muse」のWindowsネイティブ版（v6.20.0.0）を対象に、そのセキュリティ上の限界と想定される攻撃手法、運用時の注意点を網羅した詳細な技術リストです。Microsoft Execution Containers (MXC) やクラウド側の監視プロセス Sentinel を備えた多層防御体制であっても、runFullTrustによる権限、サンドボックス外のレジストリ書き込み、DLPの回避、適応型攻撃による突破リスクが依然として存在することを指摘しています。記事では、視覚的プロンプト注入、長期記憶汚染、OS認証の強奪、日本語IME辞書を悪用した時限爆弾など、59種類に及ぶ具体的な脅威をカタログ化。また、これらを組み合わせた複合エクスプロイト連鎖の可能性についても言及されています。最終的に、AIが騙されることを前提に「爆発半径」を限定するための16の防衛プロトコルを提示しており、AIエージェントを安全に運用するための実践的なガイドラインとなっています。",
+    "topics": [
+      "Meta Muse",
+      "AIエージェントセキュリティ",
+      "プロンプトインジェクション",
+      "多層防御",
+      "Windowsセキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 70,
+      "overall": 92
+    }
+  }
+}

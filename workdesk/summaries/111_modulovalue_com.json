@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:44:59.165895+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Anthropicの形式検証済みパーサー「Rattle」に潜む3つのバグ",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Anthropicが開発した形式検証済み言語「Rattle」のパーサーにおいて、仕様と開発者の意図の乖離に起因する3つの構文上の欠陥が発見された。",
+    "summaryBody": "Anthropicが発表した、パーサーが形式検証済みの言語「Rattle」において、3つのバグが発見された。これらは形式検証が「コードが仕様通りであること」は証明できても、「仕様が作者の意図通りであること」までは保証できないという根本的な課題を浮き彫りにしている。具体的には、(1)文字リテラルの前のヒント（属性）付与時に不当に拒否される、(2)契約用キーワード（`spec`など）をトレイトの境界に使用すると失敗する、(3)型指定後のターゲット句が高階境界と誤認される、という問題が指摘されている。本記事は、検証済みソフトウェアにおける仕様そのものの妥当性を問う重要性を論じている。現在、これらのバグはコミュニティによって修正が進められている。",
+    "topics": [
+      "Anthropic",
+      "Rattle",
+      "形式検証",
+      "パーサー",
+      "言語設計"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 5,
+      "mainJournal": 88,
+      "annexPotential": 30,
+      "overall": 92
+    },
+    "originalTitle": "Three bugs in Anthropic's verified Rattle parser"
+  }
+}

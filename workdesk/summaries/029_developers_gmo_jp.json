@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:05:05.643411+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方",
+    "url": "https://developers.gmo.jp/technology/89315/",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Cursorから刷新されたGrok BuildとClaude Codeを連携させ、スキルやセッションを共有しながら効率的に複数のAIモデルを使い分ける実践的なワークフローを解説しています。",
+    "summaryBody": "CursorがGrok Buildへと統合されたことに伴い、Claude Codeユーザーがどのようにこの新しい環境を活用すべきかを論じています。主要なポイントは、Grok Buildが`.claude`環境の設定（スキル、MCP、権限設定）を自動的に読み込む互換性を備えている点です。特にTUI版の`/resume-claude`コマンドを使用することで、Claude Codeでの作業履歴を読み取り専用で引き継ぎ、GPT-6.2やGemini等の別モデルで作業を継続する「モデルの使い分け」が容易になります。また、Claudeから`grok -p`をヘッドレスで呼び出し、サブスクリプション枠内でセカンドオピニオンを取得する手法も紹介。課金体系に関しては、旧Cursor Proプラン（レガシー）を維持することで他社モデルの月次枠を確保できるといった、既存ユーザー向けの重要な注意点にも触れています。",
+    "topics": [
+      "Grok Build",
+      "Claude Code",
+      "Cursor",
+      "AI駆動開発",
+      "MCP"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 60,
+      "overall": 90
+    }
+  }
+}

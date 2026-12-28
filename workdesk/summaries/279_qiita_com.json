@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:06:30.826005+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "会社のお金でAWSを試したい ― Innovation Sandbox on AWS を構築して中身を覗いてみた",
+    "url": "https://qiita.com/namatya/items/ba78b0377da0097df230",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AWSが公式に提供する検証用アカウントの貸出・管理ソリューション「Innovation Sandbox on AWS」の構築手順、機能詳細、および運用上の注意点をまとめた実戦的ガイド。",
+    "summaryBody": "AWS Organizations環境において、一時的なサンドボックスアカウントを利用者に貸し出す仕組み「Innovation Sandbox on AWS」の構築レポートです。このソリューションは、予算や利用期間のしきい値に基づき、アカウントの自動通知・凍結・終了（AWS Nukeによるリソース全削除）を行うことが可能です。記事では、IAM Identity Centerとの連携やCloudFormationによる4つのスタック（AccountPool, IDC, Data, Compute）のデプロイ手順を解説。運用メリットとして「クラウド破産の防止」を挙げつつ、ソリューション自体に月額数十ドルの固定費がかかる点や、コストチェックに1時間のラグがある点など、導入前に知っておくべき実務的な制約についても詳細に触れています。",
+    "topics": [
+      "AWS",
+      "Innovation Sandbox on AWS",
+      "AWS Organizations",
+      "IAM Identity Center",
+      "検証環境"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 35,
+      "overall": 90
+    }
+  }
+}

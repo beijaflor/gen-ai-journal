@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:09:42.153489+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話",
+    "url": "https://zenn.dev/kobao/articles/f94bc10f92f0ef",
+    "language": "ja",
+    "contentType": "🎯 Opinion & Commentary (意見・論評)",
+    "oneSentenceSummary": "Claude Codeで大量生成した投資botを十分な検証なしに実運用した結果、戦略間の相関性見落とし等により1週間で1,000万円の損失を出した失敗の記録と教訓。",
+    "summaryBody": "LLMを活用して300個の投資botを生成・運用した著者が、わずか1週間で1,000万円の損失を出した衝撃的な実体験を綴っています。失敗の主因として、個別には異なるロジックに見える戦略群が実は特定の市場セクター（AI・半導体関連）に集中し、戦略間の相関が極めて高くなっていた点、およびバックテスト上のエッジが直近の市場では消失していた点（ベータへの投資）を挙げています。この手痛い失敗を経て、著者はClaudeと伴走しながら「3ヶ月の強制フォワードテスト期間」や「戦略間相関の自動チェック機能」を備えた検証フレームワークを構築しました。AIが1,000個もの戦略を自主的に生成する現代において、単なる自動化ではなく、人間のドメイン知識やリスクを取る度胸、コミュニティでの知見共有がいかに重要であるかを強調しています。",
+    "topics": [
+      "Claude Code",
+      "システムトレード",
+      "リスク管理",
+      "アルゴリズム取引",
+      "失敗学"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 5,
+      "mainJournal": 92,
+      "annexPotential": 30,
+      "overall": 95
+    }
+  }
+}

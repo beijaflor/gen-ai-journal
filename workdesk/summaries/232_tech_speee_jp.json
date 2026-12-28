@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:16:34.310350+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIで速くなった実装をリリースにつなげるため、「書き方」のレビューを仕組みに任せ始めた話",
+    "url": "https://tech.speee.jp/entry/review-bottleneck-ai-coding",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIによる実装の高速化がレビュー工程のボトルネックを引き起こした課題に対し、RuboCopの段階的な導入やHooksによる自動修正を組み合わせて、人間が本来の要件確認に集中できる体制を構築した事例紹介。",
+    "summaryBody": "Claude Code等のAIコーディングツールの活用により実装スピードが大幅に向上した一方で、プルリクエストの増加がレビュワーの負担となり、リリース速度が向上しないという課題が発生しました。分析の結果、レビュー指摘の約半分が「書き方（文法や非推奨メソッド）」に関する機械的に検知可能な内容であることが判明。これに対し、いきなり全ての規約を適用するのではなく、「頻出する指摘事項」から優先的にRuboCopのルールを適用し、AIが実装時に自動で修正するフローを構築しました。また、Claude CodeのHooks機能を活用し、特定の処理を通さないコード編集を制限するなどの仕組みも導入。結果として、レビューの主眼が構文チェックから「要件との整合性」といった人間にしかできない高度な判断へと移行し、品質と速度の両立を実現しています。",
+    "topics": [
+      "AIコーディング",
+      "コードレビュー",
+      "RuboCop",
+      "Claude Code",
+      "生産性向上"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    }
+  }
+}

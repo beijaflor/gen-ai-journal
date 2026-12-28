@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:12:17.899964+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ローカルLLMのコーディングエージェントを試してみた",
+    "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Apple Silicon Mac上でOllama、Flint 1.1、OpenCodeを組み合わせ、ローカルLLMによる自律的なコーディングエージェントの実用性とクラウドとの差を検証した記録。",
+    "summaryBody": "Apple Silicon搭載Mac（M5 Pro / 48GBメモリ）を使用し、ローカル環境で完結するコーディングエージェントの能力を検証したレポートです。実行エンジンに**Ollama**、モデルにコーディング特化型MoEモデルの**Flint 1.1 (MLX版)**、エージェントに**OpenCode**を採用。Go言語でのAPIサーバー構築を課題とした結果、クラウド型（GPT-6.2やGemini 4搭載機）と比較して処理時間は約10倍（約60分）かかり、精度も若干低いものの、設計から実装、テスト、さらにはレビュー指摘の自動修正まで自律的に完遂可能であることが示されました。ローカルLLM特有の課題として、マシンのメモリ制約によるコンテキストウィンドウの限界（実質64Kトークン程度）が挙げられていますが、コスト不要かつ高いプライバシーを維持した開発支援の可能性が提示されています。",
+    "topics": [
+      "Local LLM",
+      "Ollama",
+      "Coding Agent",
+      "Apple Silicon",
+      "Flint 1.1"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 88
+    }
+  }
+}
