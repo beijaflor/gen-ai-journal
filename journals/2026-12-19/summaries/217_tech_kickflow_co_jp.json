@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:20:05.339476+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "プルリクエストの影響度判定を Decisions API に置き換えて費用を約 600 分の 1 にした",
+    "url": "https://tech.kickflow.co.jp/entry/2026/12/14/140141",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "kickflow社がプルリクエストの影響度判定をエージェントベースからOpenAIのDecisions APIに移行し、コストの劇的な削減と判定の高速化・安定化を実現した事例。",
+    "summaryBody": "kickflowの開発チームが、AIによるプルリクエストの影響度ラベル（XS〜XL）判定の仕組みを改善した事例紹介です。従来はGitHub Actionsから`claude-code-action`を呼び出すエージェント構成でしたが、コスト（月500ドル超）、速度（26秒）、判定の揺れが課題でした。\n\nこれをOpenAIの「Decisions API」に置き換えた結果、以下の劇的な成果が得られました：\n- **コスト**: 1回あたり0.135ドルから0.0002ドルへ（約600分の1）。\n- **速度**: 判定時間が26秒から1秒へ短縮。\n- **安定性**: pushごとのラベル変動率が7%から2%へ減少。\n\n導入過程では、単なるモデルの置き換えだけでは一致率が51%に留まったため、「テスト・ドキュメントを除いた変更ファイル数」をパラメータとして渡す、判定基準の記述範囲を絞り込むといったプロンプトエンジニアリングを施すことで、実用レベルの精度を確保しています。エージェントを介さず「選択肢から選ぶ」というタスクに特化したAPIを活用することの有効性を示しています。",
+    "topics": [
+      "OpenAI",
+      "Decisions API",
+      "GitHub Actions",
+      "LLM",
+      "コスト削減"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 92
+    }
+  }
+}

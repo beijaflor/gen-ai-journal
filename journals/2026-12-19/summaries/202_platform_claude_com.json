@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:24:24.627089+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Claude Fable 5.2へのプロンプト",
+    "url": "https://platform.claude.com/docs/ja/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+    "language": "ja",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Anthropicの最新モデルClaude Fable 5.2向けに、エフォートレベルの最適化、自律的なタスク完遂、コード所有権の明示など、推論能力を最大限に引き出すプロンプト手法を解説したガイド。",
+    "summaryBody": "Claude Fable 5.2は、高度な推論と長時間の自律的エージェント作業に特化したモデルです。本ガイドでは、従来モデルとの挙動の違いを踏まえた最適化手法を詳述しています。\n\n### 主な最適化ポイント\n- **エフォートレベルの調整**: `low`から`max`までの5段階で思考の深さを制御します。複雑なコーディングやリサーチには`high`以上が推奨されますが、基本的な返答には`low`や`medium`を用いることでコストと速度を最適化できます。\n- **自律性の確保**: モデルが作業を途中で投げ出さないための指示や、エラー発生時の自己診断を促すプロンプトパターンを導入します。\n- **コード所有権の明示**: 「あなたはこのコードベースの所有者である」と指示することで、モデルが単なる追加ではなく、既存コードの重複排除やリファクタリングを積極的に行うようになります。\n- **透明性の向上**: 長時間のタスク中、`thinking`ブロックを通じてユーザーに進捗を報告させる設定や、適宜要約を挟む指示が有効です。\n- **古いプロンプトの整理**: 過去のモデル向けの「制約」が累積している場合、5.2の指示追従性能の高さにより逆に行動を制限しすぎることがあるため、不要なルールの削除が推奨されます。",
+    "topics": [
+      "Claude Fable 5.2",
+      "プロンプトエンジニアリング",
+      "AIエージェント",
+      "推論モデル",
+      "Anthropic"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 25,
+      "overall": 92
+    }
+  }
+}

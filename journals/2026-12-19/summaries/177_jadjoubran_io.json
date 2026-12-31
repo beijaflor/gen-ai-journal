@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:29:06.172988+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "エージェントによる開発（Agentic Engineering）のための3つのメンタルモデル",
+    "url": "https://jadjoubran.io/blog/agentic-engineering-mental-models",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "AIエージェントを本番環境のソフトウェア開発に組み込む際、品質と制御を維持するための3つの実用的なメンタルモデルを提案する。",
+    "summaryBody": "AIエージェントを用いた開発を「雰囲気（Vibe）」で終わらせず、堅牢なエンジニアリングへと高めるための指針が紹介されています。筆者は以下の3点を強調しています。\n\n1. **決定論的ツールの提供**: PrettierやTypeScript、テストツールなどの既存ツールをエージェントに与え、`npm run check`のような一括コマンドを実行させることで、AIの不確実性をカバーします。\n2. **失敗をドキュメント化する**: エージェントがミスをした際、直接修正するだけでなく `AGENTS.md` というファイルに注意点を追記させ、知識を蓄積させます。\n3. **スモールステップで進める**: 大規模なPRを一度に出させるのではなく、小さなタスクに分解してフィードバックループを回すことで、開発の制御権を維持します。\n\nこれらは、AIを新しい人間のチームメンバーとして扱うのと同様の規律を適用するアプローチです。",
+    "topics": [
+      "Agentic Engineering",
+      "AIエージェント",
+      "ソフトウェア品質",
+      "プロンプトエンジニアリング",
+      "開発プロセス"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 3,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 65,
+      "overall": 88
+    },
+    "originalTitle": "3 Mental Models for Agentic Engineering"
+  }
+}

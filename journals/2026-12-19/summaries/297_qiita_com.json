@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:02:39.004642+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した",
+    "url": "https://qiita.com/shahin0809/items/2f1bf910d091792cb255",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "GitHub CopilotのPublic Preview機能「Decision models」をCLIとSDKから検証し、チャット1ターンを消費せずに高速・構造化された判定（Yes/No、多肢選択、スコアリング）を行う手法を解説した記事。",
+    "summaryBody": "GitHub Copilotの新機能「Decision models」は、チャットモデルのような文章生成を行わず、分類やスコアリングに特化した判定を行うためのプレビュー機能です。本記事では、`copilot -p --decision` コマンドおよびSDKの `decisions.ask` を使用した具体的な検証結果が共有されています。\n\n主な特徴として、最大32問の質問を1リクエストで並列処理できる点、レイテンシが0.3〜0.6秒程度（初期化後）と極めて高速である点、そして出力トークンが0であることが挙げられます。検証では、Issueの緊急度判定やカテゴリ分類、重要度のスコアリングを実施。質問の言い回しや組み合わせによって確率が変動する性質や、`confidence`（確信度）の定義が単純な正解率ではないといった、実運用上の「ハマりどころ」についても詳細に考察されています。Issueの自動振り分けなど、エージェントワークフローにおける「判断」のステップを、チャットモデルから切り離して効率化・低コスト化できる可能性を示しています。",
+    "topics": [
+      "GitHub Copilot",
+      "Decision models",
+      "LLM",
+      "Copilot SDK",
+      "Copilot CLI"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 10,
+      "overall": 94
+    }
+  }
+}

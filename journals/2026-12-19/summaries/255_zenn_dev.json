@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:11:38.524050+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+    "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "同一のIAM実行ロールを共有する複数のBedrockエージェントにおいて、新機能のAgent and workload identityを用いてエージェント個別の認可制御と監査を可能にする手法の検証。",
+    "summaryBody": "Amazon Bedrock AgentCore Runtime向けの新機能「IAM Agent and workload identity（プレビュー）」を検証した技術解説記事です。従来、複数のエージェントでIAMロールを使い回すと権限分離やCloudTrailでの識別が困難でしたが、本機能によりセッションへSPIFFE形式のエージェントIDを付与可能になります。検証の結果、ポリシーの条件キー（aws:OriginIdentity/Subject）を用いることで、同じロールを使用しながら「人事用エージェントのみ特定データへアクセスさせる」といった粒度の細かい制御が実現できることが確認されました。また、S3経由のKMS復号や同一組織内でのAssumeRole後もIDが引き継がれる点、CloudTrailのonBehalfOfフィールドで会話単位の追跡が可能である点など、実務上のメリットとプレビュー版におけるCloudWatch Logsでの制約等の注意点が詳しく解説されています。",
+    "topics": [
+      "AWS",
+      "IAM",
+      "Amazon Bedrock",
+      "Security",
+      "AgentCore"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 30,
+      "overall": 92
+    }
+  }
+}

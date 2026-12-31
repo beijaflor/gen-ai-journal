@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:40:39.396802+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ArchEval v1: AIエージェントによるオープンエンドなコンピュータアーキテクチャ設計の評価",
+    "url": "https://arxiv.org/abs/2612.21142",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントが複雑なコンピュータアーキテクチャ設計において既存のデザインを凌駕できるかを検証する、15のタスクを備えた新しいベンチマーク「ArchEval-Bench」を提案。",
+    "summaryBody": "AIエージェントはソフトウェアエンジニアリング分野で進化を遂げていますが、高度な専門知識とシミュレーションによる検証が必要な「コンピュータアーキテクチャ設計」は依然として高い壁となっています。本論文は、この領域におけるエージェントの能力を厳密に評価するための基盤「ArchEval Infrastructure」と、10の領域にわたる15の設計タスクを含む「ArchEval-Bench」を紹介しています。主な知見として、現在のエージェントは既存の公開されたベースラインを上回る設計を生成できる一方、モデルの学習データに含まれていない「人間が改良した最新のデザイン」を超えることは困難であることが示されました。結論として、アーキテクチャ研究においては、人間が設計方針を主導し、エージェントに実装（コーディング）を任せるという協調的なアプローチが現状では最適であると提言しています。",
+    "topics": [
+      "Computer Architecture",
+      "AI Agents",
+      "LLM Benchmark",
+      "Hardware Design",
+      "Machine Learning"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 15,
+      "overall": 90
+    },
+    "originalTitle": "ArchEval v1: Evaluating AI Agents on Open-Ended Computer Architecture Design"
+  }
+}

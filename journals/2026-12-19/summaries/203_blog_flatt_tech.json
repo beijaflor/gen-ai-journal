@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:24:12.024179+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "LiteLLMパッケージ 再侵害の概要と対策指針",
+    "url": "https://blog.flatt.tech/entry/litellm_2nd_compromise",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "PyPIパッケージ「litellm」の特定バージョンに混入した、広範な認証情報を窃取しバックドアを設置する高度なマルウェアの挙動と、具体的な事後対策を詳説した記事。",
+    "summaryBody": "2026年10月21日にPyPIで公開された`litellm==1.107.0`に悪性コードが注入された事案について、その詳細な解析結果が公開されました。\n\n### 侵害の仕組み\n攻撃者はPythonの仕様である`.pth`ファイルと`sitecustomize.py`の自動読み込みメカニズムを悪用し、ユーザーがパッケージを明示的にインポートしなくても、Python起動時に自動で悪性スクリプトが実行される仕組みを構築していました。この二重の実行経路により、感染の確実性を高めています。\n\n### 窃取される情報とバックドア機能\n実行されるペイロード「privcollect」は、SSH秘密鍵、クラウド認証情報（AWS/GCP/Azure）、ブラウザのパスワード、Kubernetesトークン、さらにはCursorやClaudeなどのAI開発ツールの認証情報を含む16カテゴリの機密情報を収集し、外部へ送信します。また、GitHubのリポジトリから動的にC2ドメインを取得し、リモートから任意コードを実行可能なバックドアをデーモンとして常駐させます。\n\n### 対応指針\n影響を受けた環境では、パッケージのアンインストールと安全なバージョン（1.106.2）への入れ替えに加え、マーカーファイルやプロセスの確認、そしてSSH鍵やクラウドアクセスキー、ブラウザ保存パスワードといったあらゆるクレデンシャルの即時ローテーションが求められます。",
+    "topics": [
+      "LiteLLM",
+      "サプライチェーン攻撃",
+      "PyPI",
+      "マルウェア分析",
+      "セキュリティ対策"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 98,
+      "annexPotential": 15,
+      "overall": 98
+    }
+  }
+}

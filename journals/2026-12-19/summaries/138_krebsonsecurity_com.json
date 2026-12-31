@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:37:51.340295+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI攻撃ツールが「技術的負債」への追い込みを開始：ARTEX等の自律型フレームワークの脅威",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "language": "en",
+    "contentType": "📊 Industry News (業界ニュース)",
+    "oneSentenceSummary": "AIを駆使した自律型攻撃ツールが、企業の長年の放置された設定ミスや技術的負債を瞬時に連鎖させ、パッチ公開後わずか数時間で大規模な侵害を引き起こす脅威が急増している。",
+    "summaryBody": "AIベースの自律型攻撃プラットフォーム（ARTEX、Cairn、CyberStrikeAIなど）が、米国企業や政府機関に深刻な被害をもたらしている。これらのツールは、高度な専門知識を必要とせず、LLMを利用して標的の「技術的負債」――放置されたレガシーシステム、軽微な設定ミス、露出したAPIキーなど――を自動でスキャンし、それらを連鎖（チェイニング）させることで特権を奪取する。\n\n主なポイントは以下の通り：\n\n*   **スピードの圧倒的向上:** 脆弱性の列挙から悪用までのフェーズが完全に自動化されており、パッチ公開から24時間以内に100万台規模のサーバーが狙われるなど、防御側の猶予が消滅している。\n*   **攻撃の「ノイズ」:** 自律エージェントは10分間に数百のコマンドを実行するなど非常に高速で「騒がしい」動きを見せるため、行動ベースの検知が有効となる。\n*   **サプライチェーンの弱点:** 買収した企業のインフラやサプライヤーポータルなど、管理が手薄な末端システムが侵入口として多用されている。\n\n専門家は、攻撃コストが激減した現状において、もはや「攻撃には膨大な人的資源が必要」という古い前提は通用しないと警告し、不要なインターネット露出の削減と、単一障害点の排除を強く推奨している。",
+    "topics": [
+      "AIサイバー攻撃",
+      "技術的負債",
+      "ARTEX",
+      "脆弱性管理",
+      "自律型エージェント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 4,
+      "antiHype": 3,
+      "mainJournal": 85,
+      "annexPotential": 35,
+      "overall": 90
+    },
+    "originalTitle": "AI Attack Tools are Making Margin Calls on Tech Debt – Krebs on Security"
+  }
+}

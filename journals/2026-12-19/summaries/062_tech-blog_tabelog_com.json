@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:56:42.004353+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！",
+    "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェント間や組織全体でコンテキストを共有・蓄積するためのリモートMCPサーバー「alaya」の開発と、それによるナレッジ循環の実証レポート。",
+    "summaryBody": "食べログが開発した「alaya（memory-mcp）」は、Claude CodeなどのAIエージェントが持つ「記憶」をマシンの外に出し、組織全体で共有・継承するためのリモートMCPサーバーです。Cloud RunとFirestoreを基盤とし、Shared（全体共有・承認制）、Persona、Projectの3つの名前空間による管理を実現しています。\n\n**主な特徴と成果:**\n- **存在しない記憶の実現**: 他のユーザーのAIが発見したトラブルの回避策を、別のユーザーのAIが最初から知っている状態で作業できる状態を作り出しました。\n- **Botとの共生**: 人間が操作するAIと、GitHub Actions上で動くBotの両方が同じ記憶基盤を読み書きすることで、ナレッジが自動的に蓄積されます。\n- **運用の課題**: 承認なしで書き込める記憶の精度低下（データの汚れ）や、増え続ける情報の人間による精査・レビューがボトルネックになるなど、実運用におけるリアルな課題も共有されています。",
+    "topics": [
+      "MCP",
+      "Claude Code",
+      "生成AI",
+      "ナレッジマネジメント",
+      "Google Cloud"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 8,
+      "overall": 90
+    }
+  }
+}

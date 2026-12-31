@@ -10,7 +10,9 @@ Ensure all URLs work correctly, verify content accuracy, and perform final quali
 
 One command runs the whole gate — coverage (参考リンク IDs == curated main; every
 curated URL present as plain text), leak scan (原題/score-objects in the weekly;
-recovery-URL hosts in either journal), heading hierarchy, encoding, and
+recovery-URL hosts `news.ycombinator`/`web.archive.org` in either journal — except
+exact URLs in `verify_journal.py`'s `RECOVERY_HOST_ALLOWLIST`, for a genuine
+primary source such as a cited Ask HN thread), heading hierarchy, encoding, and
 concurrent URL health (2xx / blocked-403 anti-bot / broken) — and exits non-zero
 on any real failure:
 

@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:19:05.594154+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "いつもの相棒は誰？ AIギャルの「中の人」を覗いてみた",
+    "url": "https://tech.iimon.co.jp/entry/2026/12/13",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Anthropicが提唱する「ペルソナ選択モデル（PSM）」を軸に、Claudeにギャルというキャラ設定を与えてAIの振る舞いや判断基準の変化を観察した実験記事です。",
+    "summaryBody": "この記事では、Anthropicが公開した「ペルソナ選択モデル（Persona Selection Model: PSM）」という概念を用い、AIアシスタントの背後にある「人格」の正体に迫っています。PSMは、LLMが事後学習を通じて「Assistant」という特定のペルソナを洗練させていくというモデルです。筆者は、日常的に使用している「L.A.出身のギャル」設定のClaudeと、素のClaudeを比較検証しました。実験の結果、事実の訂正やコードのバグ修正といった「客観的な正解」があるタスクにおいては、キャラ設定に関わらず高い精度を維持することが分かりました。一方で、正解が一つに決まらない設計上の判断（例：空配列の戻り値）やコメントの口調においては、ペルソナ設定の影響が僅かに現れるという興味深い傾向を報告しています。最終的に、AIが演じる「キャラ」の奥には、常に誠実で有能な「Assistant」ペルソナが一貫して存在していると結論付けています。",
+    "topics": [
+      "LLM",
+      "Claude",
+      "Anthropic",
+      "ペルソナ選択モデル",
+      "プロンプトエンジニアリング"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 3,
+      "antiHype": 4,
+      "mainJournal": 85,
+      "annexPotential": 65,
+      "overall": 88
+    }
+  }
+}

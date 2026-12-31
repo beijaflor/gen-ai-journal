@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:26:23.726141+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "劣化の少ない Irodori-TTS の 2・4 ステップ蒸留モデルを公開！最新の v5-Small にも対応",
+    "url": "https://engineering.dena.com/blog/2026/12/irodori-tts-pdd-distillation/",
+    "language": "ja",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "DeNAが日本語音声合成モデル「Irodori-TTS」をPDD（Parallel Decoding Distillation）手法で2・4ステップに蒸留し、品質を維持しつつ最大7.4倍の高速化を実現。",
+    "summaryBody": "オープンな日本語音声合成モデル「Irodori-TTS」の蒸留モデル（4ステップ・2ステップ）を公開。NVIDIAが提案したPDD（Parallel Decoding Distillation）手法を採用し、1回のDiT評価で複数区間の速度を並列予測することで、従来のMeanFlow版を上回る読みの正確さと自然さを達成した。2ステップ版ではπ²-Flowに基づきPDD4モデルから再蒸留し、判別器の導入により品質低下を最小限に抑えている。最新のv5-Smallにも対応し、40ステップの教師モデルと比較して、精度を損なうことなく3.8〜7.4倍の高速化を実現。別記事の蒸留デコーダーと組み合わせることで、最大11.7倍（v4.1時）の高速生成を可能にしている。作成されたモデルはHugging Faceで公開されている。",
+    "topics": [
+      "Irodori-TTS",
+      "音声合成",
+      "モデル蒸留",
+      "PDD",
+      "深層学習"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 5,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 94
+    }
+  }
+}

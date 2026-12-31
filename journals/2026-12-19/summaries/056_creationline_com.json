@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:58:10.205279+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "ナレッジグラフ活用によるClaude Codeの効率化：作業時間21%削減とコスト24%低減の実証",
+    "url": "https://www.creationline.com/tech-blog/chatgpt-ai/ai/87714",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Claude Codeにナレッジグラフを導入することで、コードの構造把握が効率化され、作業時間を21%、開発費用を24%削減できることが実測データにより証明されました。",
+    "summaryBody": "### 概要\n本記事は、AI駆動開発（AIDD）においてナレッジグラフを活用し、Claude Codeのパフォーマンスを最大化する手法について解説しています。ツール「Narsil」と「graphify」を組み合わせることで、関数やファイルの依存関係をグラフ構造として抽出し、AIエージェントの探索効率を劇的に向上させます。\n\n### 主な実証結果\n- **効率性**: 12のタスクを用いた比較実験で、ナレッジグラフありの場合は作業時間が21%短縮、トークン使用量が29%削減（費用24%減）されました。精度（正しさ）は維持されています。\n- **ローカル処理**: グラフ作成は外部APIやAIモデルを使わず、Macのローカル環境のみで完結。264ファイルの初回作成は約11秒、更新は約2.4秒と非常に高速です。\n- **連携の仕組み**: `CLAUDE.md`への指示と`PreToolUse`フックを利用し、Claudeが`grep`を実行する前にグラフを参照して探索範囲を絞り込むよう制御します。\n\n### 結論\nナレッジグラフはAIが大規模なコードベースで「迷う」時間を減らし、開発コストと時間の双方を最適化する有効な手段です。特にプロジェクト規模が大きくなるほど、その恩恵は増大すると予測されます。",
+    "topics": [
+      "Claude Code",
+      "ナレッジグラフ",
+      "graphify",
+      "AI駆動開発",
+      "生産性向上"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

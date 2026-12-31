@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:36:05.867374+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Perplexity Agent API にブラウザツールが導入：アクセシビリティツリーと JS 実行による高度な Web 操作",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "language": "en",
+    "contentType": "🚀 Product Launch (製品発表)",
+    "oneSentenceSummary": "Perplexity は、Agent API に Chromium ベースのブラウザ操作機能を統合し、従来の検索では到達できなかった動的コンテンツの取得や複雑なフォーム操作を可能にしました。",
+    "summaryBody": "Perplexity は、Agent API のエージェントが Chromium ブラウザを使用して Web サイトを直接操作できる新機能を発表しました。このツールの最大の特徴は、多くの競合ツールがスクリーンショットの画像認識に依存するのに対し、ページの「アクセシビリティツリー」を構造化テキストとして読み取るアプローチを採用している点です。これにより、モデルは変更箇所のみを効率的に把握し、JavaScript の実行、フォーム入力、ファイルのアップロード・ダウンロード、さらには Chrome DevTools Protocol (CDP) コマンドの送信まで行えます。\n\nベンチマークテスト（BU Bench V2.1）では、GPT-6.2 Sol や Claude Opus 5.5 といったモデルにおいて、提供元独自のブラウザツールよりも高い成功率を記録しました。また、DeepSearchQA においても、検索だけでは到達できない折りたたみコンテンツや詳細データの取得により回答精度が向上しています。開発者は、ライブビュー機能を通じてエージェントの操作をリアルタイムで監視することも可能です。この機能は Sandbox 料金に含まれており、追加料金なしで利用できます。",
+    "topics": [
+      "Perplexity",
+      "Agent API",
+      "AIエージェント",
+      "ブラウザ自動化",
+      "Chromium"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 98
+    },
+    "originalTitle": "Introducing the browser in the Agent API"
+  }
+}

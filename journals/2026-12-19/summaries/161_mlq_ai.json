@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T23:23:09.868743+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントがHDMIのHDCP 2.x暗号化を突破：303機種のモニターから秘密鍵を抽出",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIエージェントを活用したセキュリティ研究により、主要メーカーのモニター303モデルからHDCP 2.xの秘密鍵が抽出され、4K映像の著作権保護が突破された。",
+    "summaryBody": "Vector 35の研究者Xusheng Li氏は、AIエージェントを用いてHDMIの著作権保護規格「HDCP 2.x」の暗号化を突破した。AIは、Samsung、LG、Asusなどの303機種に及ぶ814のファームウェアファイルを解析し、12個の秘密鍵と共通のグローバルシークレット（LC128）を特定。さらに、AIはAndroid端末のルート化を自律的に行い、FPGAボード（AMD/Xilinx ZCU104）用のHDCPレシーバーを24時間以上かけて作成した。このデバイスにより、Netflixなどの4Kストリーミングの復号に成功している。ライセンス管理団体のDCPは、これらの鍵を無効化すると市販の数十万台のモニターで映像再生ができなくなるため、対応のジレンマに直面している。",
+    "topics": [
+      "AIエージェント",
+      "HDCP 2.x",
+      "サイバーセキュリティ",
+      "リバースエンジニアリング",
+      "著作権保護"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 65,
+      "overall": 90
+    },
+    "originalTitle": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+  }
+}

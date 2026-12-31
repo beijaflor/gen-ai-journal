@@ -8,7 +8,8 @@ weekly + annex journals:
                  every curated source URL appears as plain text in its journal.
   * leaks      — no 原題 or score-object keys in the weekly; no recovery-URL
                  proxy hosts (news.ycombinator / web.archive.org) in
-                 either journal.
+                 either journal, except exact URLs in RECOVERY_HOST_ALLOWLIST
+                 that are a genuine primary source (e.g. a cited Ask HN thread).
   * hierarchy  — exactly one H1 per journal and no skipped heading levels;
                  counts reported.
   * encoding   — no U+FFFD replacement chars or stray control characters.
@@ -53,6 +54,16 @@ WEEKLY_ONLY_LEAK_TOKENS = [
 # "Recovery" hosts used during summarization that must never reach either
 # published journal.
 RECOVERY_HOSTS = ["news.ycombinator", "web.archive.org"]
+
+# Exact URLs on an otherwise-"recovery" host that are a GENUINE primary source
+# (e.g. an "Ask HN" discussion that is itself the cited article, not a paywall
+# fallback). These are scrubbed from the journal text before the RECOVERY_HOSTS
+# check, so the host check itself stays strict for every other occurrence.
+# 2026-12-31: cycle 2026-12-19 annex promoted an Ask HN licensing-debate thread
+# on human direction; the HN page is the source, not a proxy.
+RECOVERY_HOST_ALLOWLIST = [
+    "https://news.ycombinator.com/item?id=50954030",
+]
 
 # Control chars that indicate an encoding/copy-paste accident (excludes \t \n \r).
 _CONTROL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
@@ -153,7 +164,10 @@ def check_leaks(rep, weekly, annex):
               f"found={leaked}" if leaked else "clean")
 
     for name, text in (("weekly", wk), ("annex", an)):
-        hosts = [h for h in RECOVERY_HOSTS if h in text]
+        scrubbed = text
+        for allowed in RECOVERY_HOST_ALLOWLIST:
+            scrubbed = scrubbed.replace(allowed, "")
+        hosts = [h for h in RECOVERY_HOSTS if h in scrubbed]
         rep.check(not hosts, f"leaks: no recovery-URL hosts in {name}",
                   f"found={hosts}" if hosts else "clean")
 

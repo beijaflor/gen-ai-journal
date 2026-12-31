@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:10:21.163362+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "人のコードレビューを必須にしない運用を 2 か月試してみた",
+    "url": "https://zenn.dev/aishift/articles/9e56800d48ccc4",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "AIレビューと開発者自身によるQAを組み合わせることで、開発リードタイムの中央値を23.3時間から1.3時間へ大幅に短縮した試験運用の事例紹介。",
+    "summaryBody": "株式会社AI Shiftが実施した、特定の条件を満たすプルリクエスト（PR）において有人レビューを省略する試験運用のレポートです。背景として、リードタイムの約79%がレビュー待ち時間であった課題に対し、AIレビューの活用とステージング環境でのセルフQAを前提としたマージフローを導入しました。約2ヶ月の運用で、全PRの53%が人の承認なしでマージされ、リードタイムの大幅な短縮（P50: 23.3h→1.3h）と週あたりマージ数の34%増加を達成。一方で、アーキテクチャ変更の合意形成やコード変更の把握には課題が残るとしています。今後は静的解析や統合テストなどの決定論的なガードレールを強化しつつ、AIが判断すべき領域の精度向上を図る方針です。",
+    "topics": [
+      "AIコードレビュー",
+      "開発プロセス改善",
+      "リードタイム",
+      "GitHub Actions",
+      "エンジニアリングマネジメント"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 95,
+      "annexPotential": 15,
+      "overall": 92
+    }
+  }
+}

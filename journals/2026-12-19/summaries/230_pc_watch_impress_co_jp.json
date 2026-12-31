@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:17:02.983554+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測",
+    "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Alibabaの最新AIモデル「Qwen4-35B-A3B」を対象に、5種類の推論エンジンを用いてVRAM容量やGPU世代別のパフォーマンスを詳細に比較検証したレポート。",
+    "summaryBody": "Alibabaのオープンウェイトモデル「Qwen4-35B-A3B」を、InferSSD、RustingStrata、Strata、TensorSharp、Basaltという5つの最適化推論エンジンで実測比較した技術コラム。主な内容は以下の通り：\n\n1. **推論エンジンの階層管理**: モデルの重みをVRAM、RAM、SSDに効率よく配置することで、限られたVRAM環境でも高速な推論を実現する手法を検証。\n2. **速度差の要因**: 最適化の有無や通信帯域（USB4 vs PCIe）により、同じモデルでもデコード速度に最大13倍以上の差が出ることを実証。\n3. **GPU世代の影響**: Blackwell世代（GeForce RTX 50シリーズ）専用の「Basalt」が圧倒的なデコード速度（176tok/s）を記録。\n4. **実用上の課題**: 日本語の長文生成において中国語や英語が混入するハルシネーションが発生しやすく、サンプリング設定や量子化による精度の変動についても言及。\n\n結論として、RTX 50シリーズ所有者はBasalt、それ以外で精度を重視するならRustingStrata、PCIe接続の32GB環境ならInferSSDが推奨されている。",
+    "topics": [
+      "Qwen4-35B-A3B",
+      "推論エンジン",
+      "LLMベンチマーク",
+      "ローカルAI",
+      "Blackwell"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 25,
+      "overall": 92
+    }
+  }
+}

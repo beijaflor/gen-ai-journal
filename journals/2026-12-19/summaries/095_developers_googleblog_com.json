@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:48:51.351987+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "チャットウィンドウを超えて：A2AによるGemini Enterpriseエージェントの呼び出し",
+    "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+    "language": "en",
+    "contentType": "💡 Tutorial & How-to (チュートリアル)",
+    "oneSentenceSummary": "Gemini Enterprise上のカスタムエージェントを、A2Aプロトコルを用いて外部アプリやマルチエージェントシステムからプログラム経由で直接呼び出す方法を詳説したガイド。",
+    "summaryBody": "Google Cloudのエンジニアにより公開されたこの記事では、Gemini Enterpriseに登録されたエージェント（ADK、Dialogflow、Workflow Builder製）を外部から利用するための「Agent2Agent (A2A)」プロトコルの活用方法を解説しています。主な内容は以下の通りです。\n\n- **自動的なA2Aプロキシの提供**: Gemini Enterpriseに登録されたエージェントには、独自のサーバーを立てることなくA2A 0.3.0準拠のエンドポイントが自動で用意されます。これには同期的な`message:send`とストリーミング対応の`message:stream`が含まれます。\n- **v1 streamAssist APIとの使い分け**: ヘッドレスなB2B連携や自動処理において、`streamAssist`で発生する「ユーザーの実行確認」ステップをバイパスし、直接エージェントを駆動できる利点を説明しています。\n- **ガバナンスとIAM**: 最小権限のIAMロール（Discovery Engine User等）と個別のエージェント共有設定によるセキュアなアクセス制御の実装手順を提示。\n- **実装例**: curlやPython、ADKを用いた具体的な呼び出しコードが提供されており、ServiceNowやSlack、独自ポータルへの統合を即座に開始できます。",
+    "topics": [
+      "Gemini Enterprise",
+      "Agent2Agent (A2A)",
+      "Google Cloud",
+      "Agent Development Kit (ADK)",
+      "Multi-Agent Systems"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 35,
+      "overall": 90
+    },
+    "originalTitle": "Beyond the chat window: Calling Gemini Enterprise agents with A2A"
+  }
+}

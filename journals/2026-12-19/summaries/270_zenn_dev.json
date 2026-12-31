@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:08:21.356872+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "LLMとVLAの推論を解剖する ― Token生成からAction生成へ",
+    "url": "https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "自己回帰型LLMとFlow Matching型VLA（SmolVLA）の推論構造をローカル環境で実測比較し、反復回数の削減が推論速度とロボット動作に与える影響を分析した技術検証記事。",
+    "summaryBody": "本記事は、大規模言語モデル（LLM）とVision-Language-Action（VLA）モデルの推論プロセスの違いを、実際のソースコード実行とプロファイリングを通じて詳細に比較したものです。自宅のGPU環境（RTX 3060 Ti）を用いて、Qwen2.5-0.5BとSmolVLAの推論時間を計測しています。\n\n### 主な分析内容\n1. **推論構造の差異**: LLMがTokenを逐次生成するのに対し、SmolVLAはAction Chunkingにより複数ステップの動作系列を一括生成します。本検証では、VLAにおいても入力情報の埋め込みにKV Cacheが活用されている点を構造的に明らかにしています。\n2. **Flow Matchingの最適化**: 動作生成におけるFlow Matchingの反復回数を10回から1回に減らすことで、Action Chunkの平均生成時間が824.55msから209.06msへ約74.6%短縮されることを実証しました。\n3. **ロボット動作への影響**: LIBEROベンチマークを用いたシミュレーションにおいて、反復回数を削減してもタスク（ボウルの移動）が成功することを確認し、速度と精度のトレードオフを考察しています。\n4. **Physical AIの性能指標**: LLMの指標（TTFT/TPOT）に加え、物理ロボット制御においては制御周波数に基づいた推論レイテンシの分布や「期限遵守率」が重要であると提言しています。",
+    "topics": [
+      "Physical AI",
+      "VLA",
+      "LLM",
+      "ロボティクス",
+      "推論最適化"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 4,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

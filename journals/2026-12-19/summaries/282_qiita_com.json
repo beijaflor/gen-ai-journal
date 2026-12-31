@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:05:51.503674+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AIエージェントの危ないツール呼び出しを、Gemini Decisions APIで止めてみた",
+    "url": "https://qiita.com/YuzukiShinohara/items/2e1a2c30492f00371622",
+    "language": "ja",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Gemini Decisions APIを活用し、AIエージェントによる危険なツール呼び出しを引数の内容まで踏まえて高精度に判定・抑制する手法の検証結果。",
+    "summaryBody": "GoogleのAgent Development Kit (ADK) v2.16.0で追加された`GeminiDecisionsClassifier`とGemini Decisions APIを用いて、エージェントがツールを実行する際の安全性を検証した記事です。従来のルールベースな確認方法とは異なり、LLMが「ツール名」と「引数」の両方を評価し、データ削除などの危険な操作を確率（0.01〜0.99）で返します。筆者は60件のテストケースを用いて検証を行い、単なるSQL実行でも`SELECT`と`DELETE`を明確に判別できることや、dry_runオプションの有無を認識できることを確認しました。また、メール送信や外部へのデータ書き出しなど、判断が分かれるケースについても、質問文を複数に分けて評価することで精度を向上させる実践的なTipsが紹介されています。出力トークンを消費せずに低コスト・低遅延で判定可能な点も大きなメリットとして挙げられています。",
+    "topics": [
+      "Gemini Decisions API",
+      "AIエージェント",
+      "ADK",
+      "Python",
+      "セキュリティ"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 5,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 90,
+      "annexPotential": 35,
+      "overall": 92
+    }
+  }
+}

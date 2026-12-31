@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:17:33.186199+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI開発のガードレールを整える 〜静的解析の導入とこれから〜",
+    "url": "https://tech.iimon.co.jp/entry/2026/12/14/",
+    "language": "ja",
+    "contentType": "🛠️ Tools & Resources (ツール・リソース)",
+    "oneSentenceSummary": "AIエージェントを用いた開発体制において、コード品質を担保するためにmypyやRuff、Biomeによる静的解析を厳格化し、AI自身がエラーを修正できる「ガードレール」を構築した実践記録。",
+    "summaryBody": "株式会社iimonにおける、AI主導の開発フロー（IssueからAIエージェントが実装）を支えるための静的解析強化の取り組みを解説。当初、型チェックやリンターが形骸化していた状態から、既存コードへのmypyの段階的導入、警告の全エラー化、型注釈の必須化、抑制コメント（# type: ignore等）の制限などを通じて、機械的なチェック体制を再構築した。特に、pre-pushフックにCIと同等のチェックを導入することで、AIが自律的にエラーを修正し、人間が気づきにくいバグ（タイムゾーン関連のミスやReact Nativeでの描画エラー等）を未然に防げるようになった。今後はミューテーションテストの導入や、特定条件下での自動マージによる開発サイクルのさらなる高速化を目指している。",
+    "topics": [
+      "静的解析",
+      "AIエージェント",
+      "Python",
+      "TypeScript",
+      "CI/CD"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 88,
+      "annexPotential": 30,
+      "overall": 92
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:20:34.358443+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "AI移行期において防御側に優位性をもたらすために",
+    "url": "https://claude.com/ja/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "Anthropicのサイバーセキュリティリードが、AIによる攻撃の高度化に立ち向かうため、防御側が今すぐ実行すべき6つの具体的かつ戦略的なステップを解説したガイド。",
+    "summaryBody": "AIは攻撃者と防御者の双方にとって加速装置となっています。Anthropicの最新モデル「Claude Mythos Preview」は、主要なOSやブラウザのゼロデイ脆弱性を高確率で発見・悪用できる能力を示しました。しかし、長期的にはAIは防御側に有利に働くと予測されています。防御側が現状の脅威に対応し、優位性を確保するために推奨される6つのアクションは以下の通りです。\n\n1. **インターネット露出の削減**: 忘れ去られたレガシーシステムや管理エンドポイントを特定し、攻撃表面を最小化する。\n2. **パッチ適用の迅速化**: インターネットに面したシステムでは、パッチ公開から24時間以内の適用を目指す。\n3. **フィッシング耐性のある認証**: SMS等ではなく、パスキーや物理的なセキュリティキーを必須化する。\n4. **永続的アクセスの排除**: アプリケーションやキーの権限を最小化し、不要な権限を即座に剥奪する。\n5. **EDRの全面導入と自動化**: 全てのホストにEDRを導入し、検知後の遮断プロセスを事前に定義・自動化する。\n6. **AI活用を前提としたログ管理**: AIエージェントが迅速に調査できるよう、読み取り専用API経由でアクセス可能な統合ログ基盤を構築する。\n\n防御側は自組織のシステムを熟知しており、AIを「セキュリティギャップの修正」に活用することで、攻撃者が隙を突く前に防御を固めることが可能です。",
+    "topics": [
+      "サイバーセキュリティ",
+      "AIセキュリティ",
+      "脆弱性管理",
+      "Anthropic",
+      "防御戦略"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 4,
+      "uniqueness": 4,
+      "practical": 5,
+      "antiHype": 4,
+      "mainJournal": 92,
+      "annexPotential": 30,
+      "overall": 90
+    },
+    "originalTitle": "Giving defenders the advantage in the AI transition"
+  }
+}

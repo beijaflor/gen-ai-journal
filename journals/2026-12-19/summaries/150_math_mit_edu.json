@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "generatedAt": "2026-12-27T22:35:13.257327+00:00",
+    "generatedBy": "gemini-3-flash-preview"
+  },
+  "content": {
+    "title": "Alpöge-Anonymous-Claude成果のLean証明に対する検証ファイル",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "language": "en",
+    "contentType": "🔬 Research & Analysis (研究・分析)",
+    "oneSentenceSummary": "数論における41の重要定理（ABC予想やモーデル予想等）に対するAlpöge・Anonymous・Claudeによる巨大なLean証明について、1,400万行を超えるコードの完全な独立検証と可読化が完了した。",
+    "summaryBody": "2026年12月、Levent Alpögeらが発表した現代数論の主要な定理（ABC予想、モーデル予想、ファルティングスの定理、ヴォイタ予想等）のLean 4による形式化証明に対し、MITのAndrew V. Sutherland教授が独立した検証結果を公開した。本プロジェクトでは、15のプロジェクトに分散された計100,327モジュール、14,579,190行という膨大なLeanコードを精査。機械生成された難読な識別子を人間が読める名称に置換し、複数の独立したカーネル（Lean標準、nanoda、con-leche、con-ron等）とlake comparatorを用いて、発表された41の全命題が標準的な公理のみから導出されていることを完全に確認した。さらに、追加で証明された62の定理についても検証が行われ、高度な数学的証明を計算機で完全に保証する歴史的な成果となっている。",
+    "topics": [
+      "Lean 4",
+      "数論 (Number Theory)",
+      "形式化証明 (Formal Verification)",
+      "Mathlib",
+      "ABC予想"
+    ],
+    "scores": {
+      "signal": 5,
+      "depth": 5,
+      "uniqueness": 5,
+      "practical": 2,
+      "antiHype": 5,
+      "mainJournal": 98,
+      "annexPotential": 5,
+      "overall": 98
+    },
+    "originalTitle": "Verification files for Lean proofs of the Alpöge–Anonymous–Claude results"
+  }
+}
