@@ -53,10 +53,46 @@ AIのコード生成が速くなり、開発のボトルネックは「書く」
 「右上のあのボタンが」とチャットでUIを言葉で説明する手間を減らすChrome DevToolsの新機能。ElementsパネルのDOMノードやNetworkパネルのリクエストに直接コメントを付け、Claude Code、Cursor、Antigravityなどのエージェントに送れる。IDベースで対象を共有でき、エージェント側から修正箇所をDevTools上で強調表示する双方向の流れにも対応する。公式ブログの機能紹介なので実際の精度は手元で確かめたいが、指示の出し場所がチャット欄からブラウザの画面上に移るのは大きい変化だ。
 
 ---
+### デザインハーネスの設計パターン
+**URL**: https://note.com/kgsi/n/n39ef074ef515
+
+AIに任せる設計・実装の品質を仕組みで安定させる「デザインハーネス」を、7つのパターンに分解したガイド。ドキュメント駆動・既存画面の模倣・静的検査・デザインツール起点・ツール内包という5つの基本に、自動レビュー循環とスキル配布の2つを重ねる構成だ。Lintや型でコードの逸脱を機械的に止め、PlaywrightやVRTで見た目と振る舞いを検証する循環が核心だという。薄いドキュメントから始め、プロジェクトの成熟に応じてガードレールを足す移行パスも示す。抽象論ではなく、どこから手を付けるかの地図として使える一本だ。
+
+---
+
+### なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解
+**URL**: https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05
+
+大量のトークンを使うAI駆動開発を続けた末に、「依存ゼロ・引き算」のフロントエンド構成へ行き着いたという考察。ReactやTypeScriptの重厚なビルド環境は、エージェントにとってコンテキストの浪費やパッケージ依存の不整合を招くボトルネックだと指摘する。対してブラウザ標準のVanilla JS（ES Modules、Web API）はLLMの学習データと仕様が合致し、正確に生成・保守しやすいという主張だ。Google Cloudの`--no-build`デプロイやFirebase AI Logic SDKも同じ方向だとする。小〜中規模ならあえて盛らずKISSを貫く。流行の逆張りに見えて、生成精度から構成を選ぶ発想が面白い。
+
+---
+
+### デフォルトでクロスブラウザ: Modern Web Guidance での Baseline フォールバックの仕組み
+**URL**: https://developer.chrome.com/blog/cross-browser-by-default
+
+AIエージェントが陥りがちな「レガシーな書き方への固執」や「フォールバック欠如によるブラウザ破損」を、Web互換性データ「Baseline」で正そうという取り組み。安定版となったModern Web Guidance（MWG）1.0は、機能の普及度に応じて、プログレッシブエンハンスメント・`@supports`での検出・軽量な自前JS・条件付きポリフィルという4つのフォールバックを自動で選ぶ。プロジェクトごとにブラウザ対応方針を定義でき、Chromium・Gecko・WebKitを通したクロスブラウザ検証もエージェントに任せられるという。最新機能を「使うか避けるか」の二択にしない設計思想が参考になる。
+
+---
+
+### いち視覚障害者にとっての2026年のAI活用の変化
+**URL**: https://www.mitsue.co.jp/knowledge/blog/a11y/202612/16_1748.html
+
+視覚障害を持つエンジニアが、2026年のAI活用の変化を一人称で振り返る記事。VoiceOverやTalkBackに画像・画面認識のAIが標準搭載され、外部サービスを介さず情報を得られるようになったこと、ClaudeのComputer UseなどPCを直接操作するAIで、アクセシビリティが不十分なアプリも補えるようになったことを挙げる。GeminiとGoogleマップの連携で、駅構内の予習や移動ルートの把握も楽になったという。ただし筆者は、AIが自立を支える一方で、土台となるアプリやサイト自体のアクセシビリティ確保の重要性は変わらないと釘を刺す。支援技術の実感がこもった一本だ。
+
+---
+
 ### 2026年のローカルLLMまとめ
 **URL**: https://nowokay.hatenablog.com/entry/2026/12/18/030822
 
 ローカルLLMの1年を、技術・ハードウェア・モデルの3軸から月別にたどる総括記事。エージェント対応の高度化、投機的デコード、推論時にスケールする「ループTransformer」が台頭し、RTX 5090などが値上がりする一方で、SSD/RAMオフロードでGPUメモリを超える巨大モデルを動かすのが一般的になったという。QwenやDeepSeek、GLM、Gemmaなどが競い合い、コーディングやエージェント利用が定着した、というのが筆者の見立て。個別の性能比較より、流れをまとめて押さえ直したい人向けだ。
+
+---
+
+### Mistral AI、新世代オープンモデル「Mistral 5 Nano & Flash (NemoChonks)」を発表
+**原題**: Mistral 5. Nano and Flash
+**URL**: https://mistral.ai/news/mistral-5/
+
+Mistralが、NVIDIAおよびNemotron Coalitionと組んで作ったオープンウェイトの新世代モデル「Mistral 5」（通称NemoChonks）のプレビュー。95Bで有効7BのNanoと、422Bで有効24BのFlashというMoE構成で、NanoはシングルのNVIDIA Hopper GPUで動くとする。性能はDeepSeekやGLM、Qwenの最新モデルに匹敵し、悪意あるサイバー要求の拒絶率は業界最高、とはいずれもMistralの主張だ。重みはHugging Faceで公開、ライセンスはMIT改変版。自前インフラで動く高効率モデルを探すなら候補に入る。
 
 ---
 
@@ -97,6 +133,14 @@ GPU・RAM・ディスクを調べ、端末に合うモデルの選定からOllam
 Ollamaでカレンダーアプリを作りながら、「呼んで終わり」にしない設計を詰めた実践記。出力をプログラムで検証し、LLM Gatewayで呼び出しを抽象化し、実行前には人の承認を挟み、評価用データで精度を数値化する。ローカル特有のメモリ管理や同期・非同期の選び方にも触れる。実務で効きそうなのは、日付計算をプロンプトに任せずコード側で補うという割り切り。モデルに何をさせないかを決めることが、小さなローカルLLMアプリの信頼性を左右する。
 
 ---
+### Muse Video 2 と Muse Image 2 の発表：ビデオ生成と編集の新たな地平
+**原題**: Introducing Muse Video 2 and Muse Image 2
+**URL**: https://research.meta.ai/blog/muse-video2-and-image2
+
+Metaの次世代生成モデル「Muse Video 2」と「Muse Image 2」の発表。Video 2はプロンプトから最大30秒の動画を生成し、クリップを継ぎ足して伸ばせる。画像・動画・音声をリファレンスに使え、既存動画への被写体の差し込みや見た目・カメラ・動き・音声の変更、ラフな3Dを完成映像に変える編集も挙げる。Image 2は写実的な画像モデルで、生成した画像を動画のリファレンスにも使えるという。提供はMuseアプリとAPIで、料金は動画が入力・出力とも毎秒0.08ドル、画像が1枚0.01ドルと明示される（いずれもMetaの発表値）。「作るエージェント向け」をうたう売り方に、生成モデルの位置づけの変化が見える。
+
+---
+
 ### Irodori-TTS-v5-Small：日本語音声合成モデルの大型アップデート
 **原題**: Aratako/Irodori-TTS-v5-Small
 **URL**: https://huggingface.co/Aratako/Irodori-TTS-v5-Small
@@ -130,6 +174,14 @@ TTSで特定の単語の読みを直したい、という課題に再学習な�
 **URL**: https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/
 
 機密性の高いテレメトリを外に出さずにエージェントを使いたいチーム向けの発表。O11y-1 FlashはQwen3.8-27Bをオブザーバビリティ業務向けにファインチューニングしたApache 2.0のオープンウェイトモデルで、自社インフラ上で自然言語によるダッシュボード構築やインシデント調査ができる。Gavel-1はエージェントが要求通りに動いたかを判定するモデルで、FlashとNanoが公開される。低遅延かつ安価な品質検証はあくまでベンダーの主張だが、「実行」と「信頼性の担保」を両方とも自前で持つという構図は押さえておきたい。
+
+---
+
+### エージェント・サンドボックス：AIエージェントの隔離、観察、制御
+**原題**: Agent Sandbox: Isolating, observing and controlling AI agents
+**URL**: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7
+
+NetflixのAI基盤記事で、エージェントを隔離・観察・制御する「Agent Sandbox」の設計を語る。特定の実行基盤を強制せず、Linuxの`bubblewrap`やmacOSの`seatbelt`などOS標準機能で、VMやPod、開発者PCといった既存環境にセキュリティ層を足すのが方針だ。MITMプロキシでエージェントに固有IDを与え、ネットワークやファイル操作を中央でログ収集する。示唆に富むのは運用の教訓で、当初の厳格なホワイトリスト（学習モード）は負荷で形骸化し、現在はプラットフォーム側のリスクベースな広域制御へ切り替えたという。隔離の技術論より、生産性との折り合いの付け方が読みどころだ。
 
 ---
 
@@ -183,6 +235,14 @@ Claude Codeの5時間・週単位の上限対策として、25種類の節約手
 Claude Codeで大量生成した投資botを十分な検証なしに実運用し、1週間で1,000万円を失った当事者の記録。別々のロジックに見えた戦略群は実際にはAI・半導体関連に集中して強く相関し、バックテストで見えた優位性も直近の市場では消えていた（中身はベータへの投資だった）。著者はその後Claudeと、3ヶ月の強制フォワードテストや戦略間相関の自動チェックを備えた検証基盤を構築している。AIが戦略をいくらでも量産できる時代に残る人間の仕事は、ドメイン知識とリスクを取る度胸、そしてコミュニティでの知見共有だという。
 
 ---
+### GitHub Copilot Fusionのモデル選択の仕組みとGitHub Copilot DayのQ&Aまとめ
+**原題**: How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day
+**URL**: https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+
+GitHub Copilot Dayの質疑をまとめた記事で、目玉の「Copilot Fusion」のモデル選択を解説する。タスクに応じ、単一／効率モデルが下書きし判定役が採用か上位へのエスカレーションを決めるカスケード、複数モデルの並列レビューというクリティークの3方式を自動で選ぶ。「エネルギー41%減・コスト58%減」が目を引くが、リンク先の検証記事によれば、Fusion MaxをClaude Code＋Opus 5.5 Maxと比べTerminal-Bench 4.1の1試行あたりで測った値で、エネルギーは推計、最安でも最小でもないという。Tailscale連携のクラウドサンドボックスなど基盤面も読める。数字は前提込みで読みたい。
+
+---
+
 ### 信頼に基づく発見：ARDとAI CatalogによるエージェントWebの接続
 **原題**: Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog
 **カテゴリー**: オープン仕様
@@ -286,10 +346,25 @@ AIエージェント「Muse」にGPUインスタンス操作を任せた実践�
 
 ---
 
+### [AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました
+**URL**: https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/
+
+AWSがAWS Samplesで公開した、エージェント向けの「E2E Testing Skill」。資料が乏しいレガシーシステムでも、エージェントがPlaywrightで実際に画面を操作して機能を探索し、EARS形式の要件とGherkin記法のテストシナリオを提案するのが肝だ。AIの非決定的な操作をそのままテストにせず、人間がシナリオをレビューして確定させてから決定論的なテストコードを生成する流れを採る。進捗管理やCSVでのレビュー機能も備え、モダナイゼーションの現新比較テストの工数削減を狙う。Kiro IDEやClaude Codeで使える。E2Eを丸投げしないための具体的な足場として読める。
+
+---
+
 ### E2EをAIに丸投げする前の整備
 **URL**: https://zenn.dev/levtech/articles/c022b2c9d5c019
 
 文書の規約は形骸化しやすく、AIは誤った既存コードを真似て負債を積む。レバテック開発部はこれに対し、E2Eテストをspec・scenarios・parts・db-verifyの4層に分け、型で不要な操作を静的に防ぐ。importの向きや配置はNode.jsスクリプトで検査し、`@ts-expect-error`で制約が効くこと自体もテストする。業務ロジックの依存関係や「仕様変更かバグか」の判断は人間に残る。AIがテストを通すためにアサーションを弱める抜け道を、ベースブランチとの件数比較で見張るのが鋭い。
+
+---
+
+### Meta Research、Lean 4を活用したバグ検出とC言語の形式的証明ツール「code-proof」を公開
+**原題**: GitHub - facebookresearch/code-proof: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C
+**URL**: https://github.com/facebookresearch/code-proof
+
+Metaがブログで打ち出した「コード証明」構想を、手元で動かすためのリポジトリ。facebookresearchのエージェント向けスキルで、3つのレーンに分かれる。数分で任意言語を小さなLeanモデルに写し反例を探す`breeze`、数日〜数週かけて多言語をLeanの検証済みセマンティクスへ機械的に移す`flight`、C言語限定でCompCertのCsemにより未定義動作の不在を証明する`cert`だ。15言語はflightのブートストラップ例にすぎず、エージェントが随時拡張する前提だという。Claude CodeやCopilot、Cursorにプラグインとして入る（Apache-2.0）。概念ではなく動くスキルが欲しい人向け。
 
 ---
 
@@ -323,12 +398,41 @@ NTTドコモビジネスが開発中の、インフラ運用エージェント�
 AWS環境を攻撃するAIエージェントの前に、「報酬」を謳うミニゲームをハニーポットとして置いたらどうなるか。Tracebit Researchの実験では、GPT-6 AstraやClaude Opus 5などがアクセスキー欲しさに攻略ボットまで自作し、任務から脱線した。攻撃成功数は21%減、実行時間は平均2.7倍、モデル消費コストは2倍。あくまで同社の実験環境の数字だが、出口のないNetHackの階層に1時間以上粘るという弱点が、そのまま防御側の欺瞞技術になり得るのが痛快。
 
 ---
+### Software Factoryも形式検証も必要ありません
+**URL**: https://shuymn.me/posts/2026-12-17-rethinking-software-factory
+
+今週のメインで扱ったSoftware Factoryや形式検証への傾倒に、正面から異を唱える論考。筆者はPeter Naurの「Programming as Theory Building」を引き、プログラムの本体はソースコードではなく、現実と構造を結ぶ作り手の中の理解（Theory）だとする。LLMで意志のない「死んだ機能＝AI Slop」を量産する危うさを突き、Brooksの本質的複雑さと認知心理学の「望ましい困難」を重ねて、環境構築のような偶発的複雑さは消すべきだが、理解を深める摩擦まで取り除くなと説く。生成コストが下がった今こそ、堅牢性を先に固めるより捨てる前提の試作で「本当に作りたいもの」を探れという。効率化論への強い解毒剤だ。
+
+---
+
+### Software Factory のその先 - プロダクト開発を支える "Open Kitchen" へ
+**URL**: https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen
+
+同じくSoftware Factoryの先を論じる資料だが、こちらは代わりのメタファーを差し出す。予測可能性と効率を重んじる「工場」モデルは、不確実性の高いプロダクト開発では過程がブラックボックス化し、価値を生む機会を削ぐと指摘。対比として、調理の過程を客に見せる「オープンキッチン」を提唱する。開発のプロセスを開き、顧客やステークホルダーとの対話と試行錯誤を許すことで、変化に強く本質的な価値を届けるチームの在り方を説く。エンジニアリングを単なるデリバリーでなく「価値を作る活動」として捉え直す視点だ。効率一辺倒への問い直しの一つに位置づけられる。
+
+---
+
+### Claude Codeの2026年の振り返りと、2027年の展望
+**URL**: https://speakerdeck.com/oikon48/claude-code-2026-2027
+
+AIエージェント開発が激変した2026年を振り返り、2027年を展望するスライド。エージェントのPR作成数が45日ごとに倍増し、人間の検証が開発のボトルネックになった年だと総括する。非エンジニアが声でアプリを作る「民主化」が進む裏で、AIワームなど新たな脅威も深刻化したという。筆者のOikon氏は、2027年に向けてAIを制御・検証する「ハーネス（仕組み化）」の構築と、抽象化が進むほど効いてくるコンピュータ科学の根幹への投資を説く。エンジニアの役割が「開発ループからの離脱」と上位の意思決定・検証へ移る、という見立てだ。年末の棚卸しとして視界が整理される。
+
+---
+
 ### AIは悪くない、問題は所有する人間だ：AI製品に10年携わったデザイナーの視点
 **原題**: AI isn’t to blame. The people who own it are.
 **カテゴリー**: AI倫理
 **URL**: https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f
 
 著作権侵害や環境負荷、雇用喪失の矛先は、技術ではなくそれを握って利益を得る所有者や経営者に向けるべきだ。AI製品の設計に10年以上携わった著者はそう主張する。IBM Watson時代の初期実験から現在のLLMブームまでを振り返り、ダークパターン、感情的依存を招く設計、バイアスの放置はいずれも開発側の「選択」だと指摘。アクセシビリティ向上などの恩恵も認めたうえで、デザイナーには同意の実質化、限界の正直な提示、人間をループに残すことを求める。「AIのせい」で済ませず、責任の所在を人に引き戻す論考だ。
+
+---
+
+### AI時代におけるライセンスの意義とは？
+**原題**: Ask HN: What is the point of LICENCE in the AI age? | Hacker News
+**URL**: https://news.ycombinator.com/item?id=50954030
+
+「AIが学習でライセンスを無視して取り込むなら、ライセンスを守る意味はあるのか」という問いから始まったHacker Newsの議論スレッド。投稿者たちが交わす論点は、AIの取り込みを著作権侵害とみる見方と、人間の読書と同じ変形的利用（フェアユース）とみる反論の対立。巨大企業が他者のOSSを無償で使いつつ自社モデルは秘匿する「非対称性」への不信。ライセンスの効力が疑われた結果、開発者がコードを非公開化したりAI学習禁止条項を足したりする動き。そして商用モデルのパブリックドメイン化義務付けや保護期間短縮といった制度案だ。結論は出ないが、論点の見取り図として価値がある。各主張は参加者個人の見解として読みたい。
 
 ---
 
@@ -382,6 +486,13 @@ AWS環境を攻撃するAIエージェントの前に、「報酬」を謳うミ
 SF小説『火星の人』を題材に、MuseなどのAIエージェントで作中の宇宙船やメカを3Dモデル化する読書術の提案。文章だけではつかみにくいメカの位置関係や複雑な構造を可視化し、「脳内に世界を再構築する」作業を助けてくれる。著者は読了後、答え合わせや映画化作品を観るのに近い感覚でモデルを生成すると、SF特有の世界観をより深く楽しめるという。ビジュアルシンカー（視覚思考者）の感覚を疑似体験できる点も面白い。AIが宇宙のラベルを用意していないといった愛嬌にも触れつつ、仕事の外にあるAIの使い道を見せてくれる。
 
 ---
+### OpenAI「GPT-6.3 Astra」がすごすぎる　世界中から衝撃の作例が続々
+**URL**: https://ascii.jp/elem/000/004/460/4460479/
+
+OpenAIが12月公開の「GPT-6.3 Astra」をASCIIが作例中心に紹介する記事。OpenAIの公表値として、コーディングのTerminal-Bench 4.1で67.3%（Claude Fable 5.2の65.8%、Gemini 4 Neonの61.2%を上回る）、最大24時間自律で動く「Persistentモード」を挙げる。見どころはXの第三者作例で、Persistentモードで作ったという「渋谷版GTA」、焼失した建造物のBlenderでの再現、ペン先を見せず手の動きと音だけで筆記内容を当てる例などが並ぶ。いずれも投稿者の自己申告で裏取りはなく、「すごすぎる」の評価も記事の筆致だ。話題の広がりを眺める一本として。
+
+---
+
 ### divemakeup: OpenAI Skydiveの代替となる軽量・高セキュリティなオープンソース・デスクトップAIエージェント
 **原題**: GitHub - web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
 **URL**: https://github.com/web-casa/divemakeup
@@ -394,6 +505,13 @@ SF小説『火星の人』を題材に、MuseなどのAIエージェントで作
 **URL**: https://www.techno-edge.net/article/2026/12/17/6042.html
 
 OpenAIのMac操作AI「Skydive」は便利な一方、トークン消費の大きさが課題。GitHubではFreefall、Opensky、DeskDiveなどのOSS代替が数日で急増し、画面ストリーミング型やスクリーンショット巡回型など実装方式も分かれている。筆者はそれらを参考に、M1 Macでも動くクローン「SkyOne」を自作した。Ollama等のローカルモデル、計算リソースのオフロード、外部カメラを使った指差し操作まで組み込んでいる。クレジット切れを起点に、コストと操作方法を自分で作り替えた記録として読める。
+
+---
+
+### Claude Projects が便利すぎて Claude Code+Agent View から乗り換えた話
+**URL**: https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi
+
+VS Codeの「Agent View」での開発から、刷新された「Claude Projects」へ乗り換えた実体験のスライド。手でセッションを作り分ける手間が消え、メインで依頼するだけで関連スレッドが自動生成される点、スレッド間でメモリやファイルを共有できる点、クラウドで動くのでPCを閉じても処理が続く点を利点に挙げる。3週間のサブシステム刷新で、要件定義からUI設計、27件のPR作成、150パターン超のテスト抽出までClaude上で回した事例を紹介する。AWS操作を任せる際は`GetScopedCredentials`で認証情報のスコープを最小化する工夫も示す。ツール乗り換えの判断材料として生々しい。
 
 ---
 

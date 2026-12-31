@@ -171,3 +171,46 @@ is set by the rule, not a target.
   <!-- Metaの常駐AIエージェント「Muse」Windows版のOS権限/サンドボックスの構造的限界を59項目で棚卸し。ベンダ製品(T8のMuse系)の運用リアル。ap=70 uq=5 mj=95 -->
 - [x] 293. https://qiita.com/john-Q/items/819c3c343439caf19cc0
   <!-- 常駐型「Muse」をGit構成管理とシェルで企業システムのように統治する設定集。運用の極北。ap=10 uq=5 mj=95 -->
+
+---
+
+## Added 2026-12-31 on human direction (+16)
+
+User-supplied list (omitted→annex). Coverage-gap rescue + main-theme complements:
+frontend/design craft, verification implementations, reflective/retrospective and
+ethics pieces, plus vendor open-model / frontier items flagged zero-hype with their
+claims attributed. See criteria/annex_curation_criteria.md (Principle 6 coverage-gap).
+NOTE: this reverses two earlier gate calls recorded in the rationale block above — 053 (dropped then as the same release as main-journal 066; re-added as the installable repo, framed distinctly from 066's blog) and the vendor-launch exclusion (now admitting 020 Muse Video 2 / 121 Mistral 5 / 223 GPT-6.3 Astra, each a distinct URL, zero-hype with claims attributed) — on explicit human direction 2026-12-31.
+
+- [x] 032. https://note.com/kgsi/n/n39ef074ef515
+  <!-- AIデザイン品質を仕組み化する『デザインハーネス』7パターンと導入の移行パス（フロントエンド craft） -->
+- [x] 046. https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05
+  <!-- AI駆動開発で『ビルドなし・Vanilla JS』へ回帰する構成論。LLMとの相性と依存の引き算（フロントエンド craft） -->
+- [x] 079. https://developer.chrome.com/blog/cross-browser-by-default
+  <!-- Chrome発Modern Web Guidance 1.0。BaselineでエージェントのフォールバックをAI自動選択（Web標準 craft） -->
+- [x] 243. https://www.mitsue.co.jp/knowledge/blog/a11y/202612/16_1748.html
+  <!-- 視覚障害エンジニアが2026のAI活用変化を振り返る。スクリーンリーダーAI・Computer Use・地図連携と土台の重要性（アクセシビリティ/振り返り） -->
+- [x] 121. https://mistral.ai/news/mistral-5/
+  <!-- Mistral 5 Nano/Flash（NemoChonks）プレビュー。95B(7B)/422B(24B)オープンウェイト、ベンダ主張のベンチ（オープンモデル） -->
+- [x] 020. https://research.meta.ai/blog/muse-video2-and-image2
+  <!-- Meta Muse Video 2/Image 2発表。最大30秒生成・3D→映像編集、API料金明示（映像生成の最新動向、ベンダ発表） -->
+- [x] 089. https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7
+  <!-- NetflixのAgent Sandbox。bubblewrap/seatbelt＋MITMで隔離・観察、学習モード断念の運用教訓（オブザーバビリティ/LLMOps） -->
+- [x] 191. https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+  <!-- GitHub Copilot Fusionのモデル選択（single/cascade/critique）解説。41%/58%減は対Opus5.5Max・推計値（エージェント基盤） -->
+- [x] 018. https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/
+  <!-- AWSのE2E Testing Skill。エージェントがPlaywright探索→EARS/Gherkin提案→人がレビュー→決定論的テスト生成（検証テーマの実装寄り） -->
+- [x] 053. https://github.com/facebookresearch/code-proof
+  <!-- Metaのcode-proofリポジトリ。breeze/flight/certの3レーンでLean4バグ検出とCの形式証明（主テーマ3=メイン066の実装補完、Apache-2.0） -->
+- [x] 074. https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen
+  <!-- 『ソフトウェア工場』の限界を突き『オープンキッチン』を提唱する開発プロセス論（主テーマ1への別角度の補完） -->
+- [x] 012. https://shuymn.me/posts/2026-12-17-rethinking-software-factory
+  <!-- Software Factory・形式検証への傾倒に異を唱え、Naur『Theory Building』で本質的複雑さへ回帰する論考（主テーマ1/3への批判的補完） -->
+- [x] 035. https://speakerdeck.com/oikon48/claude-code-2026-2027
+  <!-- Claude Code中心に2026振り返り・2027展望。検証がボトルネック化、ハーネスと基礎への投資（振り返り） -->
+- [x] 114. https://news.ycombinator.com/item?id=50954030
+  <!-- Ask HN発、AI時代のライセンスの意義を巡る議論まとめ。侵害かフェアユースか、非対称性、制度案（倫理/IP、コメント発） -->
+- [x] 223. https://ascii.jp/elem/000/004/460/4460479/
+  <!-- ASCIIによるGPT-6.3 Astra作例紹介。公表ベンチ＋Xの第三者作例（裏取りなし）、ハイプは記事の筆致（フロンティア作例） -->
+- [x] 057. https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi
+  <!-- VS Code Agent ViewからClaude Projectsへ乗り換えた実践。自動スレッド/共有/クラウド常駐（ツール運用の実務） -->

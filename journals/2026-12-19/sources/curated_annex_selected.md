@@ -1,6 +1,6 @@
 # Curated Annex Journal Sources (Selected) - 2026-12-19
 
-<!-- 54 selected across 10 coverage-gap sections; see curated_annex_journal_sources.md for per-entry rationale. Curation gate: advisor stand-in 2026-12-19; 111 added at STEP_07 gate (promised annex complement of main 037). -->
+<!-- 70 selected (54 across 10 coverage-gap sections + 16 added 2026-12-31 on human direction); see curated_annex_journal_sources.md for per-entry rationale. Curation gate: advisor stand-in 2026-12-19; 111 added at STEP_07 gate (promised annex complement of main 037). -->
 
 
 ## 1. フロントエンド・デザイン・UXの現在地
@@ -86,3 +86,22 @@
 - [x] 266. https://zenn.dev/acntechjp/articles/689f7c122b0669
 - [x] 025. https://zenn.dev/altiveil/articles/bb2c8ab5a2922b
 - [x] 293. https://qiita.com/john-Q/items/819c3c343439caf19cc0
+
+## 11. 人手で追加（2026-12-31, omitted→annex +16）
+
+- [x] 032. https://note.com/kgsi/n/n39ef074ef515
+- [x] 046. https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05
+- [x] 079. https://developer.chrome.com/blog/cross-browser-by-default
+- [x] 243. https://www.mitsue.co.jp/knowledge/blog/a11y/202612/16_1748.html
+- [x] 121. https://mistral.ai/news/mistral-5/
+- [x] 020. https://research.meta.ai/blog/muse-video2-and-image2
+- [x] 089. https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7
+- [x] 191. https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+- [x] 018. https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/
+- [x] 053. https://github.com/facebookresearch/code-proof
+- [x] 074. https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen
+- [x] 012. https://shuymn.me/posts/2026-12-17-rethinking-software-factory
+- [x] 035. https://speakerdeck.com/oikon48/claude-code-2026-2027
+- [x] 114. https://news.ycombinator.com/item?id=50954030
+- [x] 223. https://ascii.jp/elem/000/004/460/4460479/
+- [x] 057. https://speakerdeck.com/diggymo/claude-projects-ga-benri-sugi-te-claude-code-agent-view-kara-norikaeta-hanashi
